@@ -206,3 +206,48 @@ def test_fetch_treats_an_http_error_as_a_failure() -> None:
         web.get("https://example.org/feed.ics").respond(404)
         with pytest.raises(FetchError, match="404"):
             CONNECTOR.fetch(ical_source(), http)
+
+
+# --- Luma calendar feeds (gate V3): no URL property, the event page is named in the description
+
+
+LUMA_FEED = "https://api.luma.com/ics/get?entity=calendar&id=cal-test"
+
+
+def _luma(feed_url: str = LUMA_FEED):  # type: ignore[no-untyped-def]
+    text = fixture_text("ical/luma_no_url.ics")
+    result = CONNECTOR.parse(ical_source(url=feed_url), payload(text, url=feed_url))
+    return by_title(result.listings)
+
+
+@pytest.mark.parametrize(
+    "feed_url",
+    [LUMA_FEED, "https://api.lu.ma/ics/get?entity=calendar&id=cal-test"],
+)
+def test_luma_event_link_comes_from_the_description(feed_url: str) -> None:
+    events = _luma(feed_url)
+    assert events["Real Luma format"].url == "https://luma.com/nebras-1l0a"
+    assert events["Old lu.ma address"].url == "https://lu.ma/abc123"
+
+
+def test_luma_explicit_url_property_wins() -> None:
+    assert _luma()["Explicit URL wins"].url == "https://luma.com/explicit-url"
+
+
+@pytest.mark.parametrize(
+    "title",
+    [
+        "Link to another site",
+        "Plain http link",
+        "Link not on the first line",
+        "Lookalike host",
+        "Credentials in the link",
+    ],
+)
+def test_luma_description_links_must_be_https_luma_pages_on_the_first_line(title: str) -> None:
+    assert _luma()[title].url is None
+
+
+def test_description_links_are_only_used_for_luma_feeds() -> None:
+    events = _luma("https://example.org/feed.ics")
+    assert events["Real Luma format"].url is None

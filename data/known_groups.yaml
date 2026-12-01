@@ -350,8 +350,11 @@
   links:
   - https://nebraskajs.com/
   - https://www.meetup.com/nebraskajs/
+  - https://lu.ma/nebraskajs
+  - https://api.luma.com/ics/get?entity=calendar&id=cal-iLfUS8vuU4cGy9A
   name: Nebraska JS
-  source_ids: []
+  source_ids:
+  - src_nebraskajs
   status: active
 - aliases: []
   area: omaha

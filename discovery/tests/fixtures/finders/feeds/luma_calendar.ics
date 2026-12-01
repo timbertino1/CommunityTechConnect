@@ -10,8 +10,9 @@ SUMMARY:AI demo night: shipping LLM apps
 DTSTART:20261112T000000Z
 DTEND:20261112T020000Z
 LOCATION:Kiewit Luminarium, 345 Riverfront Dr, Omaha, NE 68102
-DESCRIPTION:Local developers demo what they built with LLMs this month.
-URL:https://luma.com/omaha-ai-demo-nov
+DESCRIPTION:Get up-to-date information at: https://luma.com/omaha-ai-demo-nov
+
+Local developers demo what they built with LLMs this month.
 END:VEVENT
 BEGIN:VEVENT
 UID:evt-omaha-builders-cloud@lu.ma
@@ -20,7 +21,8 @@ SUMMARY:Cloud cost teardown workshop
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
 LOCATION:Mammel Hall, 6708 Pine St, Omaha, NE 68182
-DESCRIPTION:Hands-on cloud infrastructure workshop for software developers.
-URL:https://luma.com/omaha-cloud-dec
+DESCRIPTION:Get up-to-date information at: https://luma.com/omaha-cloud-dec
+
+Hands-on cloud infrastructure workshop for software developers.
 END:VEVENT
 END:VCALENDAR

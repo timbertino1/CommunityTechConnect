@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Luma//Test Group//EN
+X-WR-CALNAME:Test Group
+X-WR-CALDESC:Luma Calendar
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+DTSTART:20261111T000000Z
+DTEND:20261111T023000Z
+DTSTAMP:20261018T005305Z
+ORGANIZER;CN="Host Name":MAILTO:calendar-invite@lu.ma
+UID:evt-aaaaaaaaaaaaaaa@events.lu.ma
+SUMMARY:Real Luma format
+DESCRIPTION:Get up-to-date information at: https://luma.com/nebras-1l0a\n
+ \nAddress:\nDon't Panic Labs\nLincoln\, NE\nUnited States\n\nHosted by Ho
+ st Name
+LOCATION:Don't Panic Labs\, 330 S 21st St Ste 200\, Lincoln\, NE 68510\, USA
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261112T000000Z
+DTEND:20261112T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-bbbbbbbbbbbbbbb@events.lu.ma
+SUMMARY:Old lu.ma address
+DESCRIPTION:Get up-to-date information at: https://lu.ma/abc123\n\nAddress:
+ \nOmaha\, NE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261113T000000Z
+DTEND:20261113T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-ccccccccccccccc@events.lu.ma
+SUMMARY:Explicit URL wins
+URL:https://luma.com/explicit-url
+DESCRIPTION:Get up-to-date information at: https://luma.com/from-description
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261114T000000Z
+DTEND:20261114T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-ddddddddddddddd@events.lu.ma
+SUMMARY:Link to another site
+DESCRIPTION:Get up-to-date information at: https://evil.example/luma.com/x
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261115T000000Z
+DTEND:20261115T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-eeeeeeeeeeeeeee@events.lu.ma
+SUMMARY:Plain http link
+DESCRIPTION:Get up-to-date information at: http://luma.com/insecure
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261116T000000Z
+DTEND:20261116T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-fffffffffffffff@events.lu.ma
+SUMMARY:Link not on the first line
+DESCRIPTION:Free pizza!\nGet up-to-date information at: https://luma.com/sneaky
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261117T000000Z
+DTEND:20261117T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-ggggggggggggggg@events.lu.ma
+SUMMARY:Lookalike host
+DESCRIPTION:Get up-to-date information at: https://luma.com.evil.example/x
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261118T000000Z
+DTEND:20261118T020000Z
+DTSTAMP:20261018T005305Z
+UID:evt-hhhhhhhhhhhhhhh@events.lu.ma
+SUMMARY:Credentials in the link
+DESCRIPTION:Get up-to-date information at: https://user@luma.com/x
+END:VEVENT
+END:VCALENDAR
