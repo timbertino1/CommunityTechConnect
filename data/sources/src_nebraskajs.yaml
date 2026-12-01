@@ -1,0 +1,22 @@
+added_at: '2026-11-30'
+approved_count: 0
+check_interval_hours: 12
+connector: ical
+default_area: omaha
+feed_url: null
+follow_links: null
+found_via: link_graph
+html_rules: null
+id: src_nebraskajs
+name: NebraskaJS
+notes: 'Luma calendar iCal feed (gate V3: the official feed only, never Luma pages). Discovery found lu.ma/nebraskajs
+  linked from nebraskajs.com; the owner copied the feed link from Luma 2026-11-30. On probation like other
+  hand-added sources.'
+organizer_id: org_nebraskajs
+origin: admin
+rate_limit_seconds: 10
+rejected_count: 0
+status: active
+trust: probationary
+updated_at: null
+url: https://api.luma.com/ics/get?entity=calendar&id=cal-iLfUS8vuU4cGy9A

@@ -12,6 +12,7 @@ import re
 from collections.abc import Callable, Iterable
 from datetime import UTC, date, datetime, time, timedelta
 from typing import Any, ClassVar, Final
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 import icalendar
@@ -34,6 +35,14 @@ ICAL_CONTENT_TYPES: Final = frozenset(
         "text/plain",
         "application/octet-stream",
     }
+)
+# Luma's calendar feeds (gate V3) carry no URL property. Each event's description starts with
+# "Get up-to-date information at: <its Luma page>", so for those feeds only, that first line names
+# the event page: https, on luma.com or lu.ma, a plain path, nothing else. Normalize rechecks it.
+LUMA_FEED_HOSTS: Final = frozenset({"api.lu.ma", "api.luma.com"})
+_LUMA_LINK: Final = re.compile(
+    r"\AGet up-to-date information at: (https://(?:luma\.com|lu\.ma)/[A-Za-z0-9][A-Za-z0-9_-]{0,100})"
+    r"(?=\s|\Z)"
 )
 _ONLINE: Final = re.compile(
     r"(?i)\b(online|virtual|zoom|webinar|livestream|teams\.microsoft|meet\.google)\b"
@@ -72,13 +81,14 @@ class IcalConnector:
             return ParseResult([], ["not a readable iCal feed: no VCALENDAR"])
 
         calendar_tz = _text(calendar.get("X-WR-TIMEZONE"), 100) or None
+        luma = urlsplit(source.feed_url or source.url).hostname in LUMA_FEED_HOSTS
         repeating = _repeating_uids(calendar)
         components = _expand(calendar, payload.fetched_at, warnings)
 
         listings: list[RawListing] = []
         seen: set[tuple[str | None, str]] = set()
         for component in components:
-            listing = _listing(component, calendar_tz, repeating, warnings)
+            listing = _listing(component, calendar_tz, repeating, warnings, luma=luma)
             if listing is None:
                 continue
             key = (listing.external_id, listing.start.isoformat())
@@ -118,6 +128,8 @@ def _listing(
     calendar_tz: str | None,
     repeating: set[str],
     warnings: list[str],
+    *,
+    luma: bool = False,
 ) -> RawListing | None:
     uid = _text(event.get("UID"), 500) or None
     label = uid or "an event"
@@ -158,10 +170,14 @@ def _listing(
         description = description[:MAX_DESCRIPTION_CHARS]
     location = _text(event.get("LOCATION"), MAX_SHORT_CHARS) or None
     status = str(event.get("STATUS", "")).upper()
+    url = _text(event.get("URL"), MAX_SHORT_CHARS) or None
+    if url is None and luma and description:
+        found = _LUMA_LINK.match(description)
+        url = found.group(1) if found else None
 
     return RawListing(
         external_id=external_id,
-        url=_text(event.get("URL"), MAX_SHORT_CHARS) or None,
+        url=url,
         title=title,
         start=start_dt,
         end=end_dt,

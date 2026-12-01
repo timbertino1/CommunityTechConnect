@@ -19,6 +19,12 @@
   id: org_ne-women-of-color-in-tech
   name: Nebraska Women of Color in Tech
   url: https://www.meetup.com/nebraska-women-of-color-in-tech-meetup-group/
+- aliases:
+  - Nebraska JS
+  home_city: Omaha
+  id: org_nebraskajs
+  name: NebraskaJS
+  url: https://nebraskajs.com/
 - aliases: []
   home_city: Omaha
   id: org_nenug
