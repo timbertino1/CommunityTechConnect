@@ -94,6 +94,20 @@
     "title": "New website connects communities with data, tools to thrive"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_0c505a8d68d2",
+    "links": [
+      "https://www.newswise.com/articles/artificial-intelligence-use-doubles-in-rural-nebraska-poll-shows"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Artificial Intelligence Use Doubles in Rural Nebraska, Poll Shows | Newswise"
+  },
+  {
     "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
@@ -108,7 +122,7 @@
     "title": "Chat AI Meetup – Exploring Generative AI - Digital Lincoln"
   },
   {
-    "attempts": 3,
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -162,6 +176,20 @@
     "title": "StartupLNK monthly Founder and Friends networking happy hour"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_15599b149767",
+    "links": [
+      "https://biztechmagazine.com/article/2014/09/first-national-bank-omaha-discovers-tech-talent-through-hackathons"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "First National Bank of Omaha Discovers Tech Talent Through Hackathons | BizTech Magazine"
+  },
+  {
     "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
@@ -190,7 +218,7 @@
     "title": "Chat AI Meetup – Exploring Generative AI | Digital Lincoln — Digital Lincoln"
   },
   {
-    "attempts": 3,
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -270,6 +298,20 @@
     "title": "Startup Week Launch Party in Ashland"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_1c95f457c98b",
+    "links": [
+      "https://securityboulevard.com/2026/04/nebraska-cybersecurity-leadership-spotlight"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Nebraska Cybersecurity Leadership Spotlight - Security Boulevard"
+  },
+  {
     "attempts": 4,
     "channel": "news",
     "date_hint": null,
@@ -282,7 +324,7 @@
     "title": "The post updates from around the ecosystem, October 21 appeared first on Silicon Prairie News."
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -296,7 +338,7 @@
     "title": "ITS hosting cybersecurity awareness month events - Nebraska Today"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -310,7 +352,21 @@
     "title": "Q&A with Lincoln TMT Managing Director Don More"
   },
   {
-    "attempts": 1,
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_1f02da1c6aaa",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/gis-council/meetings/docs/2016/03-02-2016-minutes-gis.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://nitc.nebraska.gov/advisory-groups/gis-council/meetings/docs/2016/03-02-2016-minutes-gis.pdf"
+  },
+  {
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -336,7 +392,7 @@
     "title": "Startup Week registrations and festivities across Omaha, Lincoln and Ashland"
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -350,7 +406,7 @@
     "title": "Happenings in Python Usergroups: Omaha Python Users Group, May 10 -- User Group Meeting Notes"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "news",
     "date_hint": "Wednesday, Dec. 9",
     "event_id": null,
@@ -376,7 +432,7 @@
     "title": "The Techstars Founder Catalyst Program Showcase"
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "news",
     "date_hint": null,
     "event_id": null,
@@ -388,7 +444,7 @@
     "title": "No upcoming Nebraska tech events found in the provided text"
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -484,6 +540,34 @@
     "place_hint": null,
     "resolution": "discarded",
     "title": "Local Cybersecurity Meetups Near You | Rapid7 Blog"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_3472ffdaa331",
+    "links": [
+      "https://siliconprairienews.com/2025/10/oma-x-ai-brings-omaha-together-to-learn-build-and-lead-with-artificial-intelligence"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "OMA x AI brings Omaha together to learn, build and lead with artificial intelligence - Silicon Prairie News"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_365620afb613",
+    "links": [
+      "https://learn-powershell.net/2014/06/16/powershell-user-group-in-omaha-nebraska"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "PowerShell User Group in Omaha Nebraska! | Learn Powershell | Achieve More"
   },
   {
     "attempts": 0,
@@ -588,6 +672,34 @@
     "place_hint": "Omaha, NE",
     "resolution": "discarded",
     "title": "MCC Small Business Development Center in Omaha is hosting a free workshop on Thursday, Oct. 29, to help entrepreneurs determine if owning a franchise is right for them"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_40bb005aa444",
+    "links": [
+      "https://ruralradio.com/kneb-fm/news/poll-shows-ai-usage-doubles-in-rural-nebraska"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Poll Shows AI Usage Doubles in Rural Nebraska"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_412a52ce0c7e",
+    "links": [
+      "https://strictly-business.com/news/business/eighth-annual-lincoln-hour-of-code-tech-fair"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Eighth Annual Lincoln Hour of Code & Tech Fair - Strictly Business Magazine | Lincoln"
   },
   {
     "attempts": 4,
@@ -742,6 +854,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_511a6d2d2ea0",
+    "links": [
+      "https://www.unomaha.edu/news/2025/08/oma-x-ai-to-explore-the-practical-power-of-artificial-intelligence.php"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "OMA x AI to Explore the Practical Power of Artificial Intelligence | News | University of Nebraska at Omaha"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_533b272ee4ce",
     "links": [
       "https://python-groups.blogspot.com/2007/06/omaha-python-users-group-june-14.html"
@@ -778,6 +904,20 @@
     "place_hint": "Catalyst Omaha",
     "resolution": "discarded",
     "title": "PowerPath Collective AI skills event"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_590195c8b663",
+    "links": [
+      "https://techomaha.com/2020/01/robyn-messerly-journey-to-the-cloud"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Robyn Messerly – Journey to the Cloud | Tech Omaha"
   },
   {
     "attempts": 1,
@@ -821,6 +961,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_64d6cb39923d",
+    "links": [
+      "https://news.unl.edu/article/artificial-intelligence-use-doubles-in-rural-nebraska-poll-shows"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Artificial intelligence use doubles in rural Nebraska, poll shows | Nebraska Today"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": null,
     "event_id": null,
@@ -842,6 +996,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "No events found in the provided text"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_6835e78b0c46",
+    "links": [
+      "https://www.nucamp.co/blog/coding-bootcamp-omaha-ne-learn-to-code-in-omaha-beginners-guide-to-programming-languages"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Learn to Code in Omaha: Beginner's Guide to Programming Languages"
   },
   {
     "attempts": 3,
@@ -1068,6 +1236,20 @@
     "title": "LaunchLNK applications open until Oct. 16 for $20,000 non-dilutive grants for Lincoln startups"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_82f7bf41856a",
+    "links": [
+      "https://www.education.ne.gov/wp-content/uploads/2017/11/Lincoln-Omaha-Entrepreneurship-Resources.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://www.education.ne.gov/wp-content/uploads/2017/11/Lincoln-Omaha-Entrepreneurship-Resources.pdf"
+  },
+  {
     "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
@@ -1094,6 +1276,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "New website connects communities with data, tools to thrive | Nebraska Today"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_883a492dd535",
+    "links": [
+      "https://www.cune.edu/news/tech-edge-conference-hosted-concordia-university-nebraska-partnership-university-nebraska-lincoln"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Tech EDGE Conference hosted by Concordia University, Nebraska in partnership with University of Nebraska-Lincoln :: Concordia University, Nebraska"
   },
   {
     "attempts": 0,
@@ -1164,6 +1360,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_90ea423e7b91",
+    "links": [
+      "https://careerkarma.com/blog/online-swift-courses"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Where to Find the Best Online Swift Courses, Classes, and Training"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_930af79a6713",
     "links": [
       "https://siliconprairienews.com/2014/10/startup-week-lincoln-highlights"
@@ -1212,6 +1422,20 @@
     "place_hint": "Omaha, Lincoln and Ashland",
     "resolution": "discarded",
     "title": "Startup Week festivities"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_98afeb44acc8",
+    "links": [
+      "https://siliconprairienews.com/2025/03/aim-institute-revives-the-infotec-conference-this-spring"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "AIM Institute revives the Infotec conference this spring - Silicon Prairie News"
   },
   {
     "attempts": 2,
@@ -1280,6 +1504,20 @@
     "place_hint": null,
     "resolution": "discarded",
     "title": "Entering the Age of the AI Economy - Lincoln International LLC"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_a16256cbdc72",
+    "links": [
+      "https://thecloudmarathoner.com/index.php/2021/11/06/azure-bicep-presentation-for-omaha-azure-user-group"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Azure Bicep presentation for Omaha Azure User Group – Cloud Marathoner's Journey"
   },
   {
     "attempts": 0,
@@ -1352,6 +1590,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_a82145c06c7d",
+    "links": [
+      "https://www.1011now.com/2026/10/28/artificial-intelligence-use-doubles-rural-nebraska-poll-shows"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Artificial intelligence use doubles in rural Nebraska, poll shows"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_a850574b6ec2",
     "links": [
       "https://nebraskapublicmedia.org/en/news/news-articles/omaha-officials-announce-four-affordable-housing-projects-as-part-of-40-million-investment"
@@ -1384,6 +1636,32 @@
     "place_hint": "Catalyst Omaha",
     "resolution": "discarded",
     "title": "PowerPath Collective free event to meet with local business support resources and learn basic AI skills"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_aeaefde6deb1",
+    "links": [
+      "https://unomaha.edu/news/2025/09/new-oma-x-ai-conference-keynote-speakers-breakout-presenters-announced.php"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "NEW: OMA x AI Conference Keynote Speakers, Breakout Presenters Announced | News | University of Nebraska at Omaha"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Dec. 5-6 (open house)",
+    "event_id": null,
+    "id": "men_aec66da41de2",
+    "links": [],
+    "organizer_hint": "Silicon Prairie News (as the source of the post)",
+    "place_hint": "Hot Shops Art Center, Omaha",
+    "resolution": "unresolved",
+    "title": "Prairie Portraits: James Hermsen"
   },
   {
     "attempts": 0,
@@ -1466,6 +1744,20 @@
     "place_hint": "Nebraska",
     "resolution": "unresolved",
     "title": "Early-bird registration ends Nov. 30 for 2027 Nebraska Women in STEM Conference"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_b76f255857bb",
+    "links": [
+      "https://news.unl.edu/article/from-idea-to-startup-workshop-slated-for-july-22-23"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "'From Idea to Startup' workshop slated for July 22-23 | Nebraska Today"
   },
   {
     "attempts": 0,
@@ -1598,6 +1890,20 @@
     "place_hint": "Omaha",
     "resolution": "discarded",
     "title": "UNO public discussion on AI in organizations"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_ccaa53624b94",
+    "links": [
+      "https://www.education.ne.gov/wp-content/uploads/2017/07/Lincoln-Omaha-Startup-Resources-Directory.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://www.education.ne.gov/wp-content/uploads/2017/07/Lincoln-Omaha-Startup-Resources-Directory.pdf"
   },
   {
     "attempts": 0,
@@ -1840,6 +2146,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_eb8b479eedd0",
+    "links": [
+      "https://www.nucamp.co/blog/coding-bootcamp-lincoln-ne-top-10-strategies-for-networking-your-way-into-lincolns-tech-scene"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Top 10 Strategies for Networking Your Way into Lincoln's Tech Scene"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_ed725957aa8e",
     "links": [
       "https://business.unl.edu/news/sold-out-emerging-tech-conference-features-industry-innovators"
@@ -1917,6 +2237,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_f4ebe1fb361b",
+    "links": [
+      "https://www.w3.org/2010/10/flyer-omweb.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://www.w3.org/2010/10/flyer-omweb.pdf"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "June 12, 2027",
     "event_id": null,
@@ -1980,6 +2314,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Omaha conference highlights hacking as a cybersecurity tool"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_fc1e8c8f27b2",
+    "links": [
+      "https://computing.unl.edu/news/student-organizations-co-host-cornhacks-hackathon"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Student organizations to co-host CornHacks hackathon | School of Computing | Nebraska"
   },
   {
     "attempts": 0,
