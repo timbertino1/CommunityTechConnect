@@ -125,7 +125,7 @@
   cadence_days: null
   last_searched: '2026-11-09T22:21:27Z'
   links:
-  - https://groups.drupal.org/nebraska
+  - https://api.luma.com/ics/get?entity=calendar&id=cal-2L9MHoAxpavLFlw
   name: Drupal Nebraska
   source_ids:
   - src_drupal-nebraska
