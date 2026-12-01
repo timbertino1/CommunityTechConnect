@@ -254,7 +254,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-21T02:04:10Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: Learn Swift Omaha
   source_ids: []
@@ -262,7 +262,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-10-21T02:04:10Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: Lincoln Chamber of Commerce
   source_ids: []
@@ -280,7 +280,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-10-23T00:12:04Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://allevents.in/lincoln/meetups
   name: Meetups in Lincoln | Networking & Community Groups
@@ -300,7 +300,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: Nebraska Code Camp
   source_ids: []
@@ -308,7 +308,7 @@
 - aliases: []
   area: null
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: Nebraska Cybersecurity Conference
   source_ids: []
@@ -316,7 +316,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: Nebraska Data and Analytics Forum
   source_ids: []
@@ -334,7 +334,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://innovate.unl.edu/
   name: Nebraska Innovation Campus
@@ -380,7 +380,7 @@
   - Nebraska Code
   area: lincoln
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://nebraskacode.amegala.com/
   name: Nebraska.Code()
@@ -389,7 +389,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://www.nebraskacert.org/
   name: NEbraskaCERT
@@ -543,7 +543,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://omahamakergroup.org/
   name: Omaha Maker Group
@@ -712,7 +712,7 @@
   - Omaha Web Developers
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: OMWEB
   source_ids: []
@@ -720,7 +720,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://owasp.org/chapters/omaha
   name: OWASP Omaha
@@ -749,7 +749,7 @@
   - Omaha Salesforce Developers
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links: []
   name: Salesforce Developer Group, Omaha
   source_ids: []
@@ -768,7 +768,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T01:24:40Z'
+  last_searched: '2026-12-01T01:58:40Z'
   links:
   - https://dev.events/meetups/NA/US/NE/Omaha/tech
   name: Tech meetups in Omaha 2026 / 2027
