@@ -143,6 +143,53 @@
     "all_day": false,
     "area": "omaha",
     "categories": [
+      "cloud-devops"
+    ],
+    "changed_at": null,
+    "end": "2026-12-03T01:00:00Z",
+    "first_seen": "2026-12-03T14:34:17Z",
+    "id": "evt_bb6feba5cead",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-03T14:34:17Z",
+    "listings": [
+      {
+        "content_hash": "909010edb139eb868d81a2e6a847f001e95f7b169bedab9b29349701d601f28f",
+        "external_id": "https://www.meetup.com/omaha-azure-user-group/events/317657701/",
+        "last_seen": "2026-12-03T14:34:17Z",
+        "missing_runs": 0,
+        "source_id": "src_omaha-azure",
+        "url": "https://www.meetup.com/omaha-azure-user-group/events/317657701/"
+      }
+    ],
+    "location": {
+      "address": "Improving, 18881 W Dodge Rd Ste 120E, Elkhorn, NE 68022, USA, Elkhorn, NE",
+      "city": "Elkhorn",
+      "online": false,
+      "state": "NE",
+      "venue": "Improving"
+    },
+    "organizer_id": "org_omaha-azure",
+    "original_unavailable": false,
+    "original_url": "https://www.meetup.com/omaha-azure-user-group/events/317657701/",
+    "published_at": "2026-12-03T14:34:17Z",
+    "review_state": "published",
+    "series_key": null,
+    "slug": "the-art-of-possible-federating-unstructured-data-2026-12-02",
+    "source_tz": "America/Chicago",
+    "start": "2026-12-03T00:00:00Z",
+    "status": "scheduled",
+    "summary": "**Aaron M. Hirsch** **Principal Systems Engineer, Qumulo** **Aaron is a technology leader with more than 25 years of experience in technology. He has spent",
+    "title": "The Art of Possible: Federating Unstructured Data",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": false,
+    "area": "omaha",
+    "categories": [
       "ai-ml"
     ],
     "changed_at": null,
@@ -153,12 +200,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-01T01:10:23Z",
+    "last_verified": "2026-12-03T14:34:17Z",
     "listings": [
       {
         "content_hash": "99403ef16d03a472ec9d783dafb89507870728467fa71fec5982506830a3c2bd",
         "external_id": "https://www.meetup.com/ai_omaha/events/317492877/",
-        "last_seen": "2026-12-01T01:10:23Z",
+        "last_seen": "2026-12-03T14:34:17Z",
         "missing_runs": 1,
         "source_id": "src_ai-omaha",
         "url": "https://www.meetup.com/ai_omaha/events/317492877/"
@@ -246,12 +293,12 @@
     "inferred": [
       "categories"
     ],
-    "last_verified": "2026-12-01T01:10:23Z",
+    "last_verified": "2026-12-03T14:34:17Z",
     "listings": [
       {
         "content_hash": "bc81a6856a982df9e7009d50995fc9d29643c2df6e34a5efa7b70d94d15e772b",
         "external_id": "evt-odjRwrfpI64AGKI@events.lu.ma",
-        "last_seen": "2026-12-01T01:10:23Z",
+        "last_seen": "2026-12-03T14:34:17Z",
         "missing_runs": 1,
         "source_id": "src_nebraskajs",
         "url": "https://luma.com/nebras-vsra"
@@ -277,6 +324,54 @@
     "summary": "Get up-to-date information at: https://luma.com/nebras-vsra Address: Improving Improving is on the east/right side of the building on the first floor. The glass doors should be unlocked. Head straight in. If they are locked, message the discord and we should see it. Chicago Precinct, NE United States Hosted by Kevin Van Cott & Nick Nisi",
     "title": "AI Loves Design Patterns (Too Much) + Fly Code Review - Omaha",
     "tz_assumed": false,
+    "visibility": "shown"
+  },
+  {
+    "all_day": false,
+    "area": "omaha",
+    "categories": [
+      "software-dev",
+      "networking-infra"
+    ],
+    "changed_at": null,
+    "end": "2026-12-09T01:00:00Z",
+    "first_seen": "2026-12-03T14:34:17Z",
+    "id": "evt_074b91bb2353",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-03T14:34:17Z",
+    "listings": [
+      {
+        "content_hash": "211d650b08523e2e968a00098fad523f0bde3b3156e348f1eb90da4570c4cc1c",
+        "external_id": "https://www.meetup.com/prairie-python/events/317673445/",
+        "last_seen": "2026-12-03T14:34:17Z",
+        "missing_runs": 1,
+        "source_id": "src_prairie-python",
+        "url": "https://www.meetup.com/prairie-python/events/317673445/"
+      }
+    ],
+    "location": {
+      "address": "Improving, 18881 W Dodge Road Suite 120E, Omaha, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Improving"
+    },
+    "organizer_id": "org_prairie-python",
+    "original_unavailable": false,
+    "original_url": "https://www.meetup.com/prairie-python/events/317673445/",
+    "published_at": "2026-12-03T14:34:17Z",
+    "review_state": "published",
+    "series_key": null,
+    "slug": "prairie-python-meetup-2026-12-08",
+    "source_tz": "America/Chicago",
+    "start": "2026-12-08T23:30:00Z",
+    "status": "scheduled",
+    "summary": "Our next meeting is Tuesday, December 8th! Schedule: Social Networking 5:30pm - 6pm Talk 6pm - 6:30pm More networking! 6:30pm - 7pm December's talk is by",
+    "title": "Prairie Python Meetup",
+    "tz_assumed": true,
     "visibility": "shown"
   },
   {
@@ -432,12 +527,12 @@
     "inferred": [
       "area"
     ],
-    "last_verified": "2026-12-01T01:10:23Z",
+    "last_verified": "2026-12-03T14:34:17Z",
     "listings": [
       {
         "content_hash": "1ddfcab243c90f64befb835bf937009c042d9e2e4cf4d27f5e1cd5afbd488e0b",
         "external_id": "2004136839236",
-        "last_seen": "2026-12-01T01:10:23Z",
+        "last_seen": "2026-12-03T14:34:17Z",
         "missing_runs": 1,
         "source_id": "src_tech-omaha",
         "url": "https://www.eventbrite.com/e/tech-omaha-winter-party-2026-tickets-2004136839236"
@@ -572,20 +667,20 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-01T01:10:23Z",
+    "last_verified": "2026-12-03T14:34:17Z",
     "listings": [
       {
         "content_hash": "74cffbbda8a4172fa34b57971b5e339624e06b28b1e4e5785408338122ace80e",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftyjcqbnb/",
         "last_seen": "2026-11-20T18:55:50Z",
-        "missing_runs": 22,
+        "missing_runs": 23,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftyjcqbnb/"
       },
       {
         "content_hash": "76d3fce6f1c3706593643a1cc849e726aa6db89022e212968699f1aaf95c93cb",
         "external_id": "https://www.meetup.com/ngda-omaha/events/317521337/",
-        "last_seen": "2026-12-01T01:10:23Z",
+        "last_seen": "2026-12-03T14:34:17Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/317521337/"
@@ -674,12 +769,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-01T01:10:23Z",
+    "last_verified": "2026-12-03T14:34:17Z",
     "listings": [
       {
         "content_hash": "9082520c09934489bb14baac73b98cb479f2d0238b9594777ac3b75302c3d0da",
         "external_id": "https://www.meetup.com/witheartland/events/317505151/",
-        "last_seen": "2026-12-01T01:10:23Z",
+        "last_seen": "2026-12-03T14:34:17Z",
         "missing_runs": 1,
         "source_id": "src_with",
         "url": "https://www.meetup.com/witheartland/events/317505151/"
