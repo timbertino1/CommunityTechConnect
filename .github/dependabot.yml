@@ -11,6 +11,12 @@ updates:
     # npm installs). Dependabot security updates are not delayed by this.
     cooldown:
       default-days: 14
+    ignore:
+      # nh3 0.3.8 is ~150x slower on long runs of "&" (0.3 s -> ~50 s for 2M chars), which
+      # tests/security/test_sanitize.py catches as a DoS risk (PR #287). Remove once a later
+      # release passes that test.
+      - dependency-name: "nh3"
+        versions: ["0.3.8"]
 
   - package-ecosystem: "npm"
     directory: "/web"
