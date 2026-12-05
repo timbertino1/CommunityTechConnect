@@ -3,8 +3,8 @@
 **Date:** 2026-11-09 (America/Chicago)
 **Task:** T031 (`specs/002-event-feeds/quickstart.md` §2–§4)
 **Deployed:** PR #179, `main` at 41e2fc3, Deploy site run 42636485522
-**Result:** **Passed**, with one observation still to make: the first new event published
-after launch should appear exactly once (below).
+**Result:** **Passed**. The one observation left open at launch (a newly published event appears
+exactly once) was confirmed on live data on 2026-12-04 (below).
 
 Owner decision (2026-11-09): check typical feed readers only; classic Outlook and Slack are not
 part of this checkpoint. The feeds page still mentions them as options.
@@ -28,13 +28,20 @@ part of this checkpoint. The feeds page still mentions them as options.
 | Autodiscovery on `https://netechconnect.com/` | `<link rel="alternate" type="application/atom+xml" … href="/feeds/all.xml">` | **Present** (FR-010) |
 | Home page → `/feeds/` | ≤ 2 clicks (SC-004) | **1 click**: "Follow new events" in the hero, and "Follow" in every footer; `/feeds/` returns 200 |
 
-## Still to observe
+## Observed after launch
 
-- **First new item.** The next discovery run that publishes a new event should add exactly one
-  entry, and a refresh with no event changes should add none (SC-001, SC-007). The bytes check
-  above already shows unchanged data gives an unchanged file; this confirms it on live data.
-  Note: events published before feature 002 have no `published_at`, so their entries use
-  `first_seen` as the listed time; new events and approvals record `published_at` from #175 on.
+- **First new items (confirmed 2026-12-04, T033).** Live `https://netechconnect.com/feeds/all.xml`
+  has 9 entries, newest-listed first. Events published after launch each appear once, at the
+  top, with the `published_at` their run recorded: Prairie Python Meetup (published
+  2026-12-03T14:34Z, data PR #278) and NebraskaJS's "AI Loves Design Patterns (Too Much)"
+  (2026-12-01T01:23Z, approved in review PR #272). The older entries kept their listed times
+  through those rebuilds, so a rebuild with no change to them showed no new items (SC-001,
+  SC-007). An event that had already ended by the build (Omaha Azure User Group, Dec 2) was
+  correctly left out (SC-002). Events published before feature 002 still use `first_seen` as
+  their listed time, as designed.
+
+## Optional
+
 - **A reader app.** Paste `https://netechconnect.com/` into any feed reader (Feedly, Inoreader,
   NetNewsWire, Thunderbird…) to confirm it offers "NETechConnect: all events". Optional; the
   validator and `feedparser` results above are what readers rely on.
