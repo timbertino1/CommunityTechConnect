@@ -4,7 +4,7 @@
 
 **Created**: 2026-10-16
 
-**Status**: Draft (clarifications resolved 2026-10-16)
+**Status**: Implemented (clarifications resolved 2026-10-16; all tasks done except T100, newsletters, deferred by the owner)
 
 **Input**: User description: "Automatically discover community tech events across Nebraska (with Omaha and Lincoln as the focus) and show upcoming and past events in a list view and a calendar view, with each event linking to its original event page. Examples of Categories of tech events should include but not limited to networking coding programming information security AI etc."
 

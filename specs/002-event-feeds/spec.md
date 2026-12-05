@@ -4,7 +4,7 @@
 
 **Created**: 2026-11-07
 
-**Status**: Draft
+**Status**: Implemented (live since 2026-11-09; checkpoint `docs/checkpoints/feeds.md`)
 
 **Input**: User description: "Event feeds: publish Atom/RSS feeds so people can follow new NETechConnect events in a feed reader, Outlook, Slack/Teams, or a feed-to-email service of their choice. One feed for all events (/feeds/all.xml) and one feed per category (one for each of the 11 categories in data/categories.yaml, e.g. /feeds/ai-ml.xml). No per-area/city feeds for now. Each entry carries only what a listing card already shows (title, date/time in Central time, place, organizer, short plain-text description, link to the organizer's original event page as the primary link, plus the NETechConnect event page). Feeds are static files rebuilt on every site build; no sign-up, no forms, no Workers, no storage, and no personal data of any kind. Feed text from sources must be escaped as plain text (no HTML) so source content cannot inject markup into readers. Make feeds discoverable: a "Follow" / feed link per category on the site and an autodiscovery link tag. Constitution Principle II bans calendar subscriptions and reminders; feeds are not calendar subscriptions, so the constitution needs a one-line clarification that new-event feeds are allowed while iCal/calendar subscriptions remain banned. Owner wants this low-risk, near-zero admin."
 

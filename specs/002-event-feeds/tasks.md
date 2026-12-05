@@ -197,3 +197,9 @@ Then: T014 feeds.py → T015 build.py; T016 web/_headers in parallel.
 | Event timestamps | T002–T009 |
 | Feeds | T010–T030 |
 | Checkpoint + build log | T031–T032 |
+
+---
+
+## Phase 7: Convergence
+
+- [X] T033 Close the "Still to observe: first new item" note in `docs/checkpoints/feeds.md` with the live observation of a newly published event appearing once in `/feeds/all.xml`, newest-listed first, with its recorded `published_at` per SC-001, SC-007 (partial)
