@@ -14,7 +14,7 @@
   - AGILE FOR DEFENSE
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://www.meetup.com/Agile-for-Defense/
   name: Agile for Defense
@@ -56,7 +56,7 @@
   - Beer and Code
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://www.beerandcode.org/
   name: Beer && Code
@@ -90,7 +90,7 @@
   - DATA SCIENCE AND BIG DATA OMAHA
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://www.meetup.com/Omaha-Big-Data-Meetup-Midwest-Big-Data-Hub/
   name: Data Science and Big Data Omaha
@@ -134,7 +134,7 @@
   - ENTERPRISE ARCHITECTURE COMMUNITY
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links: []
   name: Enterprise Architecture Community
   source_ids: []
@@ -198,7 +198,7 @@
   - HEARTLAND ORACLE USER GROUP
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://heartlandoug.org/
   name: Heartland Oracle User Group
@@ -226,7 +226,7 @@
   - IoT MIDLANDS
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://www.meetup.com/meetup-group-hDqQvvhT/
   name: IoT Midlands
@@ -272,6 +272,16 @@
   cadence_days: null
   last_searched: null
   links:
+  - https://campusevents.charlotte.edu/event/lincoln-financials-codelinc-24-hour-hackathon
+  name: Lincoln Financial’s codeLinc (24-hour hackathon) - University of North Carolina at Charlotte
+  source_ids:
+  - src_campusevents-charlotte-edu
+  status: active
+- aliases: []
+  area: lincoln
+  cadence_days: null
+  last_searched: null
+  links:
   - https://www.meetup.com/lincoln-code/events/
   name: Lincoln.Code
   source_ids:
@@ -291,7 +301,7 @@
   - NEBRASKA CERT
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://www.nebraskacert.com/
   name: Nebraska CERT
@@ -421,7 +431,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links: []
   name: Omaha Apache Kafka Meetup
   source_ids: []
@@ -431,7 +441,7 @@
   - Omaha VMUG
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links: []
   name: Omaha Area VMware User Group
   source_ids: []
@@ -450,7 +460,7 @@
   - OMAHA CODING WOMEN
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-02T21:34:31Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://omahacodingwomen.com/
   name: Omaha Coding Women
@@ -708,6 +718,16 @@
   name: Omaha Women in Machine Learning
   source_ids: []
   status: active
+- aliases: []
+  area: omaha
+  cadence_days: null
+  last_searched: null
+  links:
+  - https://securitycalendar.com/omaha-ne.html
+  name: Omaha, NE Cybersecurity Events, Meetups & Conferences | SecurityCalendar.com
+  source_ids:
+  - src_securitycalendar-com
+  status: active
 - aliases:
   - Omaha Web Developers
   area: omaha
@@ -799,7 +819,7 @@
   - UNO
   area: omaha
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://events.unomaha.edu/
   name: University of Nebraska Omaha
@@ -820,7 +840,7 @@
   - UX HAPPY HOUR BOOK CLUB
   area: omaha
   cadence_days: null
-  last_searched: null
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://www.meetup.com/UX-Happy-Hour-Book-Club/
   name: UX Happy Hour Book Club
@@ -830,7 +850,7 @@
   - Women in CyberSecurity Nebraska
   area: null
   cadence_days: null
-  last_searched: '2026-10-22T00:34:52Z'
+  last_searched: '2026-12-08T01:39:16Z'
   links: []
   name: WiCyS Nebraska
   source_ids: []
@@ -851,7 +871,7 @@
   - WordPress Omaha
   area: omaha
   cadence_days: null
-  last_searched: null
+  last_searched: '2026-12-08T01:39:16Z'
   links:
   - https://wpomaha.org/
   - https://www.meetup.com/WP-Omaha/

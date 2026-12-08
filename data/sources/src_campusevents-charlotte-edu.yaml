@@ -1,0 +1,20 @@
+added_at: '2026-12-08'
+approved_count: 0
+check_interval_hours: 12
+connector: ical
+default_area: lincoln
+feed_url: https://campusevents.charlotte.edu/event/lincoln-financials-codelinc-24-hour-hackathon.ics
+follow_links: null
+found_via: web_search
+html_rules: null
+id: src_campusevents-charlotte-edu
+name: Lincoln Financial’s codeLinc (24-hour hackathon) - University of North Carolina at Charlotte
+notes: 'Discovered via web search: the page links an iCal feed.'
+organizer_id: null
+origin: discovered
+rate_limit_seconds: 5
+rejected_count: 0
+status: active
+trust: probationary
+updated_at: null
+url: https://campusevents.charlotte.edu/event/lincoln-financials-codelinc-24-hour-hackathon

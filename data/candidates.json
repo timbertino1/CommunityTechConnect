@@ -13,12 +13,13 @@
   {
     "evidence": [
       "web search: Omaha AI user group",
-      "result: AI Omaha: Who’s Leading, Who’s Learning, and Who Businesses Actually Trust"
+      "result: AI Omaha: Who’s Leading, Who’s Learning, and Who Businesses Actually Trust",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
     "url": "https://316strategygroup.com/ai-omaha-who-businesses-trust-for-ai-visibility"
   },
   {
@@ -94,10 +95,11 @@
     "evidence": [
       "gap check: known group with no source: \"Agile for Defense\" Omaha",
       "result: Home - Agile Defense",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://agiledefense.com/"
@@ -108,7 +110,7 @@
       "result: University of Nebraska System"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://ai.nebraska.edu/"
@@ -134,6 +136,17 @@
     "reason": "page returned HTTP 403",
     "result": "needs_review",
     "url": "https://aitinkerers.org/all_cities"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln web development user group",
+      "result: Web development in Lincoln"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://akama.com/USA/NE/Lincoln/web%20development"
   },
   {
     "evidence": [
@@ -235,9 +248,9 @@
       "result: University of Nebraska to host cybersecurity 'hackathon' | AP News"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page returned HTTP 403",
+    "result": "needs_review",
     "url": "https://apnews.com/24ae28ee416044eba06ec560cc135f33"
   },
   {
@@ -277,6 +290,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln AI user group",
+      "result: Lincoln"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://asi1.ai/ai/lincoln"
+  },
+  {
+    "evidence": [
       "web search: Omaha AI meetup",
       "result: AI O.NE"
     ],
@@ -299,6 +323,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"Beer && Code\" Omaha",
+      "result: Bärchen Beer Garden | Benson, Omaha"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://barchenbeer.com/"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Omaha Wine && Code\" Omaha",
       "result: Must-Visit Wine Bar in Omaha, NE | Barroco Wine Bar"
     ],
@@ -307,6 +342,17 @@
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://barrocowinebar.com/"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"Beer && Code\" Omaha",
+      "result: Beer Me! — Code Beer Co. — Lincoln, Nebraska, United States"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://beerme.com/brewery.php"
   },
   {
     "evidence": [
@@ -383,7 +429,7 @@
       "result: Cloud & DevOps Company in Nebraska"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://blurbee.io/locations/us/nebraska/cloud-devops"
@@ -398,6 +444,17 @@
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://bndspn.com/join-meetup"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"UX Happy Hour Book Club\" Omaha",
+      "result: Book Club Happy Hour"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://bookclubhappyhour.com/"
   },
   {
     "evidence": [
@@ -450,33 +507,36 @@
   {
     "evidence": [
       "gap check: known group with no source: \"Learn Swift Omaha\" Omaha",
-      "result: How to Start Learning Swift Programming: A Step-by-Step Guide | Awareness"
+      "result: How to Start Learning Swift Programming: A Step-by-Step Guide | Awareness",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
     "url": "https://cambridgeinfotech.cambridgeinfotech.io/learn-swift-programming-how-to-start-learning-swift-programming-a-step-by-step-guide-awareness"
   },
   {
     "evidence": [
       "web search: Lincoln tech hackathon",
-      "result: Lincoln Financial’s codeLinc (24-hour hackathon) - University of North Carolina at Charlotte"
+      "result: Lincoln Financial’s codeLinc (24-hour hackathon) - University of North Carolina at Charlotte",
+      "sample: 1 of 1 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "relevant Nebraska tech events",
+    "result": "added",
     "url": "https://campusevents.charlotte.edu/event/lincoln-financials-codelinc-24-hour-hackathon"
   },
   {
     "evidence": [
       "gap check: known group with no source: \"Data Science and Big Data Omaha\" Omaha",
       "result: Omaha Data Science Academy (ODSA) - Do more with data ...",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://canlearnsmart.com/"
@@ -506,6 +566,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln data user group",
+      "result: Lincoln County Block Groups, Households by Type (2010) - Catalog"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://catalog-old.data.gov/dataset/lincoln-county-block-groups-households-by-type-2010"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Omaha Data Science\" Omaha",
       "result: Data Science, MS < University of Nebraska Omaha"
     ],
@@ -514,6 +585,28 @@
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://catalog.unomaha.edu/graduate/degree-programs-certificates-minors/data-science"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"Data Science and Big Data Omaha\" Omaha",
+      "result: Data Science"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://catchintelligence.com/software-products/data-science"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln cybersecurity user group",
+      "result: DOL cybersecurity guidance and Lincoln’s cybersecurity program"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://cdn1-originals.webdamdb.com/13193_125977890"
   },
   {
     "evidence": [
@@ -530,12 +623,13 @@
   {
     "evidence": [
       "web search: Nebraska tech workshop",
-      "result: Tech Nebraska Summit 2025 Agenda and Speaker Lineup Announced – KCSR / KBPY"
+      "result: Tech Nebraska Summit 2025 Agenda and Speaker Lineup Announced – KCSR / KBPY",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
     "url": "https://chadronradio.com/tech-nebraska-summit-2025-agenda-and-speaker-lineup-announced"
   },
   {
@@ -578,7 +672,7 @@
       "result: Events | Claude Community NYC"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://claudecommunitynyc.com/events"
@@ -589,7 +683,7 @@
       "result: Events | Clauders"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://clauders.com/events"
@@ -605,6 +699,17 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://cle-ai.com/index.php/meetup-event"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"IoT Midlands\" Omaha",
+      "result: TierPoint Omaha Midlands Data Center, Sarpy County, Nebraska"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://cleanview.co/data-centers/nebraska/tierpoint-omaha-midlands-2160"
   },
   {
     "evidence": [
@@ -635,9 +740,9 @@
       "result: Code One Omaha: First National Bank of Omaha invites all developers, designers, and other talented 3-person teams to participate in a 48 hour hackathon hosted at First National - Devpost"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page returned HTTP 403",
+    "result": "needs_review",
     "url": "https://code-one-omaha-4258.devpost.com/"
   },
   {
@@ -709,6 +814,17 @@
   },
   {
     "evidence": [
+      "web search: Omaha data meetup",
+      "result: Re: In-person meetup? - Page 2 - Databricks Community - 117754"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://community.databricks.com/t5/omaha-nebraska/in-person-meetup/m-p/132843"
+  },
+  {
+    "evidence": [
       "web search: Omaha cloud user group",
       "result: Omaha - Fabric User Groups"
     ],
@@ -776,6 +892,28 @@
   },
   {
     "evidence": [
+      "web search: Omaha networking user group",
+      "result: Omaha Group 4 | Coppla Connect"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://copplaconnect.com/networking_groups/omaha-group-4"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln tech user group",
+      "result: Lincoln Technical Institute Inc Customer Service Phone Number & Corporate Office HQ Contact"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://corporateoffice.com/Lincoln-Technical-Institute-Inc.html"
+  },
+  {
+    "evidence": [
       "gap check: quiet group: \"The Claude Code Developers Night Out Events\" Nebraska events",
       "result: 15 Upcoming Claude Events — Jan 2025–Jun 2027 | Create With",
       "sample: 0 of 0 upcoming events relevant (2026-11-09)"
@@ -827,9 +965,9 @@
       "result: https://cyberinsight.co/what-is-the-nebraska-cybersecurity-plan/"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://cyberinsight.co/what-is-the-nebraska-cybersecurity-plan"
   },
   {
@@ -893,11 +1031,22 @@
   },
   {
     "evidence": [
+      "web search: Lincoln data user group",
+      "result: Lincoln - Data Commons"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://datacommons.org/place/geoId/3110991753"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Data Science and Big Data Omaha\" Omaha",
       "result: Data Science | Nebraska"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://datascience.unl.edu/"
@@ -920,7 +1069,7 @@
       "result: DC402: Omaha DEF CON Group"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://dc402.org/"
@@ -996,6 +1145,17 @@
   },
   {
     "evidence": [
+      "web search: Omaha IT user group",
+      "result: Omaha .NET User Group – September 2026"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://dontpaniclabs.com/talks-presentations/omaha-net-user-group-september-2026"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"FUSE Coworking\" Lincoln",
       "result: Located on North 8th, FUSE Coworking Brings a New Sense of Community | Downtown Lincoln"
     ],
@@ -1029,13 +1189,24 @@
   },
   {
     "evidence": [
+      "web search: Lincoln AI user group",
+      "result: Lincoln AI"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://edge.prnewswire.com/c/link"
+  },
+  {
+    "evidence": [
       "web search: Nebraska data user group",
       "result: EIN 01-0816923 - Nebraska User Group, Lincoln, Nebraska"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://eintaxid.com/company/010816923-nebraska-user-group"
   },
   {
@@ -1091,9 +1262,9 @@
       "result: Nebraska.Code() 2027 - EventBrowse.com"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page returned HTTP 403",
+    "result": "needs_review",
     "url": "https://eventbrowse.com/event/nebraska-code-2027"
   },
   {
@@ -1125,10 +1296,11 @@
     "evidence": [
       "web search: Lincoln IT meetup",
       "result: MLSecOps In-Person Meetup in Bellevue (21+) – Seattle Community Guide",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://events.iloveseattle.org/events/mlsecops-community-meetup-in-person-bellevue-wa-usa"
@@ -1150,8 +1322,8 @@
       "result: Where Architects Grow Multidimensional Together to Shape What’s Next"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
-    "reason": "page returned HTTP 403",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://events.sap.com/eaa-events-2026/en_us/home.html"
   },
@@ -1204,6 +1376,17 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://firstlincoln.net/services/devops"
+  },
+  {
+    "evidence": [
+      "web search: Omaha networking meetup",
+      "result: Real Estate Investor Networking Omaha - Property Deal Network PDN tickets on Tuesday, Nov 24 | Property Deal Network | FIXR"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://fixr.co/event/real-estate-investor-networking-omaha-property-dea-tickets-57837390"
   },
   {
     "evidence": [
@@ -1321,13 +1504,24 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"Nebraska CERT\" Omaha",
+      "result: University of Nebraska at Omaha - Graduate School Search | GraduateGuide.com"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://graduateguide.com/school/university_of_nebraska_at_omaha_graduate_studies"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Nebraska Innovation Campus\" Lincoln",
       "result: Nebraska Innovation Campus — Grokipedia"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://grokipedia.com/page/nebraska_innovation_campus"
   },
   {
@@ -1336,10 +1530,21 @@
       "result: Drupal Nebraska Group"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page could not be read: RobotsUnavailableError",
+    "result": "needs_review",
+    "url": "https://groups.drupal.org/nebraska"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln cloud user group",
+      "result: lincoln groups.io Group"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "awaiting evaluation",
     "result": "pending",
-    "url": "https://groups.drupal.org/nebraska"
+    "url": "https://groups.io/g/lincoln"
   },
   {
     "evidence": [
@@ -1359,7 +1564,7 @@
       "result: Omaha"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://haven.hackclub.com/omaha"
@@ -1379,10 +1584,11 @@
     "evidence": [
       "gap check: known group with no source: \"Heartland Oracle User Group\" Omaha",
       "result: The Heartland Oracle Users Group (Heartland OUG)",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://heartlandoug.wordpress.com/"
@@ -1417,9 +1623,9 @@
       "result: Howard County and Lincoln College of Technology Blaze a New Trail to Provide Free Service-Learning Workshops | Howard County"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://howardcountymd.gov/News072825"
   },
   {
@@ -1471,12 +1677,13 @@
   {
     "evidence": [
       "web search: Lincoln tech hackathon",
-      "result: Land of Lincoln Hackathon – IEEE Chicago Section"
+      "result: Land of Lincoln Hackathon – IEEE Chicago Section",
+      "sample: 0 of 4 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "its events need a person to judge",
+    "result": "needs_review",
     "url": "https://ieeechicago.org/land-of-lincoln-hackathon"
   },
   {
@@ -1492,6 +1699,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln web development user group",
+      "result: Web Design & Development Agency Lincoln, NE | IKONIC"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://ikonicdev.com/lincoln-ne"
+  },
+  {
+    "evidence": [
       "web search: Nebraska data meetup",
       "result: Meetup Member Survey | ImpactED"
     ],
@@ -1504,12 +1722,13 @@
   {
     "evidence": [
       "web search: Lincoln tech workshop",
-      "result: Automotive Technology Training Programs | Lincoln Tech"
+      "result: Automotive Technology Training Programs | Lincoln Tech",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
     "url": "https://info.lincolntech-usa.com/programs/automotive/automotive-technology"
   },
   {
@@ -1639,10 +1858,11 @@
     "evidence": [
       "gap check: known group with no source: \"Enterprise Architecture Community\" Omaha",
       "result: Enterprise Architecture (EA) – Information Technology",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://it.uw.edu/guides/it-sourcing-standards/enterprise-architecture"
@@ -1684,6 +1904,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"Agile for Defense\" Omaha",
+      "result: Agile Defense - Data Engineer - Omaha"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://jobs.lever.co/agile-defense/f62d2e45-63d8-47f6-a508-b8a996525633"
+  },
+  {
+    "evidence": [
       "web search: Lincoln programming user group",
       "result: Computer Programing Engineering Development Program 2027 (Michigan City, IN) Job Details | Lincoln Electric"
     ],
@@ -1721,7 +1952,7 @@
       "result: Events | Apache Kafka"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://kafka.apache.org/community/events"
@@ -2012,7 +2243,7 @@
       "result: Best American Restaurant in Omaha, NE | Local Beer"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://localbeer.co/"
@@ -2052,6 +2283,17 @@
   },
   {
     "evidence": [
+      "gap check: quiet group: \"The Claude Code Developers Night Out Events\" Nebraska events",
+      "result: New York | Claude Code for Developers · Luma"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "Luma pages are not read (gate V3); add the calendar's iCal feed (on Luma: the calendar, then Add iCal Subscription) to the group's links in known_groups.yaml",
+    "result": "needs_review",
+    "url": "https://luma.com/63r354v8/"
+  },
+  {
+    "evidence": [
       "web search: Nebraska cloud meetup",
       "result: Boston Alt Cloud Meetup (May 2026)"
     ],
@@ -2067,7 +2309,7 @@
       "result: Claude Community Events · Events Calendar"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "Luma pages are not read (gate V3); add the calendar's iCal feed (on Luma: the calendar, then Add iCal Subscription) to the group's links in known_groups.yaml",
     "result": "needs_review",
     "url": "https://luma.com/claudecommunity/"
@@ -2181,9 +2423,9 @@
       "result: Top Tech Conferences in Omaha Every IT Leader Should Know in 2026 - Midwest Cloud Computing"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "robots.txt disallows reading it",
+    "result": "blocked_by_terms",
     "url": "https://midcloudcomputing.com/top-tech-conferences-omaha"
   },
   {
@@ -2205,9 +2447,9 @@
       "result: Staff Devops Engineer Jobs in Nebraska | Migrate Mate"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page could not be read: RobotsUnavailableError",
+    "result": "needs_review",
     "url": "https://migratemate.co/staff-devops-engineer-jobs/nebraska"
   },
   {
@@ -2236,6 +2478,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"IoT Midlands\" Omaha",
+      "result: Omaha - Midlands: 5 MW data center in Omaha, Nebraska | MLQ.ai"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://mlq.ai/data-centers/usa/nebraska/omaha/tierpoint-omamid"
+  },
+  {
+    "evidence": [
       "web search: Omaha networking user group",
       "result: Omaha Networking Groups | Metro Omaha Business Coalition",
       "sample: 0 of 0 upcoming events relevant (2026-10-23)",
@@ -2246,6 +2499,17 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://mobcnetworking.com/"
+  },
+  {
+    "evidence": [
+      "web search: Omaha networking meetup",
+      "result: Job Boards and Networking Groups - Move to Omaha"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://movetoomaha.com/jobs-schools/job-boards-networking-groups"
   },
   {
     "evidence": [
@@ -2283,12 +2547,13 @@
   {
     "evidence": [
       "web search: Nebraska tech workshop",
-      "result: Events from November 21 – June 15, 2027 – Nebraska FFA Association : Nebraska FFA Association"
+      "result: Events from November 21 – June 15, 2027 – Nebraska FFA Association : Nebraska FFA Association",
+      "sample: 0 of 8 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no tech events among 8 upcoming",
+    "result": "rejected",
     "url": "https://neaged.org/all-events/list"
   },
   {
@@ -2319,9 +2584,9 @@
       "result: NebraskaCloud Helpdesk - Training Information - Knowledge base"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://nebraska.jitbit.com/helpdesk/KB/View/68986286-training-information"
   },
   {
@@ -2330,9 +2595,9 @@
       "result: Nebraska.Code() 2026 — Software Development Conference | Lincoln, NE"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://nebraskacode.amegala.com/"
   },
   {
@@ -2360,12 +2625,13 @@
   {
     "evidence": [
       "web search: Nebraska AI user group",
-      "result: University of Nebraska launches AI-focused task force, seeks community input"
+      "result: University of Nebraska launches AI-focused task force, seeks community input",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
     "url": "https://nebraskaexaminer.com/briefs/university-of-nebraska-launches-ai-focused-task-force-seeks-community-input"
   },
   {
@@ -2405,11 +2671,12 @@
   {
     "evidence": [
       "web search: Nebraska tech meetup",
-      "result: Upcoming tech events in Nebraska · NETechConnect"
+      "result: Upcoming tech events in Nebraska · NETechConnect",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
-    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://netechconnect.com/"
   },
@@ -2487,9 +2754,9 @@
       "result: Nebraska Fall Ed Tech Conference 2025: Schedule"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page returned HTTP 403",
+    "result": "needs_review",
     "url": "https://nfetc2025.sched.com/list/simple"
   },
   {
@@ -2498,7 +2765,7 @@
       "result: Workgroups - Nebraska Information Technology Commission"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "page returned HTTP 404",
     "result": "needs_review",
     "url": "https://nitc.nebraska.gov/advisory-groups/education-council/workgroups"
@@ -2561,11 +2828,12 @@
   {
     "evidence": [
       "web search: Nebraska DevOps meetup",
-      "result: Odyssey Through Nebraska – A writer/teacher/mom exploring ..."
+      "result: Odyssey Through Nebraska – A writer/teacher/mom exploring ...",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
-    "reason": "page could not be read: FetchError",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://odysseythroughnebraska.com/"
   },
@@ -2645,10 +2913,11 @@
     "evidence": [
       "gap check: known group with no source: \"Omaha Coding Women\" Omaha",
       "result: Girls Who Code",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://omahalibrary.org/blogs/post/girls-who-code"
@@ -2659,9 +2928,9 @@
       "result: About – Omaha Maker Group"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "robots.txt disallows reading it",
+    "result": "blocked_by_terms",
     "url": "https://omahamakergroup.org/about"
   },
   {
@@ -2707,8 +2976,8 @@
       "sample: 0 of 0 upcoming events relevant (2026-11-02)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
-    "reason": "no upcoming events to judge it by",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://omahataphouse.com/"
   },
@@ -2729,9 +2998,9 @@
       "result: OMWEB – Digital Infrastructure & Marketplace Platform"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://omweb.com/"
   },
   {
@@ -2798,7 +3067,7 @@
       "result: OUUG 2026"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://ouug.org/"
@@ -2859,6 +3128,17 @@
     "reason": "not an event source",
     "result": "rejected",
     "url": "https://parent.lincolntech.edu/parentportal"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"Omaha Area VMware User Group\" Omaha",
+      "result: VMware User Group (VMUG): Why You Should Join"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://petri.com/vmware-user-group-vmug-introduction"
   },
   {
     "evidence": [
@@ -2954,6 +3234,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln networking user group",
+      "result: Jump In: Meet Your Prosper Lincoln 3.0 Connections Workgroup | Prosper Lincoln"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://prosperlincoln.org/connections-workgroup"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Project 18\" Omaha",
       "result: Projects - Public works"
     ],
@@ -2969,7 +3260,7 @@
       "result: Omaha Meetups"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-10-21T02:04:10Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "page returned HTTP 403",
     "result": "needs_review",
     "url": "https://purecommunity.purestorage.com/category/north-america-omaha/events/omaha-meetups"
@@ -2991,9 +3282,9 @@
       "result: Kernelcon 2026 - Powered by Eventzilla"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-11-23T23:38:40Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://reg.kernelcon.org/e/2138684337"
   },
   {
@@ -3002,7 +3293,7 @@
       "result: Welcome | Nebraska Department of Revenue"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://revenue.nebraska.gov/"
@@ -3013,7 +3304,7 @@
       "result: Top 21 Creative web development agencies based in ..."
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://revenuebase.ai/companies/creative-web-development-agencies/united-states/lincoln"
@@ -3036,30 +3327,32 @@
       "result: Building Innovation in Rural Nebraska: A Look Back at the Tech Builders Challenge - Center on Rural Innovation"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://ruralinnovation.us/"
   },
   {
     "evidence": [
       "web search: Nebraska cybersecurity meetup",
-      "result: Omaha, NE Cybersecurity Events, Meetups & Conferences | SecurityCalendar.com"
+      "result: Omaha, NE Cybersecurity Events, Meetups & Conferences | SecurityCalendar.com",
+      "sample: 7 of 8 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "relevant Nebraska tech events",
+    "result": "added",
     "url": "https://securitycalendar.com/omaha-ne.html"
   },
   {
     "evidence": [
       "gap check: known group with no source: \"Greater Omaha Chamber\" Omaha",
       "result: Select Greater Omaha Chamber",
-      "sample: 0 of 0 upcoming events relevant (2026-10-24)"
+      "sample: 0 of 0 upcoming events relevant (2026-10-24)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://selectgreateromaha.com/"
@@ -3070,7 +3363,7 @@
       "result: Nebraska.Code() 2026: Call for Speakers @ Sessionize.com"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://sessionize.com/nebraska-code-2026"
@@ -3081,7 +3374,7 @@
       "result: Nebraska Tech Builders Challenge : Join us for an ..."
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "page returned HTTP 403",
     "result": "needs_review",
     "url": "https://seward.devpost.com/"
@@ -3092,7 +3385,7 @@
       "result: Demystifying Tech Careers Workshop - AIM Institute"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://shareomaha.org/events/demystifying-tech-careers-workshop-0"
@@ -3100,12 +3393,13 @@
   {
     "evidence": [
       "web search: Nebraska data user group",
-      "result: Using data to grow Nebraska's tech workforce - Silicon Prairie News"
+      "result: Using data to grow Nebraska's tech workforce - Silicon Prairie News",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
     "url": "https://siliconprairienews.com/"
   },
   {
@@ -3114,9 +3408,9 @@
       "result: Omweb.eu-Adult Site"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://sitesmm.com/omweb.eu"
   },
   {
@@ -3143,12 +3437,24 @@
   },
   {
     "evidence": [
+      "web search: Lincoln cybersecurity user group",
+      "result: Cybersecurity Services Lincoln | Soarin Group"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://soaringroup.com/cybersecurity-services-lincoln"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"GCP Meetup - Omaha\" Omaha",
       "result: Find Omaha, Nebraska AA Meetings Near You",
-      "sample: 0 of 8 upcoming events relevant (2026-10-24)"
+      "sample: 0 of 8 upcoming events relevant (2026-10-24)",
+      "sample: 0 of 8 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no tech events among 8 upcoming",
     "result": "rejected",
     "url": "https://sober.com/aa-meetings/nebraska/omaha"
@@ -3159,7 +3465,7 @@
       "result: Elections Division | Nebraska Secretary of State"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://sos.nebraska.gov/elections-division"
@@ -3199,6 +3505,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"Agile for Defense\" Omaha",
+      "result: Data Scientist at Agile Defense"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://startup.jobs/data-scientist-agile-defense-6985972"
+  },
+  {
+    "evidence": [
       "web search: Omaha tech workshop",
       "result: Workshop: Funding, Team & Investors | Startup Intros"
     ],
@@ -3210,12 +3527,24 @@
   },
   {
     "evidence": [
-      "web search: Nebraska cybersecurity user group",
-      "result: Nebraska's 'whole of state approach' to cybersecurity | StateScoop",
-      "sample: 0 of 0 upcoming events relevant (2026-10-24)"
+      "web search: Lincoln data meetup",
+      "result: Events – Lincoln Startup Week"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://startupweeklincoln.com/events"
+  },
+  {
+    "evidence": [
+      "web search: Nebraska cybersecurity user group",
+      "result: Nebraska's 'whole of state approach' to cybersecurity | StateScoop",
+      "sample: 0 of 0 upcoming events relevant (2026-10-24)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://statescoop.com/video/nebraskas-whole-of-state-approach-to-cybersecurity"
@@ -3226,9 +3555,9 @@
       "result: Associations & Groups | Department of Statistics | Nebraska"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://statistics.unl.edu/about/associations-and-groups"
   },
   {
@@ -3248,9 +3577,9 @@
       "result: Joining Organizations in Lincoln – September 2022 - Strictly Business Magazine | Lincoln"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no calendar feed, event data or RSS/Atom feed found",
+    "result": "needs_review",
     "url": "https://strictly-business.com/features/joining-organizations-in-lincoln-september-2022"
   },
   {
@@ -3259,9 +3588,9 @@
       "result: Omaha Maker Group • Strictly Business | Omaha"
     ],
     "found_via": "gap",
-    "last_evaluated": "2026-12-01T01:26:18Z",
-    "reason": "awaiting evaluation",
-    "result": "pending",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "page returned HTTP 404",
+    "result": "needs_review",
     "url": "https://strictlybusinessomaha.com/organizer/omaha-maker-group"
   },
   {
@@ -3281,7 +3610,7 @@
       "link text: Event Creation Guidelines"
     ],
     "found_via": "link_graph",
-    "last_evaluated": "2026-10-24T03:30:52Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://support.allevents.in/article/198-event-creation-guidelines"
@@ -3314,7 +3643,7 @@
       "result: Lincoln"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://tavily.com/knowledge/company/5UhFOlMBZSrj"
@@ -3392,6 +3721,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"UX Happy Hour Book Club\" Omaha",
+      "result: Book Club Society"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://thebookclubsociety.com/"
+  },
+  {
+    "evidence": [
       "web search: Omaha DevOps meetup",
       "result: DevOps Society | Tech Meetup Community"
     ],
@@ -3435,6 +3775,17 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://theozcon.com/"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"WP Omaha\" Omaha",
+      "result: Noteworthy Omaha Nebraska -"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://thesmartrver.com/noteworthy-omaha-nebraska"
   },
   {
     "evidence": [
@@ -3597,6 +3948,17 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://virtual-events.aitinkerers.org/"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln cybersecurity user group",
+      "result: https://visit.lfg.com/DC-CYBER-FLI003"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://visit.lfg.com/DC-CYBER-FLI003"
   },
   {
     "evidence": [
@@ -3857,6 +4219,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln cybersecurity user group",
+      "result: Lincoln National Life Insurance 10-K Cybersecurity (Mar 2026)"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.board-cybersecurity.com/annual-reports/tracker/20260312-lincoln-national-life-insurance-cybersecurity-10k"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Omaha Maker Group\" Omaha",
       "result: Omaha | Nebraska’s Largest City & History | Britannica"
     ],
@@ -4078,6 +4451,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"Data Science and Big Data Omaha\" Omaha",
+      "result: University of Nebraska - Omaha - Data Science, Data Analytics, Accreditation, Applying, Tuition, Financial Aid"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.datasciencedegreeprograms.net/colleges/university-of-nebraska-omaha"
+  },
+  {
+    "evidence": [
       "web search: Lincoln data meetup",
       "result: DataScienceWeekly"
     ],
@@ -4247,6 +4631,17 @@
     "reason": "no calendar feed, event data or RSS/Atom feed found",
     "result": "needs_review",
     "url": "https://www.elitereferralnetwork.com/"
+  },
+  {
+    "evidence": [
+      "web search: Omaha networking user group",
+      "result: Elite Referral Network | Omaha Networking"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.ernomaha.com/"
   },
   {
     "evidence": [
@@ -4529,6 +4924,17 @@
   },
   {
     "evidence": [
+      "web search: Omaha DevOps user group",
+      "result: DevOps Foundation Certification Training Omaha"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.invensislearning.com/us/devops-foundation-certification-training/omaha-ne"
+  },
+  {
+    "evidence": [
       "web search: Lincoln data meetup",
       "result: Data Archives",
       "sample: 0 of 0 upcoming events relevant (2026-10-25)"
@@ -4653,6 +5059,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln cloud user group",
+      "result: Google Cloud Platform - Lincoln"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.lincoln.fr/"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Nebraska Code Camp\" Lincoln",
       "result: Summer Camps – City of Lincoln, NE"
     ],
@@ -4684,6 +5101,17 @@
     "reason": "not an event source",
     "result": "rejected",
     "url": "https://www.lincolncanada.com/support/how-tos/lincoln-app/manage-my-lincoln-app-account/how-do-i-authorize-another-user-in-the-lincoln-app"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln cloud user group",
+      "result: Lincoln Communications Group"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.lincolncg.com/knowledgebase"
   },
   {
     "evidence": [
@@ -4719,6 +5147,17 @@
     "reason": "not an event source",
     "result": "rejected",
     "url": "https://www.lincolnfinancial.com/public/general/cybersecurity"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln data user group",
+      "result: Privacy Policy - Lincoln Group"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.lincolngrp.com/privacy-policy"
   },
   {
     "evidence": [
@@ -4913,11 +5352,12 @@
     "evidence": [
       "web search: Omaha AI meetup",
       "result: AI Safety Awareness Group Omaha",
-      "sample: 0 of 1 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 1 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "web_search",
-    "last_evaluated": "2026-11-02T21:34:31Z",
-    "reason": "its events need a person to judge",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/ai-safety-awareness-group-omaha/"
   },
@@ -5111,6 +5551,18 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/devopsnortheast/"
+  },
+  {
+    "evidence": [
+      "web search: Omaha DevOps meetup",
+      "result: DevTestOps Omaha | Meetup",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
+    "url": "https://www.meetup.com/devtestops-omaha/"
   },
   {
     "evidence": [
@@ -5681,10 +6133,11 @@
   {
     "evidence": [
       "listed for the known group Omaha Ruby & Open Source Meetup",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "platform",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/omaha-ruby-meetup/"
@@ -5705,10 +6158,11 @@
   {
     "evidence": [
       "listed for the known group Omaha Software Development Public Speaking Meetup",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "platform",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/omaha-software-development-public-speaking-meetup/"
@@ -5716,10 +6170,11 @@
   {
     "evidence": [
       "listed for the known group Omaha Software Testing & QA",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "platform",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/omaha-software-testing-and-qa/"
@@ -5727,10 +6182,11 @@
   {
     "evidence": [
       "listed for the known group Omaha Spring Users Group",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "platform",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/omaha-spring-users-group/"
@@ -5823,10 +6279,11 @@
   {
     "evidence": [
       "listed for the known group Omaha Python Users Group",
-      "sample: 0 of 0 upcoming events relevant (2026-11-02)"
+      "sample: 0 of 0 upcoming events relevant (2026-11-02)",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
     ],
     "found_via": "platform",
-    "last_evaluated": "2026-11-02T21:34:31Z",
+    "last_evaluated": "2026-12-08T01:39:16Z",
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.meetup.com/omahas-python-users-group/"
@@ -5914,6 +6371,18 @@
   },
   {
     "evidence": [
+      "web search: Omaha networking meetup",
+      "result: General Business Networking - Omaha, Wed, Apr 29, 2026, 7:00 PM | Meetup",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
+    "url": "https://www.meetup.com/strive-networking/"
+  },
+  {
+    "evidence": [
       "web search: Nebraska web development meetup",
       "result: tech.CNE () - Meetup"
     ],
@@ -5922,6 +6391,18 @@
     "reason": "sample events could not be read: BudgetExceededError",
     "result": "needs_review",
     "url": "https://www.meetup.com/tech-cne/"
+  },
+  {
+    "evidence": [
+      "web search: Omaha networking meetup",
+      "result: Real Estate Investor Networking Omaha | Investors, Developers & Agents, Tue, Oct 27, 2026, 8:00 PM | Meetup",
+      "sample: 0 of 0 upcoming events relevant (2026-12-08)"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "no upcoming events to judge it by",
+    "result": "needs_review",
+    "url": "https://www.meetup.com/the-art-of-the-flip-new-york-city/"
   },
   {
     "evidence": [
@@ -6012,6 +6493,28 @@
     "reason": "not an event source",
     "result": "rejected",
     "url": "https://www.microsoft.com/en-us"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"University of Nebraska Omaha\" Omaha",
+      "result: University of Nebraska - Omaha | MAUI"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.midamericauniversities.org/copy-of-university-of-nebraska-kear"
+  },
+  {
+    "evidence": [
+      "web search: Omaha web development user group",
+      "result: Omaha Web Designers - All About Omaha's Web Design Community and Local Companies"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.miswebdesign.com/web-designers/omaha"
   },
   {
     "evidence": [
@@ -6327,6 +6830,17 @@
   },
   {
     "evidence": [
+      "web search: Lincoln tech user group",
+      "result: Lincoln Tech Reviews and Ratings | Rannkly"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.rannkly.com/company/reviews/lincoln-tech-reviews-ratings"
+  },
+  {
+    "evidence": [
       "web search: Omaha DevOps meetup",
       "result: Understanding DevOps"
     ],
@@ -6460,6 +6974,28 @@
   },
   {
     "evidence": [
+      "web search: Omaha DevOps meetup",
+      "result: Omaha DevOps Meetup - Sept 2018 | PPTX"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.slideshare.net/slideshow/omaha-devops-meetup-sept-2018/117460462"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln programming user group",
+      "result: Lincoln ABS Flash Programming"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.smartautotraining.com/lincoln-abs-flash-programming-guide"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Omaha Apache Kafka Meetup\" Omaha",
       "result: Speakers | SCALE 22x"
     ],
@@ -6525,6 +7061,28 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.stitch.net/st-senior-meetups-omaha"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"Heartland Oracle User Group\" Omaha",
+      "result: Heartland Oracle Applications User Group - 501C Nonprofit - Omaha, NE - 271283219"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.taxexemptworld.com/organization.asp"
+  },
+  {
+    "evidence": [
+      "web search: Lincoln AI user group",
+      "result: PRODUCT SPOTLIGHT - Lincoln AI Redefines Classroom Support | Tech & Learning"
+    ],
+    "found_via": "web_search",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.techlearning.com/technology/product-spotlight-lincoln-ai-redefines-classroom-support"
   },
   {
     "evidence": [
@@ -6698,6 +7256,17 @@
   },
   {
     "evidence": [
+      "gap check: known group with no source: \"University of Nebraska Omaha\" Omaha",
+      "result: University of Nebraska Omaha - Wikiwand"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.wikiwand.com/en/University_of_Nebraska_Omaha"
+  },
+  {
+    "evidence": [
       "gap check: known group with no source: \"Omaha Women in Machine Learning\" Omaha",
       "result: Women in Machine Learning | WiML"
     ],
@@ -6740,6 +7309,17 @@
     "reason": "no upcoming events to judge it by",
     "result": "needs_review",
     "url": "https://www.wsc.edu/web-specialist-degree"
+  },
+  {
+    "evidence": [
+      "gap check: known group with no source: \"Omaha Coding Women\" Omaha",
+      "result: 2025 Programs - You Go Girl Omaha"
+    ],
+    "found_via": "gap",
+    "last_evaluated": "2026-12-08T01:39:16Z",
+    "reason": "awaiting evaluation",
+    "result": "pending",
+    "url": "https://www.yougogirlomaha.com/2025-programs"
   },
   {
     "evidence": [
