@@ -799,5 +799,86 @@
     "kind": "event",
     "reason": "new event from a probationary source",
     "ref": "evt_e0792d9eda93"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_0ce805a001ba",
+    "kind": "event",
+    "reason": "needs review: no tech keywords",
+    "ref": "evt_f8eef115d343"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_2953275e5653",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_f81d4d0e66b2"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_60d754515a8b",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_784e840d5bcd"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_7785f99b81b3",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_e5a3854a6fff"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_78cb560fce3b",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_554272ccc1bc"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_8dbc1a71ffe7",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_81a4bce61e0b"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_b437f281bc9e",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_cc4c87d3aeb1"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_baf830b5f68c",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_b3b7572c744c"
+  },
+  {
+    "created": "2026-12-08T22:10:24Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_f50bda9c8fd1",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_9c6b3eb26b17"
   }
 ]

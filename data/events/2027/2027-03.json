@@ -47,6 +47,53 @@
     "visibility": "shown"
   },
   {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": "2027-03-05T06:00:00Z",
+    "first_seen": "2026-12-08T22:10:24Z",
+    "id": "evt_f8eef115d343",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-08T22:10:24Z",
+    "listings": [
+      {
+        "content_hash": "c1e5a469590ff4a0c83a009b100e5c043e8d199d8978b92b37c6a79f66ab9cc8",
+        "external_id": "https://kernelcon.org/",
+        "last_seen": "2026-12-08T22:10:24Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://kernelcon.org/"
+      }
+    ],
+    "location": {
+      "address": "Hilton Omaha (downtown), Omaha, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Hilton Omaha (downtown)"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://kernelcon.org/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "kernelcon-2027-2027-03-04",
+    "source_tz": "America/Chicago",
+    "start": "2027-03-04T06:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Kernelcon 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
     "all_day": false,
     "area": "online",
     "categories": [
@@ -90,6 +137,53 @@
     "status": "scheduled",
     "summary": "Tech meetup Online",
     "title": "Angular Community Meetup - En Español",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-08T22:10:24Z",
+    "id": "evt_cc4c87d3aeb1",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-08T22:10:24Z",
+    "listings": [
+      {
+        "content_hash": "3b0283db882c7fd60b41381dc40c729cc2efe8636707f54bd3da662dd6f714e3",
+        "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+        "last_seen": "2026-12-08T22:10:24Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
+      }
+    ],
+    "location": {
+      "address": "Scott Conference Center, 6450 Pine St., Omaha, and Zoom, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Scott Conference Center"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "isaca-omaha-march-2027-membership-lunch-2027-03-11",
+    "source_tz": "America/Chicago",
+    "start": "2027-03-11T06:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "ISACA Omaha March 2027 Membership Lunch",
     "tz_assumed": true,
     "visibility": "shown"
   }
