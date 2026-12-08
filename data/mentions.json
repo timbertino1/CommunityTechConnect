@@ -94,7 +94,7 @@
     "title": "New website connects communities with data, tools to thrive"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -132,7 +132,7 @@
     ],
     "organizer_hint": null,
     "place_hint": null,
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Registration still open for the Tech Nebraska Summit on ..."
   },
   {
@@ -177,6 +177,32 @@
   },
   {
     "attempts": 0,
+    "channel": "news",
+    "date_hint": "Nov. 19",
+    "event_id": null,
+    "id": "men_117aae427170",
+    "links": [
+      "https://siliconprairienews.com/"
+    ],
+    "organizer_hint": "International Council for Refugees and Immigrants (ICRI)",
+    "place_hint": "Omaha",
+    "resolution": "discarded",
+    "title": "Refugee and Immigrant Entrepreneur Summit (RIES)"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Monday, Dec. 14",
+    "event_id": null,
+    "id": "men_14888d76e831",
+    "links": [],
+    "organizer_hint": "NUtech Ventures",
+    "place_hint": "virtual",
+    "resolution": "unresolved",
+    "title": "NUtech Ventures’ virtual office hours"
+  },
+  {
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -228,8 +254,22 @@
     ],
     "organizer_hint": null,
     "place_hint": null,
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Nebraska Children's Connected Youth Initiative hosts ..."
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_189022160805",
+    "links": [
+      "https://www.3newsnow.com/news/local-news/omaha-entrepreneurs-connect-and-share-ideas-at-one-million-cups-networking-event-at-millwork-commons"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Omaha entrepreneurs network and share ideas at One Million Cups"
   },
   {
     "attempts": 2,
@@ -298,7 +338,7 @@
     "title": "Startup Week Launch Party in Ashland"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -324,7 +364,7 @@
     "title": "The post updates from around the ecosystem, October 21 appeared first on Silicon Prairie News."
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -338,7 +378,7 @@
     "title": "ITS hosting cybersecurity awareness month events - Nebraska Today"
   },
   {
-    "attempts": 3,
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -352,7 +392,7 @@
     "title": "Q&A with Lincoln TMT Managing Director Don More"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -366,7 +406,7 @@
     "title": "https://nitc.nebraska.gov/advisory-groups/gis-council/meetings/docs/2016/03-02-2016-minutes-gis.pdf"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -392,7 +432,7 @@
     "title": "Startup Week registrations and festivities across Omaha, Lincoln and Ashland"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -406,7 +446,19 @@
     "title": "Happenings in Python Usergroups: Omaha Python Users Group, May 10 -- User Group Meeting Notes"
   },
   {
-    "attempts": 1,
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_2317f1511250",
+    "links": [],
+    "organizer_hint": "VC funding feedback and partnerships for women entrepreneurs",
+    "place_hint": "Spur",
+    "resolution": "unresolved",
+    "title": "Women’s Entrepreneurship Day"
+  },
+  {
+    "attempts": 2,
     "channel": "news",
     "date_hint": "Wednesday, Dec. 9",
     "event_id": null,
@@ -432,7 +484,7 @@
     "title": "The Techstars Founder Catalyst Program Showcase"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "news",
     "date_hint": null,
     "event_id": null,
@@ -442,6 +494,32 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "No upcoming Nebraska tech events found in the provided text"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_297f1a29f513",
+    "links": [
+      "https://www.3newsnow.com/news/moving-forward/networking-group-focuses-on-supporting-diversity-in-omaha"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Networking group focuses on supporting diversity in Omaha"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Wednesday, Dec. 9",
+    "event_id": null,
+    "id": "men_29b540dd4429",
+    "links": [],
+    "organizer_hint": "Tech Omaha",
+    "place_hint": "the Slowdown, Omaha",
+    "resolution": "unresolved",
+    "title": "Tech Omaha Winter Party"
   },
   {
     "attempts": 2,
@@ -568,6 +646,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "PowerShell User Group in Omaha Nebraska! | Learn Powershell | Achieve More"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_3771aa7cb43f",
+    "links": [
+      "https://strictlybusinessomaha.com/news/business/omaha-public-power-district-continues-work-on-new-solar-and-natural-gas-projects"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Omaha Public Power District Continues Work on New Solar and Natural Gas Projects • Strictly Business | Omaha"
   },
   {
     "attempts": 0,
@@ -846,7 +938,7 @@
     "links": [],
     "organizer_hint": "Nebraska Innovation Campus",
     "place_hint": "Nebraska Innovation Campus, Lincoln",
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Hour of AI & Tech Fair"
   },
   {
@@ -1027,6 +1119,32 @@
   },
   {
     "attempts": 0,
+    "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_6c384ed56e67",
+    "links": [],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Startup Week kicks off festivities with words from Omaha’s mayor and the announcement of the 2026 JumpStart Challenge winners"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_6c7c0f6ac5d7",
+    "links": [
+      "https://www.careercenters.com/blog/data-science-bootcamps-omaha"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Data Science Bootcamps Omaha"
+  },
+  {
+    "attempts": 0,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -1052,6 +1170,18 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "University of Nebraska launches ‘AI Institute’ for artificial intelligence research | Nebraska Public Media"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Monday, Dec. 14",
+    "event_id": null,
+    "id": "men_6cb5222c7d93",
+    "links": [],
+    "organizer_hint": "Midlands African Chamber",
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "MAC Xcelerator graduation"
   },
   {
     "attempts": 1,
@@ -1090,6 +1220,20 @@
     "place_hint": "Omaha, Lincoln, Ashland",
     "resolution": "discarded",
     "title": "Startup Week festivities across Omaha, Lincoln and Ashland during Startup Week"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_71f859409d88",
+    "links": [
+      "https://siliconprairienews.com/2012/06/lincoln-ecommerce-entrepreneur-starts-app-developer-meetup-group"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Lincoln ecommerce entrepreneur starts app developer meetup group"
   },
   {
     "attempts": 0,
@@ -1173,6 +1317,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_7eb25bb6fc92",
+    "links": [
+      "https://www.op97.org/news/1677663/making-myd97-better-award-the-lincoln-tech-club"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Making MyD97 Better Award: The Lincoln Tech Club | Oak Park School District 97"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "September 2026",
     "event_id": null,
@@ -1248,6 +1406,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "https://www.education.ne.gov/wp-content/uploads/2017/11/Lincoln-Omaha-Entrepreneurship-Resources.pdf"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_83bd6fa1c5b1",
+    "links": [
+      "https://secretariat.blogs.lincoln.ac.uk/files/2024/09/AI-Policy-Sept-2024.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "University of Lincoln Artificial Intelligence Policy"
   },
   {
     "attempts": 3,
@@ -1357,6 +1529,18 @@
   },
   {
     "attempts": 0,
+    "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_8fa6369eeada",
+    "links": [],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Converge 2026 Meet James Hermsen, Founder and Co-inventor at Suh Hermsen Strap LLC"
+  },
+  {
+    "attempts": 0,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -1368,6 +1552,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Where to Find the Best Online Swift Courses, Classes, and Training"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_9114f2eb75f5",
+    "links": [
+      "https://innovate.unl.edu/news/lincoln-hour-ai-tech-fair-innovation-campus"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Lincoln Hour of AI & Tech Fair at Innovation Campus"
   },
   {
     "attempts": 0,
@@ -1590,6 +1788,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_a7a5eab1d26d",
+    "links": [
+      "https://dcig.com/2010/03/data_protection_io_bottlenecks_and_iscsi_sans"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Data Protection, I/O Bottlenecks And ISCSI SANs Top User Concerns At Quarterly Omaha VMUG Meeting - DCIG"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_a82145c06c7d",
     "links": [
       "https://www.1011now.com/2026/10/28/artificial-intelligence-use-doubles-rural-nebraska-poll-shows"
@@ -1660,7 +1872,7 @@
     "links": [],
     "organizer_hint": "Silicon Prairie News (as the source of the post)",
     "place_hint": "Hot Shops Art Center, Omaha",
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Prairie Portraits: James Hermsen"
   },
   {
@@ -1720,6 +1932,18 @@
   {
     "attempts": 0,
     "channel": "news",
+    "date_hint": "Wednesday, Dec. 9",
+    "event_id": null,
+    "id": "men_b2fbe0d62242",
+    "links": [],
+    "organizer_hint": "Bio Nebraska",
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Lunch and learn with CISA"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
     "date_hint": "Nov. 19",
     "event_id": null,
     "id": "men_b3a3883c85c5",
@@ -1742,7 +1966,7 @@
     ],
     "organizer_hint": "Nebraska Women in STEM Conference",
     "place_hint": "Nebraska",
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Early-bird registration ends Nov. 30 for 2027 Nebraska Women in STEM Conference"
   },
   {
@@ -1830,6 +2054,18 @@
   {
     "attempts": 0,
     "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_c354f845628d",
+    "links": [],
+    "organizer_hint": "Spur AgConverge 2026",
+    "place_hint": "Spur",
+    "resolution": "unresolved",
+    "title": "Farmers and startups talk face-to-face, get feedback and funding at Spur"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
     "date_hint": "2028",
     "event_id": null,
     "id": "men_c46b01a13792",
@@ -1866,6 +2102,18 @@
     "title": "UNO College of Business Administration launches entrepreneurship major (major pathways announced)"
   },
   {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_c7e9bdc3f3e4",
+    "links": [],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Prairie Portrait: Is it a vibe? Nebraska startup community insights on AI in coding"
+  },
+  {
     "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
@@ -1878,6 +2126,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Tech Nebraska to spin out from Nebraska Chamber and go ..."
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_c8484e7adbe2",
+    "links": [
+      "https://strictlybusinessomaha.com/news/wp-engine-unveils-new-omaha-office"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "WP Engine Unveils New Omaha Office • Strictly Business | Omaha"
   },
   {
     "attempts": 0,
@@ -2012,6 +2274,18 @@
     "title": "Workshop Named the No. 1 Fastest-Growing Company in Nebraska | Workshop"
   },
   {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Startup Week 2026",
+    "event_id": null,
+    "id": "men_db081a23851a",
+    "links": [],
+    "organizer_hint": "Open Range / UNeMed / Silicon Prairie News",
+    "place_hint": "Startup Week",
+    "resolution": "unresolved",
+    "title": "Women’s Entrepreneurship Day"
+  },
+  {
     "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
@@ -2064,6 +2338,20 @@
     "place_hint": "Omaha",
     "resolution": "discarded",
     "title": "Women’s Entrepreneurship Day (Open Range’s Startup Week)"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Dec. 23",
+    "event_id": null,
+    "id": "men_e41121885471",
+    "links": [
+      "https://siliconprairienews.com/"
+    ],
+    "organizer_hint": "Nebraska Department of Economic Development, Invest Nebraska and other economic development organizations; Nebraska Chamber of Commerce & Industry (partners)",
+    "place_hint": "Nebraska (statewide), semi-finals in January (virtual) and final pitch on Jan. 28 during the Nebraska Chamber’s annual meeting",
+    "resolution": "unresolved",
+    "title": "Nebraska Governor’s New Venture Competition – application period"
   },
   {
     "attempts": 0,
@@ -2248,6 +2536,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "https://www.w3.org/2010/10/flyer-omweb.pdf"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_f57a59fafad9",
+    "links": [
+      "https://studentnews.lincoln.ac.uk/2026/02/17/help-improve-student-life-at-lincoln-join-our-user-research-pool"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Help improve student life at Lincoln – join our User Research Pool | Student News | University of Lincoln"
   },
   {
     "attempts": 0,
