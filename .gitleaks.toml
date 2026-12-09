@@ -9,7 +9,16 @@ useDefault = true
 # named exactly `key` holding a 64-character hex hash, so any other secret on the same line
 # (or anywhere else) is still caught. No `paths` entry: gitleaks 8.24 (pinned by the action)
 # ignores `condition = "AND"` here, so a path would allow everything in the file.
+#
+# Event links on Higher Logic community sites (e.g. engage.isaca.org) end in
+# `CommunityKey=<uuid>`: a public ID for the chapter, the same in every link on the public
+# page. Skip a finding only when the whole match is that parameter and a lowercase UUID.
+#
+# gitleaks 8.24 takes one [allowlist] table here; its regexes are alternatives.
 [allowlist]
-description = "AI cache keys are SHA-256 hashes of the input, not secrets"
+description = "AI cache keys (SHA-256 of the input) and Higher Logic CommunityKey UUIDs are not secrets"
 regexTarget = "match"
-regexes = ['''^"?key":"[0-9a-f]{64}"?$''']
+regexes = [
+  '''^"?key":"[0-9a-f]{64}"?$''',
+  '''^CommunityKey=[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"?$''',
+]
