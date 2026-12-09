@@ -1,0 +1,49 @@
+[
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-09T07:15:03Z",
+    "id": "evt_81a4bce61e0b",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-09T07:15:03Z",
+    "listings": [
+      {
+        "content_hash": "6b3912e9986a723daaf49756440e69df858641143397e35e6b6c1e178b74076d",
+        "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+        "last_seen": "2026-12-09T07:15:03Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
+      }
+    ],
+    "location": {
+      "address": "Scott Conference Center, 6450 Pine St., Omaha, and Zoom, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Scott Conference Center"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "isaca-omaha-may-2027-membership-lunch-2027-05-12",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-12T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "ISACA Omaha May 2027 Membership Lunch",
+    "tz_assumed": true,
+    "visibility": "shown"
+  }
+]

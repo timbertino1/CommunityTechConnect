@@ -47,6 +47,53 @@
     "visibility": "shown"
   },
   {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-09T07:15:03Z",
+    "id": "evt_9c6b3eb26b17",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-09T07:15:03Z",
+    "listings": [
+      {
+        "content_hash": "e7f371cae10ff96c64d5300f4b2f4ec6be4c416cb5611b624cd239488af2e9fa",
+        "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+        "last_seen": "2026-12-09T07:15:03Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
+      }
+    ],
+    "location": {
+      "address": "Scott Conference Center, 6450 Pine St., Omaha, and Zoom, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Scott Conference Center"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "isaca-omaha-february-2027-membership-lunch-2027-02-11",
+    "source_tz": "America/Chicago",
+    "start": "2027-02-11T06:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "ISACA Omaha February 2027 Membership Lunch",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
     "all_day": false,
     "area": "online",
     "categories": [
@@ -60,12 +107,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-08T00:14:30Z",
+    "last_verified": "2026-12-09T07:15:03Z",
     "listings": [
       {
         "content_hash": "dbcba7fb694330661340ef5d7199d8c80bb49e29e68a865a73396b76e9ba2c51",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykcdbpb/",
-        "last_seen": "2026-12-08T00:14:30Z",
+        "last_seen": "2026-12-09T07:15:03Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykcdbpb/"
