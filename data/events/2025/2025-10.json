@@ -1,0 +1,49 @@
+[
+  {
+    "all_day": false,
+    "area": "lincoln",
+    "categories": [
+      "software-dev"
+    ],
+    "changed_at": null,
+    "end": "2025-10-18T15:30:00Z",
+    "first_seen": "2026-12-09T07:15:03Z",
+    "id": "evt_7cdd26602007",
+    "inferred": [
+      "categories",
+      "area"
+    ],
+    "last_verified": "2026-12-09T07:15:03Z",
+    "listings": [
+      {
+        "content_hash": "5a69b82f9e3bb41dffba8b39d14deffaac93f67565056c5547935b55ba0295e0",
+        "external_id": "tag:localist.com,2008:EventInstance_50733912318782",
+        "last_seen": "2026-12-09T07:15:03Z",
+        "missing_runs": 0,
+        "source_id": "src_campusevents-charlotte-edu",
+        "url": "https://campusevents.charlotte.edu/event/lincoln-financials-codelinc-24-hour-hackathon"
+      }
+    ],
+    "location": {
+      "address": null,
+      "city": null,
+      "online": false,
+      "state": null,
+      "venue": null
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://campusevents.charlotte.edu/event/lincoln-financials-codelinc-24-hour-hackathon",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "lincoln-financials-codelinc-24-hour-hackathon-2025-10-18",
+    "source_tz": "UTC",
+    "start": "2025-10-18T14:30:00Z",
+    "status": "scheduled",
+    "summary": "Are you ready to unleash your creativity and tech skills? Were thrilled to return to Greensboro, NC for the 10th anniversary of Lincoln Financials 24-hour hackathon, codeLinc! codeLinc 10 is an exciting opportunity to build a groundbreaking app that will allow you to work side by side with technology veterans and showcase your skills.Whether youre a coding whiz, a design guru, or a brainstorming mastermind, we want YOU to be part of this opportunity. Event Details: When: October 18-19, 2025…",
+    "title": "Lincoln Financial’s codeLinc (24-hour hackathon)",
+    "tz_assumed": false,
+    "visibility": "shown"
+  }
+]

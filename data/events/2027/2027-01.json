@@ -47,6 +47,53 @@
     "visibility": "shown"
   },
   {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-09T07:15:03Z",
+    "id": "evt_b3b7572c744c",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-09T07:15:03Z",
+    "listings": [
+      {
+        "content_hash": "2ed2c5d21075c183f906e8d42922ebd000579d28356ecfc8d932a98993d60b46",
+        "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+        "last_seen": "2026-12-09T07:15:03Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
+      }
+    ],
+    "location": {
+      "address": "Cunningham's, 10904 W. Dodge Rd., Omaha, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Cunningham's"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "isaca-omaha-winter-social-2027-2027-01-14",
+    "source_tz": "America/Chicago",
+    "start": "2027-01-14T06:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "ISACA Omaha Winter Social 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
     "all_day": false,
     "area": "online",
     "categories": [
@@ -60,12 +107,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-08T00:14:30Z",
+    "last_verified": "2026-12-09T07:15:03Z",
     "listings": [
       {
         "content_hash": "e2e2f7e49a5d5a74080cd5028510b3c89c4b6bbdb0543e699e9c5de7e3dbabbe",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykccbsb/",
-        "last_seen": "2026-12-08T00:14:30Z",
+        "last_seen": "2026-12-09T07:15:03Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykccbsb/"
@@ -90,6 +137,100 @@
     "status": "scheduled",
     "summary": "Bring what you have been working on and we can't wait to see you there! Check out our discord for up to date event info. You can also join via our discor",
     "title": "Omaha Game Developers Meetup",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-09T07:15:03Z",
+    "id": "evt_f81d4d0e66b2",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-09T07:15:03Z",
+    "listings": [
+      {
+        "content_hash": "99a1d192de9266b02583402d5e43718c2fc994b9903c2b952f028683c09e4d0d",
+        "external_id": "https://isc2omaha.org/",
+        "last_seen": "2026-12-09T07:15:03Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://isc2omaha.org/"
+      }
+    ],
+    "location": {
+      "address": "Omaha (venue not published on the chapter site), and online, Omaha, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Omaha (venue not published on the chapter site)"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://isc2omaha.org/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "isc2-omaha-lincoln-chapter-meeting-january-2027-2027-01-18",
+    "source_tz": "America/Chicago",
+    "start": "2027-01-18T06:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "ISC2 Omaha-Lincoln Chapter Meeting, January 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-09T07:15:03Z",
+    "id": "evt_784e840d5bcd",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-09T07:15:03Z",
+    "listings": [
+      {
+        "content_hash": "b63c3214eb15b340388ac890a48022dd4cf6c46b66bc06b8111b7286b60105d8",
+        "external_id": "https://nebraskacert.org/cfp/",
+        "last_seen": "2026-12-09T07:15:03Z",
+        "missing_runs": 1,
+        "source_id": "src_securitycalendar-com",
+        "url": "https://nebraskacert.org/cfp/"
+      }
+    ],
+    "location": {
+      "address": "Johnny's Cafe, 4702 S. 27th St., Omaha, and online, NE",
+      "city": "Omaha",
+      "online": false,
+      "state": "NE",
+      "venue": "Johnny's Cafe"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://nebraskacert.org/cfp/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "nebraskacert-cyber-security-forum-january-2027-2027-01-20",
+    "source_tz": "America/Chicago",
+    "start": "2027-01-20T06:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "NEbraskaCERT Cyber Security Forum, January 2027",
     "tz_assumed": true,
     "visibility": "shown"
   }
