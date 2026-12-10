@@ -13,12 +13,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-09T07:15:03Z",
+    "last_verified": "2026-12-10T01:13:50Z",
     "listings": [
       {
         "content_hash": "6b3912e9986a723daaf49756440e69df858641143397e35e6b6c1e178b74076d",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-09T07:15:03Z",
+        "last_seen": "2026-12-10T01:13:50Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
