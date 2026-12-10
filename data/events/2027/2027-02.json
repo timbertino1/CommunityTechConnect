@@ -60,12 +60,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-09T07:15:03Z",
+    "last_verified": "2026-12-10T01:13:50Z",
     "listings": [
       {
         "content_hash": "e7f371cae10ff96c64d5300f4b2f4ec6be4c416cb5611b624cd239488af2e9fa",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-09T07:15:03Z",
+        "last_seen": "2026-12-10T01:13:50Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=6a4cff42-69a2-4922-b4c0-01a0c5912f61&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -107,12 +107,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-09T07:15:03Z",
+    "last_verified": "2026-12-10T01:13:50Z",
     "listings": [
       {
         "content_hash": "dbcba7fb694330661340ef5d7199d8c80bb49e29e68a865a73396b76e9ba2c51",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykcdbpb/",
-        "last_seen": "2026-12-09T07:15:03Z",
+        "last_seen": "2026-12-10T01:13:50Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykcdbpb/"

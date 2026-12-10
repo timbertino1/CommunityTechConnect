@@ -60,12 +60,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-09T07:15:03Z",
+    "last_verified": "2026-12-10T01:13:50Z",
     "listings": [
       {
         "content_hash": "c1e5a469590ff4a0c83a009b100e5c043e8d199d8978b92b37c6a79f66ab9cc8",
         "external_id": "https://kernelcon.org/",
-        "last_seen": "2026-12-09T07:15:03Z",
+        "last_seen": "2026-12-10T01:13:50Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://kernelcon.org/"
@@ -154,12 +154,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-09T07:15:03Z",
+    "last_verified": "2026-12-10T01:13:50Z",
     "listings": [
       {
         "content_hash": "3b0283db882c7fd60b41381dc40c729cc2efe8636707f54bd3da662dd6f714e3",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-09T07:15:03Z",
+        "last_seen": "2026-12-10T01:13:50Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
