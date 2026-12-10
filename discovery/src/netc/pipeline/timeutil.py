@@ -106,16 +106,17 @@ def is_upcoming(start: datetime, end: datetime | None, now: datetime) -> bool:
 
 def format_central(start: datetime, end: datetime | None, *, all_day: bool) -> str:
     """Human-readable Central Time, e.g. "Tue, Oct 20, 2026, 6:30 PM to 8:30 PM CT" (with an
-    en dash between the times)."""
+    en dash between the times). A date-only event (``all_day``) shows only its dates: sources
+    that give no time often have one we don't know, so "all day" would mislead."""
     first = to_central(start)
     dash = " \N{EN DASH} "
     if all_day:
         last = to_central(end) - timedelta(days=1) if end is not None else first
         if last.date() <= first.date():
-            return f"{_day(first)}, {first.year} (all day)"
+            return f"{_day(first)}, {first.year}"
         if last.year == first.year:
-            return f"{_day(first)}{dash}{_day(last)}, {last.year} (all day)"
-        return f"{_day(first)}, {first.year}{dash}{_day(last)}, {last.year} (all day)"
+            return f"{_day(first)}{dash}{_day(last)}, {last.year}"
+        return f"{_day(first)}, {first.year}{dash}{_day(last)}, {last.year}"
 
     text = f"{_day(first)}, {first.year}, {_clock(first)}"
     if end is not None and end > start:

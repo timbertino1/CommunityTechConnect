@@ -139,13 +139,13 @@ def expire_reviews(
 def _over(event: Event, now: datetime) -> bool:
     """The rule the review PR uses (and FR-035's ``is_upcoming``): over once its end, or its
     start when it has no end, has passed."""
-    return (event.end or event.start) <= now
+    return event.ends_at <= now
 
 
 def _ended_eventbrite_only(event: Event, sources: Mapping[str, Source], now: datetime) -> bool:
     """Eventbrite's API terms (3.1, gate V2) forbid storing anything about past events, so an
     event known only from Eventbrite is deleted once it has ended instead of being archived."""
-    if (event.end or event.start) >= now:
+    if event.ends_at >= now:
         return False
     return all(
         (s := sources.get(listing.source_id)) is not None and s.connector == "eventbrite_org"
@@ -182,7 +182,7 @@ def _update(stored: Event, fresh: Event, now: datetime) -> Event:
 
 
 def _count_missing(event: Event, refreshed: set[str], now: datetime) -> Event:
-    if (event.end or event.start) <= now:
+    if event.ends_at <= now:
         return event  # past events drop out of feeds naturally
     listings = [
         listing.model_copy(update={"missing_runs": listing.missing_runs + 1})

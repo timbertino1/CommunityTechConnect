@@ -11,7 +11,7 @@ import hashlib
 import json
 import re
 import unicodedata
-from datetime import UTC, date, datetime
+from datetime import UTC, date, datetime, time, timedelta
 from importlib.resources import files
 from typing import Annotated, Any, Final, Literal, Self
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -267,6 +267,19 @@ class Event(_Model):
     @property
     def is_public(self) -> bool:
         return self.review_state == "published" and self.visibility == "shown"
+
+    @property
+    def ends_at(self) -> datetime:
+        """When the event is over (FR-035): its end, or its start when it has no end. A
+        date-only event (``all_day``) with no end lasts until midnight after its day in its own
+        zone, so it stays upcoming on the day itself."""
+        if self.end is not None:
+            return self.end
+        if self.all_day:
+            zone = ZoneInfo(self.source_tz)
+            next_day = self.start.astimezone(zone).date() + timedelta(days=1)
+            return datetime.combine(next_day, time(), zone).astimezone(UTC)
+        return self.start
 
 
 class RawListing(BaseModel):

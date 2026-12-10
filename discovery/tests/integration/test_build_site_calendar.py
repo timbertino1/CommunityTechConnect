@@ -210,3 +210,18 @@ def test_the_nav_calendar_link_knows_the_current_month(site: Path) -> None:
     home = LexborHTMLParser((site / "index.html").read_text(encoding="utf-8"))
     [link] = [a for a in home.css("header nav a") if a.attributes.get("href") == "/calendar/"]
     assert link.attributes["data-current-month"] == "/calendar/2026/10/"
+
+
+def test_a_date_only_event_shows_no_time_on_its_first_day(tmp_path: Path) -> None:
+    # Two days, dates only (midnight CT Nov 19 to midnight CT Nov 21, exclusive).
+    summit = site_event("https://summit.example.org/2026", "Date-only Summit",
+                        utc(2026, 11, 19, 6), "date-only-summit-2026-11-19",
+                        end=utc(2026, 11, 21, 6), all_day=True)  # fmt: skip
+    data = make_data(tmp_path / "data", [summit])
+    out = tmp_path / "dist"
+    assert build(data, out) == 0
+    tree = page(out, "calendar/2026/11")
+    first, second = cell(tree, "2026-11-19"), cell(tree, "2026-11-20")
+    assert first.css(".cal-time") == []
+    assert [flat(t) for t in second.css(".cal-time")] == ["Continues"]
+    assert "all day" not in flat(tree.body).lower()

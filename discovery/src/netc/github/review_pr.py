@@ -123,7 +123,7 @@ def pending_items(
             event = by_event.get(item.ref)
             if event is None or event.review_state != "pending_review":
                 continue
-            if (event.end or event.start) <= now:
+            if event.ends_at <= now:
                 continue
             key = (0, event.start.isoformat(), item.id)
         else:

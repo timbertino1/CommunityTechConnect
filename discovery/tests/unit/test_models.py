@@ -609,3 +609,24 @@ def test_packaged_contract_schemas_match_the_spec(name: str) -> None:
 )
 def test_every_schema_is_a_valid_draft_2020_12_schema(name: str) -> None:
     Draft202012Validator.check_schema(load_schema(name))
+
+
+def test_ends_at_is_the_end_or_else_the_start() -> None:
+    timed = Event.model_validate(event())
+    assert timed.ends_at == datetime(2026, 10, 21, 1, 30, tzinfo=UTC)
+    no_end = Event.model_validate(event(end=None))
+    assert no_end.ends_at == datetime(2026, 10, 20, 23, 30, tzinfo=UTC)
+
+
+def test_a_date_only_event_with_no_end_lasts_until_midnight_after_its_day() -> None:
+    # Midnight CT on Oct 20 is 05:00Z; it is over at midnight CT on Oct 21.
+    lunch = Event.model_validate(event(start="2026-10-20T05:00:00Z", end=None, all_day=True))
+    assert lunch.ends_at == datetime(2026, 10, 21, 5, 0, tzinfo=UTC)
+    # DST ends on Nov 1: midnight starts at 05:00Z (CDT) and the next one is 06:00Z (CST).
+    fall = Event.model_validate(event(start="2026-11-01T05:00:00Z", end=None, all_day=True))
+    assert fall.ends_at == datetime(2026, 11, 2, 6, 0, tzinfo=UTC)
+    # A stated end wins.
+    span = Event.model_validate(
+        event(start="2026-10-20T05:00:00Z", end="2026-10-22T05:00:00Z", all_day=True)
+    )
+    assert span.ends_at == datetime(2026, 10, 22, 5, 0, tzinfo=UTC)

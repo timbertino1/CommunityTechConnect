@@ -171,7 +171,7 @@ def test_all_day_event_starts_at_local_midnight() -> None:
     assert times.all_day is True
     assert times.start == utc(2026, 10, 20, 5, 0)
     assert times.end is None
-    assert format_central(times.start, times.end, all_day=True) == "Tue, Oct 20, 2026 (all day)"
+    assert format_central(times.start, times.end, all_day=True) == "Tue, Oct 20, 2026"
 
 
 def test_all_day_end_is_exclusive_next_midnight() -> None:
@@ -179,13 +179,13 @@ def test_all_day_end_is_exclusive_next_midnight() -> None:
     times = to_event_times(date(2026, 10, 20), date(2026, 10, 22), tz=None, all_day=True)
     assert times.end == utc(2026, 10, 22, 5, 0)
     assert format_central(times.start, times.end, all_day=True) == (
-        "Tue, Oct 20 \N{EN DASH} Wed, Oct 21, 2026 (all day)"
+        "Tue, Oct 20 \N{EN DASH} Wed, Oct 21, 2026"
     )
 
 
 def test_one_day_all_day_event_with_exclusive_end_shows_one_date() -> None:
     times = to_event_times(date(2026, 10, 20), date(2026, 10, 21), tz=None, all_day=True)
-    assert format_central(times.start, times.end, all_day=True) == "Tue, Oct 20, 2026 (all day)"
+    assert format_central(times.start, times.end, all_day=True) == "Tue, Oct 20, 2026"
 
 
 def test_all_day_flag_with_datetime_input_uses_the_date() -> None:
@@ -203,14 +203,14 @@ def test_all_day_event_spanning_the_fall_dst_change() -> None:
     assert times.start == utc(2026, 10, 31, 5, 0)  # midnight CDT
     assert times.end == utc(2026, 11, 2, 6, 0)  # midnight CST
     assert format_central(times.start, times.end, all_day=True) == (
-        "Sat, Oct 31 \N{EN DASH} Sun, Nov 1, 2026 (all day)"
+        "Sat, Oct 31 \N{EN DASH} Sun, Nov 1, 2026"
     )
 
 
 def test_multi_year_all_day_event() -> None:
     times = to_event_times(date(2026, 12, 31), date(2027, 1, 2), tz=None, all_day=True)
     assert format_central(times.start, times.end, all_day=True) == (
-        "Thu, Dec 31, 2026 \N{EN DASH} Fri, Jan 1, 2027 (all day)"
+        "Thu, Dec 31, 2026 \N{EN DASH} Fri, Jan 1, 2027"
     )
 
 
