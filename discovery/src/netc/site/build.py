@@ -75,12 +75,10 @@ def build_site(
     # Applied here too, so a merged override shows up at the next deploy.
     events = apply_overrides(store.read_events(), store.read_overrides())
     public = [e for e in events if e.is_public]
-    upcoming = sorted(
-        (e for e in public if (e.end or e.start) > now), key=lambda e: (e.start, e.id)
-    )
+    upcoming = sorted((e for e in public if e.ends_at > now), key=lambda e: (e.start, e.id))
     # FR-035: past once it has ended; listed most recent first (FR-034).
     past = sorted(
-        (e for e in public if (e.end or e.start) <= now),
+        (e for e in public if e.ends_at <= now),
         key=lambda e: (e.start, e.id),
         reverse=True,
     )
@@ -331,15 +329,15 @@ def _month_day(day: date) -> str:
 
 
 def _cal_entry(view: dict[str, Any], event: Event, day: date) -> dict[str, Any]:
-    """One event on one calendar day: its start time on its first day, "All day", or
-    "Continues" on the days after."""
+    """One event on one calendar day: its start time on its first day (nothing for a date-only
+    event, whose time we don't know), or "Continues" on the days after."""
     start = to_central(event.start)
-    if event.all_day:
-        time = "All day"
-    elif start.date() == day:
-        time = clock_time(start)
-    else:
+    if start.date() != day:
         time = "Continues"
+    elif event.all_day:
+        time = ""
+    else:
+        time = clock_time(start)
     return {**view, "time": time}
 
 

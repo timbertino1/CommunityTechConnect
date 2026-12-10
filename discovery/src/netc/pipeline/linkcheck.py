@@ -50,9 +50,7 @@ def check_links(
     events: list[Event], http: HttpClient, *, now: datetime, log: LogSink = stderr_sink
 ) -> tuple[list[Event], LinkCheckReport]:
     """The events with ``original_unavailable`` updated for the pages checked, in their order."""
-    past = sorted(
-        (e for e in events if e.is_public and (e.end or e.start) <= now), key=lambda e: e.id
-    )
+    past = sorted((e for e in events if e.is_public and e.ends_at <= now), key=lambda e: e.id)
     answers: dict[str, bool] = {}
     out_of_budget: set[str] = set()
     for event in _this_months_slice(past, now):

@@ -335,3 +335,27 @@ def test_the_site_has_a_favicon(site: Path) -> None:
     icon = (site / "favicon.ico").read_bytes()
     assert icon[:4] == b"\x00\x00\x01\x00"  # ICO header
     assert len(icon) <= 4 * 1024
+
+
+# --- Date-only events (no time from the source)
+
+
+def test_a_date_only_event_stays_upcoming_on_its_day_and_shows_no_time(tmp_path: Path) -> None:
+    # The build runs at 7 AM CT on Oct 18; the event has a date but no time or end.
+    today = site_event(
+        "https://dateonly.example.org/e",
+        "Membership lunch",
+        utc(2026, 10, 18, 5),  # midnight CT
+        "membership-lunch-2026-10-18",
+        end=None,
+        all_day=True,
+    )
+    data = make_data(tmp_path / "data", [today])
+    out = tmp_path / "dist"
+    assert build(data, out) == 0
+    upcoming = json.loads((out / "data" / "upcoming.json").read_text(encoding="utf-8"))
+    assert [e["title"] for e in upcoming] == ["Membership lunch"]
+    page = (out / "events" / today.slug / "index.html").read_text(encoding="utf-8")
+    assert "Sun, Oct 18, 2026" in page
+    for text in (page, (out / "index.html").read_text(encoding="utf-8")):
+        assert "all day" not in text.lower()
