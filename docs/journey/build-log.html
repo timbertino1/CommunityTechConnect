@@ -307,7 +307,7 @@ details.data table { margin-top: 8px; font-size: 0.85rem; }
   <p class="lede">I'm building NETechConnect in public: a free site that finds community tech events across Nebraska automatically and sends you to the organizer's page to sign up. This log follows the build one phase at a time.</p>
   <div class="meta">
     <span>Started <strong>Oct 16, 2026</strong></span>
-    <span>Live at <a href="https://netechconnect.com"><strong>netechconnect.com</strong></a> since Oct 25 &middot; All ten phases done &middot; New: event feeds</span>
+    <span>Live at <a href="https://netechconnect.com"><strong>netechconnect.com</strong></a> since Oct 25 &middot; All ten phases done, plus event feeds &middot; Now: running it</span>
     <span>Repo <a href="https://github.com/timbertino1/CommunityTechConnect">timbertino1/CommunityTechConnect</a></span>
   </div>
 
@@ -341,7 +341,8 @@ details.data table { margin-top: 8px; font-size: 0.85rem; }
   <button class="tab" role="tab" id="tab-phase-8" aria-controls="phase-8" aria-selected="false" tabindex="-1">Phase 8 &middot; Review tools <span class="pill ok">done</span></button>
   <button class="tab" role="tab" id="tab-phase-9" aria-controls="phase-9" aria-selected="false" tabindex="-1">Phase 9 &middot; Suggestions <span class="pill ok">done</span></button>
   <button class="tab" role="tab" id="tab-phase-10" aria-controls="phase-10" aria-selected="false" tabindex="-1">Phase 10 &middot; Launch <span class="pill ok">done</span></button>
-  <button class="tab" role="tab" id="tab-feeds" aria-controls="feeds" aria-selected="false" tabindex="-1">Event feeds <span class="pill ok">new</span></button>
+  <button class="tab" role="tab" id="tab-feeds" aria-controls="feeds" aria-selected="false" tabindex="-1">Event feeds <span class="pill ok">done</span></button>
+  <button class="tab" role="tab" id="tab-running" aria-controls="running" aria-selected="false" tabindex="-1">Running it <span class="pill ok">new</span></button>
 </div>
 
 <!-- ======================================================= THE PROJECT -->
@@ -549,6 +550,7 @@ details.data table { margin-top: 8px; font-size: 0.85rem; }
           <tr><td class="num">09</td><td><b>Suggestions.</b> Visitors can suggest a group or calendar; discovery evaluates it.</td><td><span class="status done">Done</span></td></tr>
           <tr><td class="num">10</td><td><b>Polish and launch.</b> Accessibility, performance and security reviews, a tested backup, then launch on netechconnect.com.</td><td><span class="status done">Done</span></td></tr>
           <tr><td class="num">&middot;</td><td><b>Event feeds.</b> Follow new events in a feed reader: one feed for everything, one per topic. No sign-up, no personal data.</td><td><span class="status done">Done</span></td></tr>
+          <tr><td class="num">&middot;</td><td><b>Running it.</b> Keeping the live site healthy: new sources, security updates, and fixes for what real data turns up.</td><td><span class="status now">Ongoing</span></td></tr>
         </tbody>
       </table>
     </div>
@@ -2203,17 +2205,71 @@ netechconnect.com/feeds/
     </div>
   </section>
 </div>
+
+<!-- ======================================================= RUNNING IT (Nov 30 - Dec 10) -->
+<div class="panel" role="tabpanel" id="running" aria-labelledby="tab-running" hidden>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">After launch &middot; Running it &middot; Nov 30 &ndash; Dec 10, 2026</p>
+      <h2>Ten days of keeping a live site honest</h2>
+    </div>
+    <p class="lede">With every phase built, the work changed. The bot runs twice a day and the site rebuilds on its own, so most days go by without me. These ten days were about the rest: a group moving to a new calendar, security advisories that stopped the bot, a new source, and two small surprises that only real data could have found.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">15</span><p>Upcoming events on the site on Dec 10, from 22 active sources.</p></div>
+      <div class="stat"><span class="n">9</span><p>Events approved in one review, the biggest yet, all from one new source. That source is now trusted.</p></div>
+      <div class="stat"><span class="n">6</span><p>Security and dependency update PRs, each one through the same checks as code.</p></div>
+      <div class="stat"><span class="n">1,557</span><p>Automated tests, all passing, up from 1,515 at the feeds launch.</p></div>
+    </div>
+    <ul class="checklist">
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Two checkpoints closed on paper</b><small>The source-hunting checkpoint passed after 15 live runs (PR #252), and both specs are marked Implemented after a final check of event feeds against the spec (PR #284).</small></div><span class="ids">T105, T033</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Luma calendars read properly, and Drupal Nebraska is back</b><small>Luma's calendar feeds leave out each event's link, so every NebraskaJS event was being dropped. The link is now read from the description, accepted only if it's a luma.com event page. Drupal Nebraska, paused since its old site shut down, now reads its new Luma calendar. PRs #269, #270.</small></div><span class="ids">fix</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Security advisories cleared</b><small>New advisories in <code>cross-spawn</code> and <code>ws</code>, then about 25 in <code>filelock</code>, failed the audit step on every PR, data updates included. Fixed in PRs #279 and #289, alongside Dependabot's regular batches (#285, #286, #288, #290).</small></div><span class="ids">deps</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Weekly source hunts</b><small>Dec 1: 54 candidates, none added (PR #274). Dec 8: 50 candidates, 2 added on probation, including SecurityCalendar.com's Omaha page (PR #295).</small></div><span class="ids">data</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>A false alarm from the secret scanner</b><small>ISACA event links carry a public chapter ID that looks like a key. A narrow exception lets exactly that pattern through and still catches anything else. PR #298.</small></div><span class="ids">ci</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>No more "all day"</b><small>Events with a date but no time show just the date, and stay on the upcoming list for their whole day. PR #302.</small></div><span class="ids">fix</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Along the way</p>
+      <h2>What happened</h2>
+    </div>
+    <div class="notes">
+      <div class="note hi"><div><h3>"All day" was a guess</h3><p>SecurityCalendar.com lists events by date only, so the site called them "all day". The ISACA Omaha Winter Social really runs 4 to 6 PM. A date with no time doesn't mean all day; it means we don't know. The site now shows just the date, and you click through to the organizer for the time, which you'd do anyway to sign up. The same change fixed a quieter bug: an event with no end time counted as over at midnight, so the ISACA lunch on Dec 10 was filed under Past on the morning it happened.</p></div></div>
+      <div class="note hi"><div><h3>A chapter ID that looked like a password</h3><p>Every data update is scanned for leaked secrets. The Dec 9 update was blocked: ISACA's event links end in <code>CommunityKey=</code> and a long ID, which reads like an API key. It's public, the same on every link on their site. Ignoring that file, or the whole line, would have hidden a real leak too, so the exception matches only that parameter followed by an ID in exactly that shape. Before turning it on, I checked that a different value, extra characters on the end, and a real key on the same line all still get caught.</p></div></div>
+      <div class="note"><div><h3>Audits stopped the bot</h3><p>Security audits run on every pull request, including the bot's data updates. When new advisories landed on Dec 1, every update failed and nothing reached the site for two days. That's the design working (nothing merges around a known vulnerability), but it means a new advisory is urgent even in a tool that never runs on the site. One update was held back for a different reason: a new version of the HTML cleaner was about 150 times slower on some input, which a site that reads other people's pages can't afford.</p></div></div>
+      <div class="note"><div><h3>The wrong Lincoln</h3><p>The Dec 8 hunt added a "codeLinc" hackathon at UNC Charlotte as a source, because its name includes Lincoln Financial. That's what probation is for: new sources publish nothing until I approve their events, and its only event was held for review and never published.</p></div></div>
+      <div class="note"><div><h3>A merge that didn't happen</h3><p>After I approved the 9 events, the bot's follow-up update passed every check, but GitHub's auto-merge never ran. Half an hour later the events still weren't on the site. Nothing was wrong with the data, so I merged it by hand, and the site rebuilt about a minute later.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="share">
+      <div class="share-head"><h3>Share running it</h3><button class="btn" type="button" data-copy="post-running">Copy post</button></div>
+      <label class="eyebrow" for="post-running">Suggested post (edit freely)</label>
+      <textarea id="post-running">Six weeks after launch, NETechConnect mostly runs itself: a bot checks Nebraska tech groups twice a day and the site rebuilds on its own. These ten days were about what real data turns up.
+The site used to call events "all day" when a source gave only a date. One of them actually runs 4 to 6 PM. A date with no time doesn't mean all day, so now the site shows just the date and you click through to the organizer for the details.
+The secret scanner also blocked an update because an ISACA chapter ID looked like an API key. The fix is an exception for exactly that pattern, not for the whole file.
+15 upcoming events from 22 sources, now including Omaha security meetups from ISACA, ISC2 and InfraGard.
+netechconnect.com
+#BuildInPublic #Nebraska #OmahaTech #LincolnTech</textarea>
+      <span class="count" data-count-for="post-running"></span>
+    </div>
+  </section>
+</div>
 </main>
 
 <footer class="foot">
-  <span>NETechConnect build log &middot; updated Nov 24, 2026</span>
+  <span>NETechConnect build log &middot; updated Dec 10, 2026</span>
   <span>Built in public with Claude Code</span>
 </footer>
 </div>
 
 <script>
 (() => {
-  /* ---------- Tabs with deep links (#project, #phase-1 ... #phase-10, #design-b, #feeds) ---------- */
+  /* ---------- Tabs with deep links (#project, #phase-1 ... #phase-10, #design-b, #feeds, #running) ---------- */
   const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
   const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
 
