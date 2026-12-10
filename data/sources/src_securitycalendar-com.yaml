@@ -1,5 +1,5 @@
 added_at: '2026-12-08'
-approved_count: 0
+approved_count: 9
 check_interval_hours: 12
 connector: jsonld
 default_area: omaha
@@ -15,6 +15,6 @@ origin: discovered
 rate_limit_seconds: 5
 rejected_count: 0
 status: active
-trust: probationary
-updated_at: null
+trust: trusted
+updated_at: '2026-12-10'
 url: https://securitycalendar.com/omaha-ne.html
