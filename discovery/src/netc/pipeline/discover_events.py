@@ -4,7 +4,8 @@
 2. Normalize and classify each listing; rejected ones are dropped, undecided ones are held for
    review.
 3. Merge duplicates found within the run, then apply the lifecycle rules to the stored events.
-4. Write events, source health, and the review queue (unless ``dry_run``).
+4. Write events, source health, and the review queue, and delete the overrides of events this
+   run deleted (unless ``dry_run``).
 
 A broken source is recorded in its health and never fails the run.
 """
@@ -182,7 +183,8 @@ def discover_events(
         now=now,
     )
     # Overrides last, so this run's fresh details don't undo the owner's corrections.
-    events = apply_overrides(unique_slugs(result.events), store.read_overrides())
+    overrides = store.read_overrides()
+    events = apply_overrides(unique_slugs(result.events), overrides)
     if due(now):
         events, report.link_check = check_links(events, http, now=now, log=log)
     report.events_total = len(events)
@@ -192,6 +194,11 @@ def discover_events(
 
     if not dry_run:
         store.write_events(events)
+        # Only for events deleted this run: any other unknown id is a mistake that
+        # validate-data should still report.
+        removed = set(result.removed)
+        if any(o.event_id in removed for o in overrides):
+            store.write_overrides(o for o in overrides if o.event_id not in removed)
         store.write_source_status(run.statuses)
         if result.new_reviews or result.expired:
             expired = set(result.expired)

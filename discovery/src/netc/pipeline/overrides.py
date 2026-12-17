@@ -8,8 +8,9 @@ events (so the next run's fresh details don't undo them) and again when the site
 Only overrides hide events, so an event with no override is shown: removing a "hidden" entry
 brings the event back. An override can't change ``original_url``, ``review_state`` or a
 source's trust (the model has no such fields), so it can never publish an event that is
-waiting for review. Overrides for unknown events are skipped here; ``validate-data`` reports
-them.
+waiting for review. When a run deletes an ended Eventbrite-only event, ``discover-events``
+deletes its override too. Overrides for other unknown events are skipped here;
+``validate-data`` reports them.
 """
 
 from __future__ import annotations
