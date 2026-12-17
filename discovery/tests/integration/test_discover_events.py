@@ -196,6 +196,61 @@ def test_an_override_survives_a_re_run(data: Path, capsys: pytest.CaptureFixture
     assert main(["validate-data", "--data-dir", str(data)]) == 0, capsys.readouterr().err
 
 
+@pytest.fixture
+def ended_eventbrite_event(data: Path) -> str:
+    """The id of a stored event that is over and known only from Eventbrite."""
+    store = DataStore(data)
+    store.write_source(
+        make_source(
+            "src_party",
+            url="https://www.eventbrite.com/o/party-1",
+            connector="eventbrite_org",
+            status="paused",
+        )
+    )
+    ended = make_event(
+        url="https://www.eventbrite.com/e/party-1", start=utc(2026, 10, 10, 23),
+        source_id="src_party", first_seen=utc(2026, 9, 1),
+    )  # fmt: skip
+    store.write_events([ended])
+    return ended.id
+
+
+def test_an_override_is_deleted_with_its_event(
+    data: Path, ended_eventbrite_event: str, capsys: pytest.CaptureFixture[str]
+) -> None:
+    store = DataStore(data)
+    kept = make_event(
+        url="https://drupal.example.org/past", start=utc(2026, 9, 1, 23),
+        source_id="src_drupal-nebraska", first_seen=utc(2026, 8, 1),
+    )  # fmt: skip
+    store.write_events([*store.read_events(), kept])
+    store.write_overrides([make_override(ended_eventbrite_event), make_override(kept.id)])
+    code, out = discover(data, capsys)
+    assert code == 0, out
+    assert ended_eventbrite_event not in {e.id for e in store.read_events()}
+    assert [o.event_id for o in store.read_overrides()] == [kept.id]
+    assert main(["validate-data", "--data-dir", str(data)]) == 0, capsys.readouterr().err
+
+
+def test_a_dry_run_keeps_the_override_of_an_ended_event(
+    data: Path, ended_eventbrite_event: str, capsys: pytest.CaptureFixture[str]
+) -> None:
+    DataStore(data).write_overrides([make_override(ended_eventbrite_event)])
+    discover(data, capsys, "--dry-run")
+    assert [o.event_id for o in DataStore(data).read_overrides()] == [ended_eventbrite_event]
+
+
+def test_an_override_for_an_event_that_never_existed_is_still_reported(
+    data: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    DataStore(data).write_overrides([make_override("evt_000000000000")])
+    discover(data, capsys)
+    assert main(["validate-data", "--data-dir", str(data)]) != 0
+    captured = capsys.readouterr()
+    assert "override for unknown event evt_000000000000" in captured.out + captured.err
+
+
 # --- The monthly link check (T118)
 
 

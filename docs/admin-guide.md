@@ -76,7 +76,8 @@ An entry has to set at least one of `visibility`, `categories` or `area`.
 What an override can't do: change the event's link to the original page, publish an event that
 is waiting for review (approve it in the review PR instead), or change a source's trust.
 `netc validate-data` (run by CI on every PR) fails if an entry names an event that doesn't
-exist or a category that isn't defined.
+exist or a category that isn't defined. You don't need to clean up after events that end: when
+the bot deletes an ended Eventbrite event, it deletes that event's entry too.
 
 If you delete a categories or area entry, upcoming events go back to the guessed values at the
 next run. Past events are no longer read, so they keep the old values; set them explicitly if
