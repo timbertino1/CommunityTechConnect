@@ -516,52 +516,6 @@
   },
   {
     "all_day": false,
-    "area": "omaha",
-    "categories": [
-      "career-networking"
-    ],
-    "changed_at": null,
-    "end": "2026-12-10T03:30:00Z",
-    "first_seen": "2026-11-16T23:45:31Z",
-    "id": "evt_9a0b1234ffd6",
-    "inferred": [
-      "area"
-    ],
-    "last_verified": "2026-12-10T01:13:50Z",
-    "listings": [
-      {
-        "content_hash": "1ddfcab243c90f64befb835bf937009c042d9e2e4cf4d27f5e1cd5afbd488e0b",
-        "external_id": "2004136839236",
-        "last_seen": "2026-12-10T01:13:50Z",
-        "missing_runs": 1,
-        "source_id": "src_tech-omaha",
-        "url": "https://www.eventbrite.com/e/tech-omaha-winter-party-2026-tickets-2004136839236"
-      }
-    ],
-    "location": {
-      "address": null,
-      "city": null,
-      "online": false,
-      "state": null,
-      "venue": null
-    },
-    "organizer_id": "org_tech-omaha",
-    "original_unavailable": false,
-    "original_url": "https://www.eventbrite.com/e/tech-omaha-winter-party-2026-tickets-2004136839236",
-    "published_at": "2026-11-17T00:03:21Z",
-    "review_state": "published",
-    "series_key": null,
-    "slug": "tech-omaha-winter-party-2026-2026-12-09",
-    "source_tz": "America/Chicago",
-    "start": "2026-12-09T23:00:00Z",
-    "status": "scheduled",
-    "summary": "It's time for one of our favorite networking events, the Tech Omaha Happy Hour! Join us Wednesday December 9th, 2026 at the Slowdown.",
-    "title": "Tech Omaha Winter Party 2026",
-    "tz_assumed": false,
-    "visibility": "shown"
-  },
-  {
-    "all_day": false,
     "area": "online",
     "categories": [
       "general-tech"
@@ -943,6 +897,55 @@
     "visibility": "shown"
   },
   {
+    "all_day": false,
+    "area": "omaha",
+    "categories": [
+      "ai-ml",
+      "software-dev",
+      "cloud-devops"
+    ],
+    "changed_at": null,
+    "end": "2026-12-17T01:00:00Z",
+    "first_seen": "2026-12-17T14:34:54Z",
+    "id": "evt_0be4d0e727fc",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-17T14:34:54Z",
+    "listings": [
+      {
+        "content_hash": "92f13d9a27cfa3f5c6155d59923225a3fe83e21025a1e001750552078397e97f",
+        "external_id": "https://www.meetup.com/omaha-azure-user-group/events/317785709/",
+        "last_seen": "2026-12-17T14:34:54Z",
+        "missing_runs": 0,
+        "source_id": "src_omaha-azure",
+        "url": "https://www.meetup.com/omaha-azure-user-group/events/317785709/"
+      }
+    ],
+    "location": {
+      "address": "Improving, 18881 W Dodge Rd Ste 120E, Elkhorn, NE 68022, USA, Elkhorn, NE",
+      "city": "Elkhorn",
+      "online": false,
+      "state": "NE",
+      "venue": "Improving"
+    },
+    "organizer_id": "org_omaha-azure",
+    "original_unavailable": false,
+    "original_url": "https://www.meetup.com/omaha-azure-user-group/events/317785709/",
+    "published_at": "2026-12-17T14:34:54Z",
+    "review_state": "published",
+    "series_key": null,
+    "slug": "beyond-vibe-coding-structured-ai-driven-development-with-hve-core-2026-12-16",
+    "source_tz": "America/Chicago",
+    "start": "2026-12-17T00:00:00Z",
+    "status": "scheduled",
+    "summary": "Sponsor: Akkodis is a global technology services company that specializes in helping organizations accelerate innovation and digital transformation. They p",
+    "title": "Beyond Vibe Coding: Structured AI-Driven Development with HVE Core",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
     "all_day": true,
     "area": "omaha",
     "categories": [
@@ -956,12 +959,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-10T01:13:50Z",
+    "last_verified": "2026-12-17T14:34:54Z",
     "listings": [
       {
         "content_hash": "548e0641c9466b91e55411e3e7cc0e3be4fcbe812f5702065ca32654b46fb03e",
         "external_id": "https://infragardnebraska.org/events",
-        "last_seen": "2026-12-10T01:13:50Z",
+        "last_seen": "2026-12-17T14:34:54Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://infragardnebraska.org/events"

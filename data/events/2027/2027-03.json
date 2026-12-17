@@ -60,12 +60,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-10T01:13:50Z",
+    "last_verified": "2026-12-17T14:34:54Z",
     "listings": [
       {
         "content_hash": "c1e5a469590ff4a0c83a009b100e5c043e8d199d8978b92b37c6a79f66ab9cc8",
         "external_id": "https://kernelcon.org/",
-        "last_seen": "2026-12-10T01:13:50Z",
+        "last_seen": "2026-12-17T14:34:54Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://kernelcon.org/"
@@ -154,12 +154,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-10T01:13:50Z",
+    "last_verified": "2026-12-17T14:34:54Z",
     "listings": [
       {
         "content_hash": "3b0283db882c7fd60b41381dc40c729cc2efe8636707f54bd3da662dd6f714e3",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-10T01:13:50Z",
+        "last_seen": "2026-12-17T14:34:54Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -184,6 +184,53 @@
     "status": "scheduled",
     "summary": "",
     "title": "ISACA Omaha March 2027 Membership Lunch",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": false,
+    "area": "online",
+    "categories": [
+      "software-dev"
+    ],
+    "changed_at": null,
+    "end": "2027-03-12T02:30:00Z",
+    "first_seen": "2026-12-17T14:34:54Z",
+    "id": "evt_1bd34f560361",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-17T14:34:54Z",
+    "listings": [
+      {
+        "content_hash": "d94cd1a56517435f0f554362945fbb17b68e82cc57f702d591d1edee706682ad",
+        "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/",
+        "last_seen": "2026-12-17T14:34:54Z",
+        "missing_runs": 1,
+        "source_id": "src_ngda-omaha",
+        "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/"
+      }
+    ],
+    "location": {
+      "address": null,
+      "city": null,
+      "online": true,
+      "state": null,
+      "venue": null
+    },
+    "organizer_id": "org_ngda-omaha",
+    "original_unavailable": false,
+    "original_url": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/",
+    "published_at": "2026-12-17T14:34:54Z",
+    "review_state": "published",
+    "series_key": null,
+    "slug": "omaha-game-developers-meetup-2027-03-11",
+    "source_tz": "America/Chicago",
+    "start": "2027-03-12T01:00:00Z",
+    "status": "scheduled",
+    "summary": "Bring what you have been working on and we can't wait to see you there! Check out our discord for up to date event info. You can also join via our discor",
+    "title": "Omaha Game Developers Meetup",
     "tz_assumed": true,
     "visibility": "shown"
   }
