@@ -912,12 +912,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-17T14:34:54Z",
+    "last_verified": "2026-12-17T17:01:10Z",
     "listings": [
       {
         "content_hash": "92f13d9a27cfa3f5c6155d59923225a3fe83e21025a1e001750552078397e97f",
         "external_id": "https://www.meetup.com/omaha-azure-user-group/events/317785709/",
-        "last_seen": "2026-12-17T14:34:54Z",
+        "last_seen": "2026-12-17T17:01:10Z",
         "missing_runs": 0,
         "source_id": "src_omaha-azure",
         "url": "https://www.meetup.com/omaha-azure-user-group/events/317785709/"
@@ -959,12 +959,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-17T14:34:54Z",
+    "last_verified": "2026-12-17T17:01:10Z",
     "listings": [
       {
         "content_hash": "548e0641c9466b91e55411e3e7cc0e3be4fcbe812f5702065ca32654b46fb03e",
         "external_id": "https://infragardnebraska.org/events",
-        "last_seen": "2026-12-17T14:34:54Z",
+        "last_seen": "2026-12-17T17:01:10Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://infragardnebraska.org/events"
