@@ -880,5 +880,14 @@
     "kind": "event",
     "reason": "new event from a probationary source",
     "ref": "evt_9c6b3eb26b17"
+  },
+  {
+    "created": "2026-12-17T14:34:54Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_a86f5a674fc5",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_72e659acf42c"
   }
 ]
