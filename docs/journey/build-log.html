@@ -2212,6 +2212,55 @@ netechconnect.com/feeds/
 
   <section>
     <div class="section-head">
+      <p class="eyebrow">After launch &middot; Running it &middot; Dec 17 &ndash; 18, 2026</p>
+      <h2>A week of silence, and a one-line cause</h2>
+    </div>
+    <p class="lede">The bot ran twice a day from Dec 10 to Dec 17 and failed every time, so nothing new reached the site for a week. The cause was one leftover line in the corrections file. Fixing it took a security update first, and the same two days turned up a site that started blocking bots and a dependency update that quietly undid a security fix.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">15</span><p>Discovery runs in a row that failed, Dec 10 to Dec 17, before the fix.</p></div>
+      <div class="stat"><span class="n">0</span><p>Open security alerts on Dec 18, down from one critical one on Dec 17.</p></div>
+      <div class="stat"><span class="n">8</span><p>PRs merged: two fixes, five dependency updates, and one paused source.</p></div>
+      <div class="stat"><span class="n">1,560</span><p>Automated tests, all passing, including three new ones for the fix.</p></div>
+    </div>
+    <ul class="checklist">
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Discovery running again</b><small>A correction for an event that had ended pointed at nothing, and the data check rejected every run. The leftover line is gone, and the bot now deletes a correction along with its event. The first run after the fix passed and its update merged by itself. PR #311.</small></div><span class="ids">fix</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>A critical advisory cleared first</b><small>A Vite advisory failed the audit on every new PR, the fix included, so the Vite update went in first. Vite is only a test tool here, and the flaw needs a dev server open to the network, which this project never runs. PR #310.</small></div><span class="ids">deps</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Dependabot's batch, one at a time</b><small>Wrangler, httpx and openai, eslint and axe-core, and type hints, merged one at a time with the checks on <code>main</code> passing after each. After the httpx update, a full discovery run confirmed that fetching still works. PRs #305, #307, #306, #308.</small></div><span class="ids">deps</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>NETA paused</b><small>The Nebraska Educational Technology Association's site now puts a bot challenge in front of every page. The source is paused with a note on how to unpause it, and its April conference stays on the site. PR #317.</small></div><span class="ids">data</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>A security fix put back</b><small>The eslint update moved <code>minimatch</code> back to a version with a known low-severity flaw. It's now pinned to the fixed version. PR #319.</small></div><span class="ids">deps</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Along the way</p>
+      <h2>What happened</h2>
+    </div>
+    <div class="notes">
+      <div class="note hi"><div><h3>Two rules that each made sense</h3><p>In November I reclassified the Tech Omaha Winter Party: it's professional networking, not computer networking. That correction lives in a file the bot applies after every run. The party was on Dec 9. Eventbrite's terms don't allow keeping past events, so the next morning the bot deleted it. That left a correction pointing at an event that no longer existed, and the data check stops any run that contains one, because a correction with a typo would otherwise do nothing and no one would notice. Each rule was right on its own; together they stopped the bot for a week. Now, when the bot deletes an event, it deletes that event's correction too. A correction for an event that never existed still fails the check.</p></div></div>
+      <div class="note hi"><div><h3>The fix that couldn't merge</h3><p>The fix was ready in minutes, then failed its own checks. A critical advisory in Vite had landed the day before, and the audit step blocks every PR while one is open, the fix included. That's the same rule that stopped the bot on Dec 1, and it's working as intended: the Vite update had to go first, then the fix. A dependency audit runs on every PR, and an advisory in a test tool can still block a fix for the live site.</p></div></div>
+      <div class="note"><div><h3>A door that closed politely</h3><p>NETA's site, which lists their two conferences a year, began answering the bot with a Cloudflare challenge around Dec 10. Their <code>robots.txt</code> still allows it, and the feed hasn't moved. A plain request with a different name still got through, but making the bot pose as something it isn't to get past a site's protection isn't something this project does. So the source is paused. If NETA lets <code>NETechConnectBot</code> through, it can be switched back on. Until then, the fall conference gets added by hand.</p></div></div>
+      <div class="note"><div><h3>The update that went backwards</h3><p>Dependabot's eslint update also moved <code>minimatch</code> back one version, to a release with a known flaw. The review saw the downgrade and called it harmless without checking the advisories, and CI didn't object because the audit only blocks high-severity issues. GitHub's alert caught it after the merge. It's pinned now. Lesson: a dependency update that moves anything backwards gets checked against the advisories before it merges.</p></div></div>
+      <div class="note"><div><h3>Two runs at once</h3><p>To test the fixes, I started a discovery run by hand 30 seconds after a scheduled one began. Both finished, and the second one's update now conflicts with the first, so GitHub won't run its checks. Nothing is lost: the next scheduled run rebuilds that update from current data. Next time, I'll check that no run is already in progress before starting one.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="share">
+      <div class="share-head"><h3>Share this update</h3><button class="btn" type="button" data-copy="post-running-dec18">Copy post</button></div>
+      <label class="eyebrow" for="post-running-dec18">Suggested post (edit freely)</label>
+      <textarea id="post-running-dec18">For a week, NETechConnect found no new Nebraska tech events, and the cause was one line.
+I'd corrected a past event's category. The event ended, and the bot deleted it as Eventbrite's terms require. The correction now pointed at nothing, and the data check rejected every run. Each rule made sense on its own; together they stopped the bot for a week.
+Now the bot deletes a correction along with its event, and a correction for an event that never existed still gets flagged.
+The fix also had to wait for a critical security update: every change goes through the same checks, fixes included.
+netechconnect.com
+#BuildInPublic #Nebraska #OmahaTech #LincolnTech</textarea>
+      <span class="count" data-count-for="post-running-dec18"></span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
       <p class="eyebrow">After launch &middot; Running it &middot; Nov 30 &ndash; Dec 10, 2026</p>
       <h2>Ten days of keeping a live site honest</h2>
     </div>
@@ -2263,7 +2312,7 @@ netechconnect.com
 </main>
 
 <footer class="foot">
-  <span>NETechConnect build log &middot; updated Dec 10, 2026</span>
+  <span>NETechConnect build log &middot; updated Dec 18, 2026</span>
   <span>Built in public with Claude Code</span>
 </footer>
 </div>
