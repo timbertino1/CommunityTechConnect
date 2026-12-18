@@ -16,7 +16,7 @@ import fnmatch
 import json
 import re
 from collections.abc import Callable, Iterator
-from datetime import UTC, date, datetime, time
+from datetime import UTC, date, datetime, time, timedelta
 from typing import Any, ClassVar, Final
 from urllib.parse import urlsplit, urlunsplit
 
@@ -299,6 +299,10 @@ def _listing(
         return None
     start_dt, all_day = start
     end = _when(node.get("endDate"))
+    if all_day and end is not None and end[1] and end[0].date() > start_dt.date():
+        # schema.org's endDate is the last day (Mar 4 to Mar 5 is two days), but downstream a
+        # date-only end is exclusive, as in iCalendar: make it the day after.
+        end = (end[0] + timedelta(days=1), True)
 
     raw_url = node.get("url")
     url = (

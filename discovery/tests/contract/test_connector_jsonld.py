@@ -88,6 +88,32 @@ def test_date_only_start_is_an_all_day_event() -> None:
     assert pitch.start.date() == date(2026, 11, 20)
 
 
+def date_only(start: str, end: str | None) -> str:
+    ends = f',"endDate":"{end}"' if end else ""
+    return (
+        '<script type="application/ld+json">{"@type":"Event","name":"Kernelcon 2027",'
+        f'"startDate":"{start}"{ends}}}</script>'
+    )
+
+
+@pytest.mark.parametrize(
+    ("start", "end", "expected"),
+    [
+        ("2027-03-04", "2027-03-05", date(2027, 3, 6)),  # two days: through the end of the 5th
+        ("2027-03-04", "2027-03-04", date(2027, 3, 4)),  # one day, as given
+        ("2027-03-04", None, None),
+    ],
+)
+def test_a_date_only_end_date_is_the_last_day(
+    start: str, end: str | None, expected: date | None
+) -> None:
+    (event,) = CONNECTOR.parse(
+        jsonld_source(), payload(date_only(start, end), content_type="text/html")
+    ).listings
+    assert event.all_day is True
+    assert (event.end.date() if event.end else None) == expected
+
+
 def test_event_without_its_own_url_uses_the_page_url() -> None:
     (event,) = parse(
         "jsonld/nenug_event.html", url="https://www.usnua.example/live/nenug-omaha-fall-event-2026"

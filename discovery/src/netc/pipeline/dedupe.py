@@ -1,16 +1,18 @@
 """De-duplication (T059; FR-006, research R11).
 
-Two events are the same when they share a canonical original URL (their id), or when they start
-within 30 minutes of each other on the same Central Time day, their titles are at least 85
-similar (rapidfuzz token-set ratio), and their locations are compatible (same city, or both
-online). Merged events keep every listing and the oldest event's id; the link shown is the
-organizer's own page over an event platform, and a platform over an aggregator.
+Two events are the same when they share a canonical original URL (their id), or when their
+titles are at least 85 similar (rapidfuzz token-set ratio), their locations are compatible (same
+city, or both online), and either they start within 30 minutes of each other on the same Central
+Time day, or one of them lasts several days and their days overlap (a conference listed as
+Mar 2-5 with its training days in one place and as Mar 4-5 in another). Merged events keep
+every listing and the oldest event's id; the link shown is the organizer's own page over an
+event platform, and a platform over an aggregator.
 """
 
 from __future__ import annotations
 
 from collections.abc import Iterable
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from typing import Final
 from urllib.parse import urlsplit
 
@@ -35,13 +37,31 @@ AGGREGATOR_HOSTS: Final = frozenset(
 def same_event(a: Event, b: Event) -> bool:
     if a.id == b.id:
         return True
-    if abs(a.start - b.start) > MAX_START_GAP:
-        return False
-    if a.start.astimezone(CENTRAL).date() != b.start.astimezone(CENTRAL).date():
-        return False
     if fuzz.token_set_ratio(a.title.casefold(), b.title.casefold()) < MIN_TITLE_SIMILARITY:
         return False
-    return _compatible_location(a, b)
+    if not _compatible_location(a, b):
+        return False
+    same_day = a.start.astimezone(CENTRAL).date() == b.start.astimezone(CENTRAL).date()
+    if same_day and abs(a.start - b.start) <= MAX_START_GAP:
+        return True
+    return _overlapping_multi_day(a, b)
+
+
+def _overlapping_multi_day(a: Event, b: Event) -> bool:
+    """One event spans more than one Central Time day and the two share at least one day."""
+    a_first, a_last = _central_days(a)
+    b_first, b_last = _central_days(b)
+    if a_first == a_last and b_first == b_last:
+        return False
+    return a_first <= b_last and b_first <= a_last
+
+
+def _central_days(event: Event) -> tuple[date, date]:
+    """The first and last Central Time day the event covers (an end at midnight belongs to the
+    day before)."""
+    first = event.start.astimezone(CENTRAL).date()
+    last = (event.ends_at - timedelta(seconds=1)).astimezone(CENTRAL).date()
+    return first, max(first, last)
 
 
 def deduplicate(events: Iterable[Event]) -> list[Event]:
