@@ -242,6 +242,17 @@
   name: ISACA Omaha
   source_ids: []
   status: active
+- aliases:
+  - ISC2 Omaha
+  area: omaha
+  cadence_days: null
+  last_searched: null
+  links:
+  - https://www.eventbrite.com/o/isc2-omaha-lincoln-chapter-board-92859053913
+  - https://isc2omaha.org/
+  name: ISC2 Omaha-Lincoln Chapter
+  source_ids: []
+  status: active
 - aliases: []
   area: omaha
   cadence_days: null
@@ -476,6 +487,15 @@
   name: Omaha Coffee and Code
   source_ids: []
   status: active
+- aliases: []
+  area: omaha
+  cadence_days: null
+  last_searched: null
+  links:
+  - https://www.meetup.com/omaha-cyber-security-for-control-systems/
+  name: Omaha Cyber Security for Control Systems
+  source_ids: []
+  status: active
 - aliases:
   - OMAHA DATA SCIENCE
   area: omaha
@@ -707,6 +727,16 @@
   links:
   - https://www.meetup.com/wine-and-code/
   name: Omaha Wine && Code
+  source_ids: []
+  status: active
+- aliases:
+  - Omaha Women in Cyber
+  area: omaha
+  cadence_days: null
+  last_searched: null
+  links:
+  - https://www.meetup.com/omaha-women-in-cyber/
+  name: 'Omaha Women in Cyber: Cyberjutsu Chapter'
   source_ids: []
   status: active
 - aliases:

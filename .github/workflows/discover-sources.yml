@@ -48,6 +48,9 @@ jobs:
           NETC_SITE_DOMAIN: ${{ vars.SITE_DOMAIN || 'netechconnect.pages.dev' }}
           SEARCH_API_KEY: ${{ secrets.SEARCH_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Eventbrite organizers found by the hunt are sampled through the API (gate V2), as in
+          # Discover events. Without it every Eventbrite candidate failed with a FetchError.
+          EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
           # Newsletter inbox (T100); the finder is skipped until these are set.
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           NEWSLETTERS_KV_ID: ${{ secrets.KV_NEWSLETTERS_ID }} # set at T075

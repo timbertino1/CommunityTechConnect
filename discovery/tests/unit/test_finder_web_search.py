@@ -13,6 +13,7 @@ from netc.finders.base import FinderContext, lead_from_result, site_key
 from netc.finders.web_search import WebSearchFinder
 from netc.models import AreaConfig, CandidateSource, EventMention, SearchUsage
 from netc.search.base import BudgetedSearch, SearchError, SearchResult
+from netc.search.queries import WEEKLY_QUERIES
 from netc.storage import DataStore
 from tests.ai_support import NOW
 from tests.data_samples import make_source
@@ -199,11 +200,11 @@ def test_the_weekly_queries_run_and_known_sites_are_skipped() -> None:
     provider = Recorded(fallback=recorded("omaha_meetup.json"))
     known = make_source("src_known", url="https://heartlandrust.example.org/")
     result = WebSearchFinder().run(context(provider, sources=[known]))
-    assert len(provider.queries) == 40
+    assert len(provider.queries) == 50
     urls = {c.url for c in result.candidates}
     assert urls == {"https://www.meetup.com/omaha-data-engineers/"}  # denver, register, known gone
-    assert result.stats["queries"] == 40
-    assert result.stats["results"] == 160
+    assert result.stats["queries"] == 50
+    assert result.stats["results"] == 200
 
 
 def test_candidates_and_mentions_are_deduplicated_across_queries() -> None:
@@ -237,7 +238,7 @@ def test_the_budget_stops_the_sweep() -> None:
 def test_search_errors_are_counted_and_the_sweep_goes_on() -> None:
     provider = Recorded(fail=True)
     result = WebSearchFinder().run(context(provider))
-    assert result.stats["errors"] == 40 and result.candidates == []
+    assert result.stats["errors"] == WEEKLY_QUERIES and result.candidates == []
 
 
 def test_no_search_provider_means_nothing_to_do() -> None:

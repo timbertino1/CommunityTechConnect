@@ -1,6 +1,6 @@
 """The web search finder (T086; research R6).
 
-Runs this week's topic x place queries (about 40) through the budgeted search. Each result is a
+Runs this week's topic x place queries (about 50) through the budgeted search. Each result is a
 candidate site, a mention (a news or blog post), or nothing (social networks, platform pages,
 other states). Sites already on file as sources or candidates are skipped.
 """
