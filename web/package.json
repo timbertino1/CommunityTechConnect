@@ -17,5 +17,8 @@
     "eslint": "10.16.0",
     "globals": "17.14.0",
     "three": "0.187.0"
+  },
+  "overrides": {
+    "minimatch": "11.0.10"
   }
 }
