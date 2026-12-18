@@ -10,12 +10,12 @@ html_rules: null
 id: src_netasite-org
 name: NETA | Nebraska Educational Technology Association – NETA continuously creates and curates equitable
   opportunities for learning through innovative practices and processes to effectively prepare…
-notes: 'Discovered via web search: the page links an iCal feed.'
+notes: 'Discovered via web search: the page links an iCal feed. Paused 2026-12-17: since about Dec 10 the whole site sits behind a Cloudflare bot challenge (HTTP 403, cf-mitigated: challenge); robots.txt still allows the bot. Unpause if NETA lets NETechConnectBot through to the feed. Two conferences a year; Fall NETA (Oct 19, 2027) is not on file yet, so add it by hand if this stays paused.'
 organizer_id: null
 origin: discovered
 rate_limit_seconds: 5
 rejected_count: 0
-status: active
+status: paused
 trust: probationary
-updated_at: '2026-10-28'
+updated_at: '2026-12-17'
 url: https://netasite.org/
