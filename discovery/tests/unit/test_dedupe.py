@@ -92,6 +92,60 @@ def test_both_online_matches() -> None:
     assert same_event(a, b)
 
 
+def conference(url: str, start: datetime, end: datetime, **changes: Any) -> Event:
+    changes.setdefault("title", "Kernelcon 2027")
+    return ev(url=url, start=start, end=end, **changes)
+
+
+def test_overlapping_listings_of_a_multi_day_event_are_the_same_event() -> None:
+    # An aggregator's Mar 2-5 (training days included) and the organizer's Mar 4-5.
+    a = conference(
+        "https://dev.events/conferences/kernelcon-2027", utc(2027, 3, 2), utc(2027, 3, 5)
+    )
+    b = conference("https://kernelcon.org/", utc(2027, 3, 4, 6), utc(2027, 3, 6, 6), all_day=True)
+    assert same_event(a, b) and same_event(b, a)
+
+
+@pytest.mark.parametrize(
+    ("changes", "why"),
+    [
+        ({"start": utc(2027, 3, 6, 6), "end": utc(2027, 3, 8, 6)}, "no day in common"),
+        ({"title": "Nebraska Cybersecurity Conference"}, "different title"),
+        ({"city": "Lincoln"}, "different city"),
+    ],
+)
+def test_multi_day_events_that_differ_are_not_merged(changes: dict[str, Any], why: str) -> None:
+    a = conference("https://kernelcon.org/", utc(2027, 3, 4, 6), utc(2027, 3, 6, 6), all_day=True)
+    b = conference(
+        "https://other.example.org/e",
+        changes.pop("start", utc(2027, 3, 2, 6)),
+        changes.pop("end", utc(2027, 3, 5, 6)),
+        all_day=True,
+        **changes,
+    )
+    assert not same_event(a, b), why
+
+
+def test_one_day_events_on_different_days_are_not_merged() -> None:
+    # A weekly meetup with the same title: neither listing spans more than a day.
+    a = ev(end=START + timedelta(hours=2))
+    b = ev(
+        url="https://other.example.org/e",
+        start=START + timedelta(days=7),
+        end=START + timedelta(days=7, hours=2),
+    )
+    assert not same_event(a, b)
+
+
+def test_an_end_at_midnight_belongs_to_the_day_before() -> None:
+    # Mar 4 (all day, ends at midnight) and a Mar 5 listing share no day.
+    a = conference("https://kernelcon.org/", utc(2027, 3, 4, 6), utc(2027, 3, 5, 6), all_day=True)
+    b = conference(
+        "https://other.example.org/e", utc(2027, 3, 5, 6), utc(2027, 3, 7, 6), all_day=True
+    )
+    assert not same_event(a, b)
+
+
 # --- Merging
 
 

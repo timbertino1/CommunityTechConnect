@@ -1,3 +1,7 @@
+- event_id: evt_02212ade905b
+  reason: 'Owner 2026-12-18: stale duplicate of Kernelcon 2027 (Mar 4-5) from the paused dev.events aggregator,
+    with a misread date.'
+  visibility: hidden
 - event_id: evt_092c37dc6e46
   reason: 'Owner 2026-10-24: Made New Makerspace''s weekly Open House is not a tech event and floods the
     list; source paused.'
@@ -34,6 +38,10 @@
   reason: 'Owner 2026-10-24: Made New Makerspace''s weekly Open House is not a tech event and floods the
     list; source paused.'
   visibility: hidden
+- categories:
+  - security
+  event_id: evt_f8eef115d343
+  reason: 'Owner 2026-12-18: Kernelcon is Omaha''s community hacker conference.'
 - event_id: evt_ff83e617f810
   reason: 'Owner 2026-10-24: Made New Makerspace''s weekly Open House is not a tech event and floods the
     list; source paused.'
