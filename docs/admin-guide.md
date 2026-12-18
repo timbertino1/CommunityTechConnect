@@ -115,7 +115,7 @@ uv run netc discover-events --data-dir <copy of data with only the new source> -
 ## The weekly hunt for new groups
 
 Every Monday at 12:00 UTC, **Discover sources** looks for groups nobody told the site about:
-about 40 web searches, the links on known organizers' pages, local news feeds
+about 50 web searches (including security chapters such as ISSA, OWASP and ISC2), the links on known organizers' pages, local news feeds
 (`discovery/src/netc/finders/config.yaml`), and targeted searches for groups that went quiet,
 annual events not yet listed, and known groups with no working source. It opens its own data
 PR, `New sources <date>`, which merges by itself; the description lists what was added and what

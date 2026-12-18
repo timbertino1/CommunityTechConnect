@@ -216,18 +216,25 @@ def test_queries_combine_topics_and_places() -> None:
     assert "Omaha cybersecurity meetup" in queries
     assert "Lincoln AI user group" in queries
     assert "Nebraska tech hackathon" in queries
+    assert "Omaha network security meetup" in queries
+    assert "Lincoln OWASP chapter" in queries
+    assert not any(" networking " in f" {q} " for q in queries)  # finds business mixers
     assert all(any(p in q for p in ("Omaha", "Lincoln", "Nebraska")) for q in queries)
     assert len(queries) > WEEKLY_QUERIES  # not every query runs every week
 
 
-def test_about_forty_queries_a_week() -> None:
-    assert WEEKLY_QUERIES == 40
-    assert len(weekly_queries({})) == 40
+def test_about_fifty_queries_a_week() -> None:
+    assert WEEKLY_QUERIES == 50
+    assert len(weekly_queries({})) == 50
+
+
+def test_every_query_comes_round_within_three_weeks() -> None:
+    assert len(all_queries()) <= 3 * WEEKLY_QUERIES
 
 
 def test_least_recently_run_queries_go_first() -> None:
     queries = all_queries()
-    last_run = {q: date(2026, 10, 13) for q in queries[:40]}  # last week's batch
+    last_run = {q: date(2026, 10, 13) for q in queries[:50]}  # last week's batch
     this_week = weekly_queries(last_run)
-    assert set(this_week[: len(queries) - 40]) == set(queries[40:])  # never-run first
+    assert set(this_week) <= set(queries[50:])  # never-run first
     assert weekly_queries(last_run) == this_week  # deterministic
