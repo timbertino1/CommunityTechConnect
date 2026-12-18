@@ -1,5 +1,5 @@
 added_at: '2026-10-23'
-approved_count: 2
+approved_count: 3
 check_interval_hours: 12
 connector: jsonld
 default_area: lincoln
@@ -17,6 +17,6 @@ origin: discovered
 rate_limit_seconds: 10
 rejected_count: 0
 status: active
-trust: probationary
-updated_at: '2026-11-22'
+trust: trusted
+updated_at: '2026-12-18'
 url: https://www.meetup.com/lincoln-code/events/
