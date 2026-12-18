@@ -965,7 +965,7 @@
         "content_hash": "548e0641c9466b91e55411e3e7cc0e3be4fcbe812f5702065ca32654b46fb03e",
         "external_id": "https://infragardnebraska.org/events",
         "last_seen": "2026-12-17T17:01:10Z",
-        "missing_runs": 1,
+        "missing_runs": 2,
         "source_id": "src_securitycalendar-com",
         "url": "https://infragardnebraska.org/events"
       }
@@ -986,7 +986,7 @@
     "slug": "infragard-nebraska-chapter-meeting-drone-security-2026-12-17",
     "source_tz": "America/Chicago",
     "start": "2026-12-17T06:00:00Z",
-    "status": "scheduled",
+    "status": "unverified",
     "summary": "",
     "title": "InfraGard Nebraska Chapter Meeting: Drone Security",
     "tz_assumed": true,
