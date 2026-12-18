@@ -892,8 +892,8 @@
   },
   {
     "created": "2026-12-18T14:55:06Z",
-    "decided_in_pr": null,
-    "decision": "pending",
+    "decided_in_pr": 323,
+    "decision": "approved",
     "id": "rev_e9802fcfb1fc",
     "kind": "event",
     "reason": "new event from a probationary source",

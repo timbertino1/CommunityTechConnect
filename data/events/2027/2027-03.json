@@ -44,20 +44,19 @@
     "summary": "Tech conference in Omaha, United States",
     "title": "Kernelcon 2027",
     "tz_assumed": true,
-    "visibility": "shown"
+    "visibility": "hidden"
   },
   {
     "all_day": true,
     "area": "omaha",
     "categories": [
-      "general-tech"
+      "security"
     ],
     "changed_at": null,
     "end": "2027-03-05T06:00:00Z",
     "first_seen": "2026-12-09T07:15:03Z",
     "id": "evt_f8eef115d343",
     "inferred": [
-      "categories",
       "source_tz"
     ],
     "last_verified": "2026-12-18T14:55:06Z",
