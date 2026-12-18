@@ -737,7 +737,8 @@
   links:
   - https://www.meetup.com/omaha-women-in-cyber/
   name: 'Omaha Women in Cyber: Cyberjutsu Chapter'
-  source_ids: []
+  source_ids:
+  - src_omaha-women-in-cyber
   status: active
 - aliases:
   - OMAHA WOMEN IN MACHINE LEARNING
