@@ -80,6 +80,34 @@
     "title": "Pitch competition by Big Idea Buffalo County"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_08585b163a15",
+    "links": [
+      "https://crisislead.com/2025/02/critical-infrastructure-infragard-help-for-mid-market-companies"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Critical Infrastructure: InfraGard Help for Mid-Market Companies"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_08ffc80b85fe",
+    "links": [
+      "https://hsecurities.in/blog/omaha-system-vulnerability-attack-details"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Omaha System Breach: What officials revealed about the vulnerability exploited by attackers. | hSECURITIES"
+  },
+  {
     "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
@@ -94,7 +122,7 @@
     "title": "New website connects communities with data, tools to thrive"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -190,7 +218,7 @@
     "title": "Refugee and Immigrant Entrepreneur Summit (RIES)"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -205,6 +233,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_1433bc30f993",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/technical-panel/meetings/docs/2014/2014-07-08-docs.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Technical Panel Meeting Agenda"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Monday, Dec. 14",
     "event_id": null,
@@ -216,7 +258,7 @@
     "title": "NUtech Ventures’ virtual office hours"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -244,7 +286,7 @@
     "title": "Hackathon aims to create kinder, braver online world"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -298,6 +340,20 @@
     "place_hint": null,
     "resolution": "resolved",
     "title": "Omaha entrepreneurs network and share ideas at One Million Cups"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_18c4715f8f71",
+    "links": [
+      "https://www.testimonialhero.com/stories/a-nutanix-user-group-gives-a-leader-the-confidence-to-innovate"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "A Nutanix User Group Gives a Leader the Confidence to Innovate | Testimonial Hero | Video Testimonial Service"
   },
   {
     "attempts": 2,
@@ -366,7 +422,7 @@
     "title": "Startup Week Launch Party in Ashland"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -380,7 +436,7 @@
     "title": "The Ten Best Coffee Shops in Omaha (updated!) — BobThune.com"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -394,7 +450,7 @@
     "title": "Nebraska Cybersecurity Leadership Spotlight - Security Boulevard"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -420,7 +476,7 @@
     "title": "The post updates from around the ecosystem, October 21 appeared first on Silicon Prairie News."
   },
   {
-    "attempts": 3,
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -448,7 +504,7 @@
     "title": "Q&A with Lincoln TMT Managing Director Don More"
   },
   {
-    "attempts": 2,
+    "attempts": 3,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -472,7 +528,7 @@
     ],
     "organizer_hint": null,
     "place_hint": null,
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Omaha-based startup Workshop raises $12M to streamline internal email and communications | Workshop"
   },
   {
@@ -498,11 +554,11 @@
     ],
     "organizer_hint": null,
     "place_hint": null,
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Happenings in Python Usergroups: Omaha Python Users Group, May 10 -- User Group Meeting Notes"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -541,6 +597,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_244016870eac",
+    "links": [
+      "https://nitc.nebraska.gov/commission/meetings/archived-meetings/docs/2024/07-12-2024-docs-archive.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://nitc.nebraska.gov/commission/meetings/archived-meetings/docs/2024/07-12-2024-docs-archive.pdf"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Nov. 17",
     "event_id": null,
@@ -562,7 +632,7 @@
     "links": [],
     "organizer_hint": null,
     "place_hint": null,
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "No upcoming Nebraska tech events found in the provided text"
   },
   {
@@ -676,6 +746,20 @@
     "title": "Founders have until Nov. 18 to apply for 2027 Pipeline programs"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_2eb76e31792c",
+    "links": [
+      "https://www.unmc.edu/newsroom/2025/09/26/information-security-hosting-events-for-cybersecurity-awareness"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Information security hosting events for cybersecurity awareness | Newsroom | University of Nebraska Medical Center"
+  },
+  {
     "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
@@ -688,6 +772,20 @@
     "place_hint": null,
     "resolution": "discarded",
     "title": "Local Cybersecurity Meetups Near You | Rapid7 Blog"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_2f0ed5360fc0",
+    "links": [
+      "https://www.issa.com/articles/the-people-playbook-behind-a-91-4-employee-retention-rate"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "The People Playbook Behind a 91.4% Employee Retention Rate"
   },
   {
     "attempts": 0,
@@ -798,6 +896,20 @@
     "title": "JumpStart Challenge reverse pitch competition overview (virtual)"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_3c1c67e9b8b0",
+    "links": [
+      "https://huskers.com/news/2026/04/6/bsb-preview-vs-kansas2"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "BSB Preview: vs. Kansas - University of Nebraska - Official Athletics Website"
+  },
+  {
     "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
@@ -848,6 +960,20 @@
     "place_hint": "Omaha, NE",
     "resolution": "discarded",
     "title": "MCC Small Business Development Center in Omaha is hosting a free workshop on Thursday, Oct. 29, to help entrepreneurs determine if owning a franchise is right for them"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_402860d620c8",
+    "links": [
+      "https://www.wbrc.com/video/2024/02/09/bill-would-create-ethical-hacker-role-nebraska-state-patrol"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Bill would create 'ethical hacker' role for Nebraska State Patrol"
   },
   {
     "attempts": 0,
@@ -1180,6 +1306,20 @@
     "title": "Robyn Messerly – Journey to the Cloud | Tech Omaha"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_5961a60aa206",
+    "links": [
+      "https://www.ketv.com/article/fbi-in-omaha-pushing-for-infragard-partnership-against-cyber-attacks/40684462"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "FBI pushing for InfraGard partnership against cyber attacks - KETV"
+  },
+  {
     "attempts": 1,
     "channel": "news",
     "date_hint": "March 2-3",
@@ -1366,6 +1506,20 @@
     "title": "MAC Xcelerator graduation"
   },
   {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_6e94073de579",
+    "links": [
+      "https://www.isc2.org/insights/2025/06/isc2-chapter-leaders-summit-2025"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Strengthen ISC2 Chapters and Connect at ISC2 Global Chapter Leaders Summit 2025 - Virtual Event"
+  },
+  {
     "attempts": 1,
     "channel": "news",
     "date_hint": "Oct. 29",
@@ -1402,6 +1556,20 @@
     "place_hint": "Omaha, Lincoln, Ashland",
     "resolution": "discarded",
     "title": "Startup Week festivities across Omaha, Lincoln and Ashland during Startup Week"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_716421d39bdd",
+    "links": [
+      "https://www.isaca.org/resources/news-and-trends/newsletters/atisaca/2019/volume-26/cism-the-key-to-entering-executive-leadership"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "2019 Volume 26 CISM The Key to Entering Executive Leadership"
   },
   {
     "attempts": 0,
@@ -1473,6 +1641,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_78c356c92590",
+    "links": [
+      "https://sqlrus.com/2013/09/outstanding-pass-volunteer"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Outstanding PASS Volunteer | John Morehouse"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Nov. 16-21",
     "event_id": null,
@@ -1524,6 +1706,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Making MyD97 Better Award: The Lincoln Tech Club | Oak Park School District 97"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_7f40a900b35d",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/education-council/meetings/docs/2024/nitcdocs11-7-24.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://nitc.nebraska.gov/advisory-groups/education-council/meetings/docs/2024/nitcdocs11-7-24.pdf"
   },
   {
     "attempts": 0,
@@ -1594,6 +1790,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_82494bb7ca84",
+    "links": [
+      "https://omaha.wordcamp.org/2019/speakers"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Speakers | WordCamp Omaha 2019"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_828e81e8f689",
     "links": [
       "https://siliconprairienews.com/2023/06/using-data-to-grow-nebraskas-tech-workforce"
@@ -1622,6 +1832,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_838a3a640c07",
+    "links": [
+      "https://apnews.com/article/nebraska-ethical-hacker-bill-668325a6918dfae4214e8540c91459e8"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "A Nebraska bill would hire a hacker to probe the state's computer, elections systems | AP News"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_83bd6fa1c5b1",
     "links": [
       "https://secretariat.blogs.lincoln.ac.uk/files/2024/09/AI-Policy-Sept-2024.pdf"
@@ -1636,6 +1860,34 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_8441d2d51fd3",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/technical-panel/meetings/docs/2013/2013-02-12-docs.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://nitc.nebraska.gov/advisory-groups/technical-panel/meetings/docs/2013/2013-02-12-docs.pdf"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_84910280afae",
+    "links": [
+      "https://www.1011now.com/2024/02/09/legislative-bill-would-create-ethical-hacker-role-nebraska-state-patrol"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Legislative bill would create ‘ethical hacker’ role for Nebraska State Patrol"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_8533d340ade3",
     "links": [
       "https://siliconprairienews.com/2023/11/inaugural-tech-nebraska-summit"
@@ -1644,6 +1896,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Tech Nebraska Summit on Nov. 28 aims to propel state's tech transformation - Silicon Prairie News"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_8581d8c9e23c",
+    "links": [
+      "https://lincolnparishjournal.com/2026/09/17/ltri-and-isaca-use-cybersecurity-to-advance-career-readiness"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "LTRI and ISACA use cybersecurity to advance career readiness | Lincoln Parish Journal"
   },
   {
     "attempts": 3,
@@ -1849,6 +2115,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_97461e66f650",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/technical-panel/meetings/docs/2017/2017-06-13-docs.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://nitc.nebraska.gov/advisory-groups/technical-panel/meetings/docs/2017/2017-06-13-docs.pdf"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Nov. 16-21",
     "event_id": null,
@@ -1940,6 +2220,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "University of Nebraska launches AI-focused task force ..."
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_9dfbe7d38ad0",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/education-council/meetings/docs/2023/02-15-2023-minutes.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://nitc.nebraska.gov/advisory-groups/education-council/meetings/docs/2023/02-15-2023-minutes.pdf"
   },
   {
     "attempts": 4,
@@ -2104,6 +2398,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Omaha officials announce four affordable housing projects as part of $40 million investment | Nebraska Public Media"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_a8adf8d3bf55",
+    "links": [
+      "https://www.wicys.org/wp-content/uploads/2020/11/WiCyS_Program_2014.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "https://www.wicys.org/wp-content/uploads/2020/11/WiCyS_Program_2014.pdf"
   },
   {
     "attempts": 0,
@@ -2411,6 +2719,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_c6fcde4837eb",
+    "links": [
+      "https://www.chsw.org.uk/news/cyber-community-raises-nearly-ps10k-childrens-hospice-south-west-through-bsides-exeter"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Cyber community raises nearly £10K for Children’s Hospice South West through BSides Exeter partnership | Childrens Hospice South West"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": null,
     "event_id": null,
@@ -2566,6 +2888,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Drupal Nebraska November 2026 Meetup | TheDropTimes"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_d89560adfea9",
+    "links": [
+      "https://www.yahoo.com/news/hacker-steal-35k-george-conway-142825654.html"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Hackers steal $35k from anti-Trump Super PAC Lincoln Project"
   },
   {
     "attempts": 0,
@@ -2821,6 +3157,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_f1aea89b3544",
+    "links": [
+      "https://nitc.nebraska.gov/advisory-groups/education-council/meetings/docs/2024/stp2022.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Network Nebraska Aims to Increase Bandwidth and Lower Costs"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Nov. 17-18",
     "event_id": null,
@@ -2966,6 +3316,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Omaha conference highlights hacking as a cybersecurity tool"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_fbba2a55c96a",
+    "links": [
+      "https://www.ll.mit.edu/news/lincoln-laboratory-cyber-experts-serve-usenix-security-program-committee"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Lincoln Laboratory cyber experts serve on USENIX Security program committee | MIT Lincoln Laboratory"
   },
   {
     "attempts": 0,

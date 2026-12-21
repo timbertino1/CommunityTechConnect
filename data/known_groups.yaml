@@ -152,6 +152,16 @@
 - aliases: []
   area: lincoln
   cadence_days: null
+  last_searched: null
+  links:
+  - https://www.bionebraska.org/from-idea-to-startup-workshop
+  name: From Idea to Startup Workshop - Bio Nebraska
+  source_ids:
+  - src_bionebraska-org
+  status: active
+- aliases: []
+  area: lincoln
+  cadence_days: null
   last_searched: '2026-11-23T23:38:40Z'
   links: []
   name: FUSE Coworking
@@ -246,7 +256,7 @@
   - ISC2 Omaha
   area: omaha
   cadence_days: null
-  last_searched: null
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.eventbrite.com/o/isc2-omaha-lincoln-chapter-board-92859053913
   - https://isc2omaha.org/
@@ -419,7 +429,7 @@
 - aliases: []
   area: other_ne
   cadence_days: null
-  last_searched: null
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://netasite.org/
   name: NETA | Nebraska Educational Technology Association – NETA continuously creates and curates equitable
@@ -490,7 +500,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: null
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/omaha-cyber-security-for-control-systems/
   name: Omaha Cyber Security for Control Systems
@@ -644,7 +654,7 @@
   - OMAHA SOFTWARE DEVELOPMENT PUBLIC SPEAKING MEETUP
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/Omaha-Software-Development-Public-Speaking-Meetup/
   name: Omaha Software Development Public Speaking Meetup
@@ -654,7 +664,7 @@
   - OMAHA SOFTWARE TESTING & QA
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/Omaha-Software-Testing-and-QA/
   name: Omaha Software Testing & QA
@@ -664,7 +674,7 @@
   - OMAHA SPRING USERS GROUP
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/Omaha-Spring-Users-Group/
   name: Omaha Spring Users Group
@@ -674,7 +684,7 @@
   - OMAHA SQL/BI USER GROUP
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.omahasql.com/
   name: Omaha SQL/BI User Group
@@ -683,7 +693,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links: []
   name: Omaha STEM Ecosystem
   source_ids: []
@@ -692,7 +702,7 @@
   - OMAHA TECHCONNECT
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://omahatechconnect.org/
   name: Omaha TechConnect
@@ -702,7 +712,7 @@
   - OMAHA UNITY 3D
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/Omaha-Unity-3D/
   name: Omaha Unity 3D
@@ -712,7 +722,7 @@
   - OMAHA UX GROUP
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/Omaha-UX-Group/
   name: Omaha UX Group
@@ -723,7 +733,7 @@
   - Wine and Code
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links:
   - https://www.meetup.com/wine-and-code/
   name: Omaha Wine && Code
@@ -744,7 +754,7 @@
   - OMAHA WOMEN IN MACHINE LEARNING
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links: []
   name: Omaha Women in Machine Learning
   source_ids: []
@@ -791,7 +801,7 @@
   - PROJECT 18
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-16T21:49:54Z'
+  last_searched: '2026-12-21T20:56:19Z'
   links: []
   name: Project 18
   source_ids: []

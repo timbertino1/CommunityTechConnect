@@ -1,0 +1,20 @@
+added_at: '2026-12-21'
+approved_count: 0
+check_interval_hours: 12
+connector: ical
+default_area: lincoln
+feed_url: https://www.bionebraska.org/events/?ical=1
+follow_links: null
+found_via: web_search
+html_rules: null
+id: src_bionebraska-org
+name: From Idea to Startup Workshop - Bio Nebraska
+notes: 'Discovered via web search: the page links an iCal feed.'
+organizer_id: null
+origin: discovered
+rate_limit_seconds: 5
+rejected_count: 0
+status: active
+trust: probationary
+updated_at: null
+url: https://www.bionebraska.org/from-idea-to-startup-workshop
