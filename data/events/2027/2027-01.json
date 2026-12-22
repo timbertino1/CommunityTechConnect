@@ -13,12 +13,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "ce2392db7f85503b9d84d9a71ef47cd2d49fad57a41bcd59836d6bc7d3e32d8f",
         "external_id": "https://www.meetup.com/ai_omaha/events/317874858/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_ai-omaha",
         "url": "https://www.meetup.com/ai_omaha/events/317874858/"
@@ -61,12 +61,12 @@
       "source_tz",
       "area"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "32d0faa13da30f92a6fe1a4c05d960f64b909486fce2dc81847671821e41d7b0",
         "external_id": "https://www.meetup.com/omaha-amazon-web-services-meetup/events/317865879/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_omaha-aws",
         "url": "https://www.meetup.com/omaha-amazon-web-services-meetup/events/317865879/"
@@ -91,6 +91,54 @@
     "status": "scheduled",
     "summary": "**Happy New Year!** Welcome to 2027! After a short break, we’re thrilled to bring AWS meetups back to the schedule. We hope you all enjoyed the holiday se",
     "title": "AWS re:Invent 2026 - Recap",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "lincoln",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": "2027-01-11T06:00:00Z",
+    "first_seen": "2026-12-22T03:35:53Z",
+    "id": "evt_681c9562ec45",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-22T03:35:53Z",
+    "listings": [
+      {
+        "content_hash": "3bb1208739b3f7788b7dd356c2f61b1a2e7e7de3471e8bd2f1d35dc246566847",
+        "external_id": "58403-1799539200-1799625599@www.bionebraska.org",
+        "last_seen": "2026-12-22T03:35:53Z",
+        "missing_runs": 1,
+        "source_id": "src_bionebraska-org",
+        "url": "https://www.bionebraska.org/event/state-bio-friends-kickoff-2027/"
+      }
+    ],
+    "location": {
+      "address": "The Marker San Francisco, 501 Geary St , CA, San Francisco, CA, 94102, United States",
+      "city": null,
+      "online": false,
+      "state": "CA",
+      "venue": "The Marker San Francisco"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://www.bionebraska.org/event/state-bio-friends-kickoff-2027/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "state-bio-friends-kickoff-2027-2027-01-10",
+    "source_tz": "America/Chicago",
+    "start": "2027-01-10T06:00:00Z",
+    "status": "scheduled",
+    "summary": "Sunday, January 10, 2027 The Marker San Francisco 501 Geary St, San Francisco, CA 94102 Hosted by AZBio, Biocom California, Bio Nebraska, Bio Utah, Georgia Life Sciences, Life Sciences Pennsylvania, MichBio, New York Bio, Ohio Life Sciences, Oregon Bio, Virginia Bio, and more, the State Bio Friends Reception kicks off the largest annual gathering of Healthcare Innovators and Healthcare Investors in the world. Contact Rob Owen at rowen@bionebraska.org for an invitation code.",
+    "title": "State Bio Friends Kickoff 2027",
     "tz_assumed": true,
     "visibility": "shown"
   },
@@ -155,12 +203,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "2ed2c5d21075c183f906e8d42922ebd000579d28356ecfc8d932a98993d60b46",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=c20330c5-3529-4732-9055-01a0c5a59942&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -202,12 +250,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "e2e2f7e49a5d5a74080cd5028510b3c89c4b6bbdb0543e699e9c5de7e3dbabbe",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykccbsb/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykccbsb/"
@@ -249,12 +297,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "99a1d192de9266b02583402d5e43718c2fc994b9903c2b952f028683c09e4d0d",
         "external_id": "https://isc2omaha.org/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://isc2omaha.org/"
@@ -296,12 +344,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "b63c3214eb15b340388ac890a48022dd4cf6c46b66bc06b8111b7286b60105d8",
         "external_id": "https://nebraskacert.org/cfp/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://nebraskacert.org/cfp/"
@@ -344,12 +392,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "731538544ad2c30a4f1e4e0595628d01300b4ffced58ddb1dd31a2a944d73ad7",
         "external_id": "https://www.meetup.com/lincoln-code/events/317839575/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_lincoln-code",
         "url": "https://www.meetup.com/lincoln-code/events/317839575/"

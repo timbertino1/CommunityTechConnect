@@ -1,0 +1,50 @@
+[
+  {
+    "all_day": true,
+    "area": "lincoln",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": "2027-06-11T05:00:00Z",
+    "first_seen": "2026-12-22T03:35:53Z",
+    "id": "evt_134079a3b73d",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-22T03:35:53Z",
+    "listings": [
+      {
+        "content_hash": "13a0894b851269ba9155ff3c75e8bb90dff6dfcf56e34bd5e213887010f8ac5c",
+        "external_id": "59129-1812326400-1812671999@www.bionebraska.org",
+        "last_seen": "2026-12-22T03:35:53Z",
+        "missing_runs": 1,
+        "source_id": "src_bionebraska-org",
+        "url": "https://www.bionebraska.org/event/2027-bio-international-convention/"
+      }
+    ],
+    "location": {
+      "address": "NE",
+      "city": null,
+      "online": false,
+      "state": null,
+      "venue": "NE"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://www.bionebraska.org/event/2027-bio-international-convention/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "2027-bio-international-convention-2027-06-07",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-07T05:00:00Z",
+    "status": "scheduled",
+    "summary": "June 7-10, 2027 Philadelphia, Pennsylvania Save the Date for Bio 2027 In a time of remarkable discovery and progress, the biotechnology industry stands at the forefront of a revolution changing how we live, heal, and care. Now is the time to harness our collective talents, push the boundaries of what’s possible, and work toward a future where every community benefits from the progress we create. As global citizens, we share the responsibility not just to imagine a better future but to build it…",
+    "title": "2027 BIO International Convention",
+    "tz_assumed": true,
+    "visibility": "shown"
+  }
+]
