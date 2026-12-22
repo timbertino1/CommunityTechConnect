@@ -901,8 +901,8 @@
   },
   {
     "created": "2026-12-22T03:35:53Z",
-    "decided_in_pr": null,
-    "decision": "pending",
+    "decided_in_pr": 341,
+    "decision": "rejected",
     "id": "rev_06e5900eb349",
     "kind": "event",
     "reason": "needs review: no tech keywords",
@@ -910,8 +910,8 @@
   },
   {
     "created": "2026-12-22T03:35:53Z",
-    "decided_in_pr": null,
-    "decision": "pending",
+    "decided_in_pr": 341,
+    "decision": "approved",
     "id": "rev_22d379cbd6b0",
     "kind": "event",
     "reason": "new event from a probationary source",
@@ -919,8 +919,8 @@
   },
   {
     "created": "2026-12-22T03:35:53Z",
-    "decided_in_pr": null,
-    "decision": "pending",
+    "decided_in_pr": 341,
+    "decision": "rejected",
     "id": "rev_74e842b66e7d",
     "kind": "event",
     "reason": "needs review: no tech keywords",
@@ -928,8 +928,8 @@
   },
   {
     "created": "2026-12-22T03:35:53Z",
-    "decided_in_pr": null,
-    "decision": "pending",
+    "decided_in_pr": 341,
+    "decision": "rejected",
     "id": "rev_758b7e7d48c4",
     "kind": "event",
     "reason": "needs review: no tech keywords",
