@@ -13,12 +13,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "6b3912e9986a723daaf49756440e69df858641143397e35e6b6c1e178b74076d",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -43,6 +43,53 @@
     "status": "scheduled",
     "summary": "",
     "title": "ISACA Omaha May 2027 Membership Lunch",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "other_ne",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": "2027-05-25T05:00:00Z",
+    "first_seen": "2026-12-22T03:35:53Z",
+    "id": "evt_3ac52f67a074",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-22T03:35:53Z",
+    "listings": [
+      {
+        "content_hash": "ca7c1cf71aa79ec7f3273c4e927a3d05eb35eb08d967f4fb66e7e57376550f66",
+        "external_id": "58411-1811116800-1811203199@www.bionebraska.org",
+        "last_seen": "2026-12-22T03:35:53Z",
+        "missing_runs": 1,
+        "source_id": "src_bionebraska-org",
+        "url": "https://www.bionebraska.org/event/2027-life-sciences-on-the-links/"
+      }
+    ],
+    "location": {
+      "address": "Iron Horse Golf Club, 900 Club House Dr, Ashland, Nebraska",
+      "city": "Ashland",
+      "online": false,
+      "state": "NE",
+      "venue": "Iron Horse Golf Club"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://www.bionebraska.org/event/2027-life-sciences-on-the-links/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "2027-life-sciences-on-the-links-2027-05-24",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-24T05:00:00Z",
+    "status": "scheduled",
+    "summary": "Monday, May 24, 2027 Iron Horse Golf Club Ashland, Nebraska Bio Nebraska’s annual Life Sciences on the Links Golf Scramble is an opportunity to connect with other professionals from across Nebraska’s bioscience industry. Life Sciences on the Links will take place on May 24, 2027, at Iron Horse Golf Club in Ashland, Nebraska. This unique golf course is built around an old rock quarry and features incredible views and exceptional course conditions. Whether you’re registered as a team or an…",
+    "title": "2027 Life Sciences on the Links",
     "tz_assumed": true,
     "visibility": "shown"
   }

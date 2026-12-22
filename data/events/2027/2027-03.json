@@ -48,6 +48,53 @@
   },
   {
     "all_day": true,
+    "area": "lincoln",
+    "categories": [
+      "career-networking"
+    ],
+    "changed_at": null,
+    "end": "2027-03-04T06:00:00Z",
+    "first_seen": "2026-12-22T03:35:53Z",
+    "id": "evt_5caec06441aa",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-22T03:35:53Z",
+    "listings": [
+      {
+        "content_hash": "f601b2648c7023518d149a8eec130cafa525c3c19b6759aed9d96d291e9a284c",
+        "external_id": "58407-1803945600-1804118399@www.bionebraska.org",
+        "last_seen": "2026-12-22T03:35:53Z",
+        "missing_runs": 1,
+        "source_id": "src_bionebraska-org",
+        "url": "https://www.bionebraska.org/event/2027-nebraska-women-in-stem-conference/"
+      }
+    ],
+    "location": {
+      "address": "Cornhusker Marriot, 333 S 13th St, Lincoln, NE, 68508, United States",
+      "city": "Lincoln",
+      "online": false,
+      "state": "NE",
+      "venue": "Cornhusker Marriot"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://www.bionebraska.org/event/2027-nebraska-women-in-stem-conference/",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "2027-nebraska-women-in-stem-conference-2027-03-02",
+    "source_tz": "America/Chicago",
+    "start": "2027-03-02T06:00:00Z",
+    "status": "scheduled",
+    "summary": "March 2-3, 2027 Lincoln, Nebraska Join Us for the 2027 Nebraska Women in STEM Conference The Nebraska Women in STEM conference provides professional development opportunities for women in STEM careers across Nebraska. Attendees will have the opportunity to develop their personal and professional identity, build networks of support to help them achieve their goals, and have a great time while doing it. Registration is now open. Nebraska Women in STEM is a partnership between Bio Nebraska and…",
+    "title": "2027 Nebraska Women in STEM Conference",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
     "area": "omaha",
     "categories": [
       "security"
@@ -59,12 +106,12 @@
     "inferred": [
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "57d33008e6fdb8349d7b26882ff8356bf6bce21b65834063d3cc7a167932c83b",
         "external_id": "https://kernelcon.org/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://kernelcon.org/"
@@ -153,12 +200,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "3b0283db882c7fd60b41381dc40c729cc2efe8636707f54bd3da662dd6f714e3",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -200,12 +247,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-21T20:00:38Z",
+    "last_verified": "2026-12-22T03:35:53Z",
     "listings": [
       {
         "content_hash": "d94cd1a56517435f0f554362945fbb17b68e82cc57f702d591d1edee706682ad",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/",
-        "last_seen": "2026-12-21T20:00:38Z",
+        "last_seen": "2026-12-22T03:35:53Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/"

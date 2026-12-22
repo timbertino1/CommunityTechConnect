@@ -898,5 +898,41 @@
     "kind": "event",
     "reason": "new event from a probationary source",
     "ref": "evt_45136b19d6c7"
+  },
+  {
+    "created": "2026-12-22T03:35:53Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_06e5900eb349",
+    "kind": "event",
+    "reason": "needs review: no tech keywords",
+    "ref": "evt_134079a3b73d"
+  },
+  {
+    "created": "2026-12-22T03:35:53Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_22d379cbd6b0",
+    "kind": "event",
+    "reason": "new event from a probationary source",
+    "ref": "evt_5caec06441aa"
+  },
+  {
+    "created": "2026-12-22T03:35:53Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_74e842b66e7d",
+    "kind": "event",
+    "reason": "needs review: no tech keywords",
+    "ref": "evt_681c9562ec45"
+  },
+  {
+    "created": "2026-12-22T03:35:53Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_758b7e7d48c4",
+    "kind": "event",
+    "reason": "needs review: no tech keywords",
+    "ref": "evt_3ac52f67a074"
   }
 ]
