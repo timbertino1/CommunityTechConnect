@@ -2212,6 +2212,53 @@ netechconnect.com/feeds/
 
   <section>
     <div class="section-head">
+      <p class="eyebrow">After launch &middot; Running it &middot; Dec 19 &ndash; 25, 2026</p>
+      <h2>A quiet week, and a helper that went missing</h2>
+    </div>
+    <p class="lede">With the bot running again, the week was quiet. It ran 14 times through Christmas Day, every run passed, and every update merged by itself. Four dependency updates went in, the weekly hunt searched for security groups for the first time, and a new source on probation was reviewed and paused. Reading the week's reports for this entry turned up the one thing that wasn't fine: the AI second opinion has failed on every call since Dec 15, because OpenAI retired the model it uses on Dec 11. Nothing wrong reached the site, but nobody had noticed either.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">14</span><p>Discovery runs, Dec 19 to 25, all passed. Each one started between 2&frac12; and 9 hours after its scheduled time.</p></div>
+      <div class="stat"><span class="n">4</span><p>Dependency updates merged. Every version change was checked, and none moved backwards.</p></div>
+      <div class="stat"><span class="n">74</span><p>New candidates from the first hunt with security searches. One was added on probation.</p></div>
+      <div class="stat"><span class="n">47</span><p>AI calls since Dec 15 that got no answer, because the model they asked for no longer exists.</p></div>
+    </div>
+    <ul class="checklist">
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Four dependency updates</b><small>Wrangler and Cloudflare's worker tools, two GitHub Actions, Playwright and globals, and openai and rapidfuzz. rapidfuzz changed how a score exactly at its cutoff counts, which doesn't touch the duplicate check: that compares the score itself. The Workers redeployed with the new wrangler. PRs #331&ndash;#334.</small></div><span class="ids">deps</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>The first hunt with security searches</b><small>50 searches on Dec 21 brought 74 new candidates, among them the ISC2 Omaha-Lincoln chapter's site, the IAPP Omaha chapter and the Nebraska Public Sector Cybersecurity Summit. None publishes a calendar the bot can read, so they wait for a person. PR #339.</small></div><span class="ids">discovery</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>BIO Nebraska reviewed, then paused</b><small>The hunt added the state's bioscience association on probation. Of its four events I approved one, the Nebraska Women in STEM Conference in Lincoln on Mar 2&ndash;3, and rejected three that weren't tech. With more rejected than approved, the bot paused the source by itself. PRs #341, #342.</small></div><span class="ids">review</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Kernelcon on the live site, once</b><small>The next discovery run after last week's fix brought the live site in line: one Kernelcon, Thu, Mar 4 &ndash; Fri, Mar 5, tagged security.</small></div><span class="ids">fix</span></li>
+      <li class="wait"><span class="mark" aria-hidden="true">&middot;</span><div><b>The AI second opinion is offline</b><small>OpenAI shut down <code>gpt-5-nano</code> on Dec 11. Events the bot can't decide on go to review instead, which is safe. Choosing a replacement model, and making the health issue say when the AI stops answering, come next.</small></div><span class="ids">ai</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Along the way</p>
+      <h2>What happened</h2>
+    </div>
+    <div class="notes">
+      <div class="note hi"><div><h3>A helper that failed safely, and silently</h3><p>When the bot can't tell whether an event is about tech, it asks a small AI model for a second opinion, and it uses the same model to pick out new groups mentioned in local news. In June, OpenAI announced that the model, <code>gpt-5-nano</code>, would shut down on Dec 11. The bot was failing for other reasons that week, so its first AI call after the shutdown came on Dec 15, and every call since has come back "404: not found". The bot treats a failed answer as "not sure", so those events waited for my review rather than going on the site or being thrown away. Nothing wrong was published. But the failure only showed up as one line in some reports, and the health issue kept saying "Nothing needs attention." For a week and a half, the news finder read 20 articles a week and got nothing from them. Failing safely is half the job. The other half is saying so where someone will look.</p></div></div>
+      <div class="note"><div><h3>Security groups, but no calendars</h3><p>The new searches found the right kinds of groups, but none with a calendar the bot can read. The ISC2 chapter's website lists no events; its events are on Eventbrite. The bot found that Eventbrite page on Dec 15, when the weekly hunt still didn't have the Eventbrite key, so the check failed. The key is in now, but a site that couldn't be judged waits 30 days before its next check, so the chapter gets another look on Jan 14.</p></div></div>
+      <div class="note"><div><h3>Probation did its job</h3><p>BIO Nebraska came in under the title of the page the search found, "From Idea to Startup Workshop". It's a real organization with a real calendar, but mostly about bioscience: a golf outing, an international convention, a kickoff for supporters. Three of its four events had no tech keywords, so they were held for review even without the AI. One was worth keeping, the Women in STEM conference. After the review the source paused itself, and the approved event stays on the site. That's the case probation is for.</p></div></div>
+      <div class="note"><div><h3>On time is a suggestion</h3><p>The schedule says 5 AM and 5 PM Central. This week every run started late, from 2&frac12; to 9 hours, and the Christmas morning run started at 11:27 AM. GitHub only promises that a scheduled run starts eventually, not on time. Nothing here depends on the exact hour, so "twice a day" is the accurate way to describe it.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="share">
+      <div class="share-head"><h3>Share this update</h3><button class="btn" type="button" data-copy="post-running-dec25">Copy post</button></div>
+      <label class="eyebrow" for="post-running-dec25">Suggested post (edit freely)</label>
+      <textarea id="post-running-dec25">For a week and a half, part of NETechConnect's bot was asking for an AI model that no longer exists.
+OpenAI retired the small model the bot uses for second opinions on Dec 11. Every call since came back "not found". The bot treats a failed answer as "not sure", so those events waited for me to review them, and nothing wrong reached the site.
+But the health check kept saying "nothing needs attention". Failing safely is half the job. The other half is saying so where someone will look.
+netechconnect.com
+#BuildInPublic #Nebraska #OmahaTech #LincolnTech</textarea>
+      <span class="count" data-count-for="post-running-dec25"></span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
       <p class="eyebrow">After launch &middot; Running it &middot; Dec 17 &ndash; 18, 2026</p>
       <h2>A week of silence, and a one-line cause</h2>
     </div>
@@ -2319,7 +2366,7 @@ netechconnect.com
 </main>
 
 <footer class="foot">
-  <span>NETechConnect build log &middot; updated Dec 18, 2026</span>
+  <span>NETechConnect build log &middot; updated Dec 25, 2026</span>
   <span>Built in public with Claude Code</span>
 </footer>
 </div>
