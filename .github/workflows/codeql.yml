@@ -27,10 +27,9 @@ jobs:
     name: CodeQL (${{ matrix.language }})
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    # security-events: write is what uploads the results; it can't change code or settings.
     permissions:
       contents: read
-      security-events: write
+      security-events: write # uploads the results; it can't change code or settings
     strategy:
       fail-fast: false
       matrix:
