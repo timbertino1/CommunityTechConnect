@@ -88,29 +88,29 @@ def test_email_text_is_truncated(tmp_path: Path) -> None:
 
 
 def test_cost_comes_from_tokens_and_gate_v6_prices() -> None:
-    # gpt-5-nano: $0.05 input, $0.005 cached input, $0.40 output per million tokens.
-    assert PRICES.input == 0.05 and PRICES.cached_input == 0.005 and PRICES.output == 0.40
-    assert cost_usd(AiReply(None, 1_000_000, 0, 0)) == pytest.approx(0.05)
-    assert cost_usd(AiReply(None, 1_000_000, 1_000_000, 0)) == pytest.approx(0.005)
-    assert cost_usd(AiReply(None, 0, 0, 1_000_000)) == pytest.approx(0.40)
+    # gpt-6-luna: $0.10 input, $0.01 cached input, $0.50 output per million tokens.
+    assert PRICES.input == 0.10 and PRICES.cached_input == 0.01 and PRICES.output == 0.50
+    assert cost_usd(AiReply(None, 1_000_000, 0, 0)) == pytest.approx(0.10)
+    assert cost_usd(AiReply(None, 1_000_000, 1_000_000, 0)) == pytest.approx(0.01)
+    assert cost_usd(AiReply(None, 0, 0, 1_000_000)) == pytest.approx(0.50)
 
 
 def test_spend_adds_up_and_the_budget_stops_calls(tmp_path: Path) -> None:
-    # Each call: 1M input + 1M output tokens = $0.45; a $1 budget allows three calls
-    # (the third starts at $0.90 spent), then stops.
+    # Each call: 1M input + 1M output tokens = $0.60; a $1 budget allows two calls
+    # (the second starts at $0.60 spent), then stops.
     client = ScriptedClient(*[verdict()] * 5, tokens=(1_000_000, 1_000_000))
     for n in range(5):
         run(tmp_path, client, unclear(f"Night {n}"))
-    assert len(client.calls) == 3
+    assert len(client.calls) == 2
     cache = AiCache(tmp_path / "cache" / "ai", now=NOW)
-    assert cache.spent_usd() == pytest.approx(1.35)
+    assert cache.spent_usd() == pytest.approx(1.20)
 
 
 def test_failed_and_refused_calls_still_count(tmp_path: Path) -> None:
     client = ScriptedClient(AiReply(None, 2_000_000, 0, 0, refusal="no"), verdict())
     run(tmp_path, client, unclear("A"))
     cache = AiCache(tmp_path / "cache" / "ai", now=NOW)
-    assert cache.spent_usd() == pytest.approx(0.10)
+    assert cache.spent_usd() == pytest.approx(0.20)
     [entry] = lines(tmp_path)
     assert entry["result"] is None
 

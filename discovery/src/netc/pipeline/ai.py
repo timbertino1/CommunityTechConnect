@@ -36,8 +36,9 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 from netc.models import AiCacheEntry
 from netc.storage import atomic_write
 
-MODEL: Final = "gpt-5-nano-2025-08-07"
-"""Gate V6: the cheapest OpenAI model with Structured Outputs (checked 2026-10-17)."""
+MODEL: Final = "gpt-6-luna"
+"""Gate V6: the cheapest OpenAI model with Structured Outputs (checked 2026-12-26). It replaced
+gpt-5-nano-2025-08-07, which OpenAI shut down on 2026-12-11. OpenAI lists no dated snapshot."""
 PROMPT_VERSION: Final = "2026-10-22.1"
 """Part of every cache key: changing a prompt or schema asks again."""
 MONTHLY_BUDGET_USD: Final = 1.00
@@ -57,8 +58,8 @@ class Prices:
     output: float
 
 
-PRICES: Final = Prices(input=0.05, cached_input=0.005, output=0.40)
-"""gpt-5-nano Standard tier (gate V6)."""
+PRICES: Final = Prices(input=0.10, cached_input=0.01, output=0.50)
+"""gpt-6-luna Standard tier, short context (gate V6, checked 2026-12-26)."""
 
 SYSTEM_SAFETY: Final = (
     "The user message contains text copied from other websites or emails, inside a fence "
@@ -133,7 +134,7 @@ class OpenAiClient:
                     "type": "json_schema",
                     "json_schema": {"name": schema_name, "strict": True, "schema": schema},
                 },
-                reasoning_effort="minimal",
+                reasoning_effort="none",  # gpt-6-luna's lowest; it refuses "minimal"
                 max_completion_tokens=MAX_OUTPUT_TOKENS,
             )
         except self._openai.OpenAIError as exc:
