@@ -4,13 +4,14 @@
 
 | Workflow | Trigger | Permissions | Secrets (Environment `discovery`) | Does |
 |---|---|---|---|---|
-| `ci.yml` | `pull_request`, `push` to `main` | `contents: read` | none | Tests, lint, type check, schema validation of `data/`, `pip-audit`, `npm audit`, gitleaks, accessibility check on built site |
+| `ci.yml` | `pull_request`, `push` to `main` | `contents: read` | none | Tests, lint, type check, schema validation of `data/`, `pip-audit`, `npm audit`, gitleaks, zizmor (workflow security lint, `pedantic`), accessibility check on built site |
 | `discover-events.yml` | `schedule` twice daily (11:00 and 23:00 UTC) + manual | `contents: read` (writes via App token) | OpenAI, Cloudflare KV token, GitHub App key | Pull suggestions/newsletters from KV, run connectors, classify, de-dupe, update data; open/update the **daily data PR** (auto-merge) |
 | `discover-sources.yml` | `schedule` weekly + manual | same | + search API key | Run finders, evaluate candidates, resolve mentions, gap checks; update the health issue |
 | `review-pr.yml` | `push` to `main` changing `data/review/queue.json` + manual | `contents: read` (writes via App token) | GitHub App key | Open, update or close the **review PR** from main's queue, so items a run finds are listed once its data PR merges |
 | `apply-review.yml` | `push` to `main` | `contents: read` (writes via App token) | GitHub App key | Look up the merged PR for the pushed commit; if it is the `review/open` PR authored by the App and merged by an admin, apply its decisions; otherwise exit |
 | `deploy.yml` | `push` to `main` | `contents: read`, `deployments: write` | Cloudflare Pages token | Build static site and deploy |
 | `deploy-workers.yml` | `push` to `main` changing `workers/**` + manual | `contents: read` | Cloudflare Workers token (Environment `production`) | Test and deploy both Workers |
+| `codeql.yml` | `pull_request`, `push` to `main` (both skip `data/` and `docs/`-only changes), weekly + manual | `contents: read`; the job adds `security-events: write` to upload results | none | CodeQL `security-extended` analysis of Python, JavaScript/TypeScript and the workflows; results in the Security tab and on PRs |
 | `security.yml` | `schedule` daily (13:17 UTC) + manual | `contents: read` (writes via App token, `issues: write` only) | GitHub App key | Audit main's locked dependencies at every severity (pip-audit, `npm audit` for web and workers), check the live headers against `web/_headers`, the `www` redirect and the suggestion Worker's refusals; rewrite the pinned **Security status** issue and comment when the list of problems changes |
 
 Rules: all third-party actions pinned to full commit SHA; no `pull_request_target`; fork PR

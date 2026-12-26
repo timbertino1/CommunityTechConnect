@@ -3,7 +3,10 @@ name: Apply review
 # When the owner merges the review PR, apply the ticked decisions (contracts/
 # workflows-and-review.md, "Review PR"). Runs on push to main, never pull_request_target, so it
 # can use the main-only `discovery` environment; for any other push it stops after one lookup.
-on:
+# No concurrency group on purpose: GitHub keeps only one pending run per group, so a data PR
+# merged right after the review PR could drop the review's run and its decisions would never be
+# applied. Each run acts only if its own commit is the review PR's merge, so runs can overlap.
+on: # zizmor: ignore[concurrency-limits]
   push:
     branches: [main]
 
