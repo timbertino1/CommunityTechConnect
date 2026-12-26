@@ -57,7 +57,9 @@ jobs:
           # Visitors' suggestions (T133); a namespace id is not a secret (it is in wrangler.toml).
           SUGGESTIONS_KV_ID: 9df218ecf9ea43acbea671744abdfa67
           CLOUDFLARE_KV_TOKEN: ${{ secrets.CLOUDFLARE_KV_TOKEN }}
-        run: uv run netc discover-sources --data-dir ../data --report "$RUNNER_TEMP/sources-report.md"
+        run: >-
+          uv run netc discover-sources --data-dir ../data --report "$RUNNER_TEMP/sources-report.md"
+          --settings-report "$RUNNER_TEMP/settings.json"
       - name: Show the run report
         if: always()
         run: |
@@ -104,5 +106,6 @@ jobs:
           BOT_SLUG: ${{ steps.issues.outputs.app-slug }}
           OWNER: ${{ github.repository_owner }}
           PREVIOUS_STATUS: ${{ runner.temp }}/previous-status.json
+          SETTINGS_FILE: ${{ runner.temp }}/settings.json
           WORKFLOW_TOKEN: ${{ github.token }}
         run: bash .github/scripts/health-issue.sh

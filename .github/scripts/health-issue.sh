@@ -11,6 +11,9 @@
 # Only the bot's own issue and the bot's own comments are read: anyone can open an issue with
 # the same title or post a comment with the same marker.
 #
+# SETTINGS_FILE, if set and present, is the discover step's --settings-report: which of its
+# settings it had (names and true/false only), so a secret that never reached it is reported.
+#
 # WORKFLOW_TOKEN, if set, is the workflow's own read-only token (actions: read), used only to
 # read whether the scheduled workflows are still switched on (T145; research R1).
 set -euo pipefail
@@ -48,6 +51,9 @@ if [ -n "${WORKFLOW_TOKEN:-}" ]; then
   done
   printf '{%s}\n' "$states" > "$out/workflows.json"
   args+=(--workflows "$out/workflows.json")
+fi
+if [ -n "${SETTINGS_FILE:-}" ] && [ -f "$SETTINGS_FILE" ]; then
+  args+=(--settings "$SETTINGS_FILE")
 fi
 if [ -n "${PREVIOUS_STATUS:-}" ]; then
   args+=(--previous-status "$PREVIOUS_STATUS")

@@ -48,7 +48,9 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Eventbrite organizer sources (T103-T104); they fail and are recorded without it.
           EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
-        run: uv run netc discover-events --data-dir ../data --report "$RUNNER_TEMP/run-report.md"
+        run: >-
+          uv run netc discover-events --data-dir ../data --report "$RUNNER_TEMP/run-report.md"
+          --settings-report "$RUNNER_TEMP/settings.json"
       - name: Show the run report
         if: always()
         run: |
@@ -90,5 +92,6 @@ jobs:
           BOT_SLUG: ${{ steps.issues.outputs.app-slug }}
           OWNER: ${{ github.repository_owner }}
           PREVIOUS_STATUS: ${{ runner.temp }}/previous-status.json
+          SETTINGS_FILE: ${{ runner.temp }}/settings.json
           WORKFLOW_TOKEN: ${{ github.token }}
         run: bash .github/scripts/health-issue.sh

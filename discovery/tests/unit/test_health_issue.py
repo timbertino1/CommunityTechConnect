@@ -8,6 +8,7 @@ from typing import Any
 import pytest
 
 from netc.github.health import (
+    AI_ALERT_AFTER,
     ALERT_AFTER_FAILURES,
     CENTRAL,
     HEALTH_TITLE,
@@ -17,6 +18,7 @@ from netc.github.health import (
     build_health,
 )
 from netc.models import Event, EventMention, ReviewItem, Source, SourceStatus
+from netc.pipeline.ai import AiFailures
 from tests.data_samples import make_event, make_mention, make_source, make_status, utc
 from tests.review_support import NOW, campus_source, held_event, queue_item
 
@@ -497,3 +499,47 @@ def test_the_security_review_reminder_is_posted_once_and_kept_apart() -> None:
         later, owner=OWNER, last=LastAlert(utc(2027, 1, 1, 12), comment), now=utc(2027, 1, 2, 12)
     )
     assert again is None
+
+
+def test_ai_calls_failing_in_a_row_need_attention() -> None:
+    failures = AiFailures(AI_ALERT_AFTER, utc(2026, 10, 18, 9))
+    result = build_health([make_source()], {}, [], [], [], now=NOW, ai_spent_usd=0.01,
+                          ai_failures=failures)  # fmt: skip
+    [item] = [a for a in result.attention if a.key == "ai-failing"]
+    assert f"The last {AI_ALERT_AFTER} AI calls" in item.text
+    assert f"The last {AI_ALERT_AFTER} calls gave no usable answer." in result.body
+
+
+def test_one_or_two_failed_ai_calls_are_only_mentioned() -> None:
+    failures = AiFailures(AI_ALERT_AFTER - 1, utc(2026, 10, 18, 9))
+    result = build_health([make_source()], {}, [], [], [], now=NOW, ai_spent_usd=0.01,
+                          ai_failures=failures)  # fmt: skip
+    assert "ai-failing" not in {a.key for a in result.attention}
+    assert "gave no usable answer" in result.body
+
+
+def test_a_setting_that_never_reached_the_step_needs_attention() -> None:
+    settings = {"OPENAI_API_KEY": True, "EVENTBRITE_TOKEN": False, "SOMETHING_ELSE": False}
+    result = build_health([make_source()], {}, [], [], [], now=NOW, settings=settings)
+    keys = {a.key for a in result.attention}
+    assert "setting:eventbrite_token" in keys and "setting:something_else" not in keys
+    assert "Settings: **missing** `EVENTBRITE_TOKEN`." in result.body
+
+
+def test_settings_all_set_or_unreported_need_nothing() -> None:
+    ok = build_health([make_source()], {}, [], [], [], now=NOW,
+                      settings={"OPENAI_API_KEY": True, "EVENTBRITE_TOKEN": True})  # fmt: skip
+    assert "Settings: all 2 that this run uses were set." in ok.body
+    unreported = build_health([make_source()], {}, [], [], [], now=NOW)
+    assert "Settings: not reported by this run." in unreported.body
+    assert not [a for a in [*ok.attention, *unreported.attention] if a.key.startswith("setting:")]
+
+
+def test_new_alert_keys_survive_the_marker() -> None:
+    settings = {"EVENTBRITE_TOKEN": False}
+    result = build_health([make_source()], {}, [], [], [], now=NOW, settings=settings,
+                          ai_failures=AiFailures(5, utc(2026, 10, 18, 9)))  # fmt: skip
+    comment = alert_comment(result, owner=OWNER, last=None, now=NOW)
+    assert comment is not None
+    assert "<!-- netc-health-alert: " in comment
+    assert "ai-failing" in comment and "setting:eventbrite_token" in comment

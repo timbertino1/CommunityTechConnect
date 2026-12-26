@@ -79,7 +79,10 @@ Held: new source · sample events: 3
 - Needs action: an active source failing 2 runs in a row, items waiting for review, main's
   data more than 36 hours old before the run, a scheduled discovery workflow switched off
   (GitHub does this after 60 days without activity, research R1; read with the workflow's own
-  `actions: read` token, T145), or the first week of a month (the monthly check, T143). A problem already reported is repeated only after
+  `actions: read` token, T145), the last 3 or more AI calls giving no usable answer (read from
+  `data/cache/ai/`), a setting the discover step needs not reaching it (the step writes a
+  `--settings-report` of names and true/false only), or the first week of a month (the monthly
+  check, T143). A problem already reported is repeated only after
   7 days; a new one is reported at the next run (still at most one comment a day). Each comment
   ends with a hidden `<!-- netc-health-alert: … -->` marker listing what it reported. Only the
   App's own issue and comments are read.
