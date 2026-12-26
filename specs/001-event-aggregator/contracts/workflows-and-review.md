@@ -13,6 +13,7 @@
 | `deploy-workers.yml` | `push` to `main` changing `workers/**` + manual | `contents: read` | Cloudflare Workers token (Environment `production`) | Test and deploy both Workers |
 | `codeql.yml` | `pull_request`, `push` to `main` (both skip `data/` and `docs/`-only changes), weekly + manual | `contents: read`; the job adds `security-events: write` to upload results | none | CodeQL `security-extended` analysis of Python, JavaScript/TypeScript and the workflows; results in the Security tab and on PRs |
 | `security.yml` | `schedule` daily (13:17 UTC) + manual | `contents: read` (writes via App token, `issues: write` only) | GitHub App key | Audit main's locked dependencies at every severity (pip-audit, `npm audit` for web and workers), check the live headers against `web/_headers`, the `www` redirect and the suggestion Worker's refusals; rewrite the pinned **Security status** issue and comment when the list of problems changes |
+| `scorecard.yml` | `schedule` weekly (Mondays) + manual | `contents: read`; the job adds `actions: read` and `security-events: write` | none | OpenSSF Scorecard of the project's supply-chain practices; results to the Security tab, not published elsewhere (`publish_results: false`) |
 
 Rules: all third-party actions pinned to full commit SHA; no `pull_request_target`; fork PR
 workflows require approval; scheduled jobs use `concurrency` groups so runs never overlap; each
