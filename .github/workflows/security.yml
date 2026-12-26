@@ -1,0 +1,72 @@
+name: Security status
+
+# Once a day, look at main and the live site the way a pull request can't (security plan,
+# step 1): audit every locked dependency at every severity against today's advisories, check the
+# live headers, the www redirect and the suggestion Worker's refusals, and keep the pinned
+# Security status issue up to date. A change in the list of problems gets a comment.
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+
+# Read-only by default (Constitution I, research R13). The issue is written with the bot's
+# own token, created for that step with only issues: write.
+permissions:
+  contents: read
+
+concurrency:
+  group: security-status
+  cancel-in-progress: false
+
+jobs:
+  status:
+    name: Daily security status
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: discovery
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
+          enable-cache: true
+          cache-dependency-glob: discovery/uv.lock
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+      - name: Install
+        working-directory: discovery
+        run: uv sync --locked
+      # Each audit exits non-zero when it finds something, which is the point of the report,
+      # so failures are ignored here. A report that's missing or unreadable is itself listed
+      # as a problem in the issue.
+      - name: Audit Python packages
+        working-directory: discovery
+        run: |
+          mkdir -p "$RUNNER_TEMP/reports"
+          uv export --locked --no-emit-project --format requirements.txt -o "$RUNNER_TEMP/requirements.txt"
+          uv run pip-audit --strict --disable-pip -r "$RUNNER_TEMP/requirements.txt" \
+            -f json -o "$RUNNER_TEMP/reports/pip-audit.json" || true
+      - name: Audit web packages
+        working-directory: web
+        run: npm audit --package-lock-only --json > "$RUNNER_TEMP/reports/npm-web.json" || true
+      - name: Audit Workers packages
+        working-directory: workers
+        run: npm audit --package-lock-only --json > "$RUNNER_TEMP/reports/npm-workers.json" || true
+      - name: Create the bot's issue token
+        id: issues
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          permission-issues: write
+      - name: Check the live site and update the Security status issue
+        env:
+          GH_TOKEN: ${{ steps.issues.outputs.token }}
+          BOT_SLUG: ${{ steps.issues.outputs.app-slug }}
+          OWNER: ${{ github.repository_owner }}
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN || 'netechconnect.pages.dev' }}
+          REPORTS: ${{ runner.temp }}/reports
+        run: bash .github/scripts/security-status.sh

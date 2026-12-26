@@ -42,6 +42,13 @@ jobs:
         run: uv run pytest
       - name: Validate data
         run: uv run netc validate-data --data-dir ../data
+      # Security lint for the workflows themselves (security plan step 3): injection, broad
+      # permissions, unpinned or impostor actions, credential leaks. The token only reads
+      # public action repositories, to check that each pinned commit belongs to its action.
+      - name: Lint workflows (zizmor)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: uv run zizmor --persona=pedantic --format=github ../.github/workflows
       - name: Dependency audit
         run: |
           uv export --locked --no-emit-project --format requirements.txt -o "$RUNNER_TEMP/requirements.txt"

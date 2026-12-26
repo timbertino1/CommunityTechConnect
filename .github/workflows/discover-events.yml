@@ -19,11 +19,11 @@ jobs:
   discover:
     name: Discover events and open the data PR
     runs-on: ubuntu-latest
-    # actions: read only lets the health step see whether the scheduled workflows are still
-    # switched on (T145; GitHub turns schedules off after 60 days without activity).
     permissions:
       contents: read
-      actions: read
+      # Only lets the health step see whether the scheduled workflows are still switched on
+      # (T145; GitHub turns schedules off after 60 days without activity).
+      actions: read # read workflow states for the health issue
     timeout-minutes: 60
     environment: discovery
     steps:
