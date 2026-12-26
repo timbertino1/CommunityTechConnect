@@ -11,6 +11,7 @@
 | `apply-review.yml` | `push` to `main` | `contents: read` (writes via App token) | GitHub App key | Look up the merged PR for the pushed commit; if it is the `review/open` PR authored by the App and merged by an admin, apply its decisions; otherwise exit |
 | `deploy.yml` | `push` to `main` | `contents: read`, `deployments: write` | Cloudflare Pages token | Build static site and deploy |
 | `deploy-workers.yml` | `push` to `main` changing `workers/**` + manual | `contents: read` | Cloudflare Workers token (Environment `production`) | Test and deploy both Workers |
+| `codeql.yml` | `pull_request`, `push` to `main` (both skip `data/` and `docs/`-only changes), weekly + manual | `contents: read`; the job adds `security-events: write` to upload results | none | CodeQL `security-extended` analysis of Python, JavaScript/TypeScript and the workflows; results in the Security tab and on PRs |
 
 Rules: all third-party actions pinned to full commit SHA; no `pull_request_target`; fork PR
 workflows require approval; scheduled jobs use `concurrency` groups so runs never overlap; each
