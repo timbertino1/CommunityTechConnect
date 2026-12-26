@@ -24,7 +24,9 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import secrets
+import unicodedata
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -96,6 +98,20 @@ class AiClient(Protocol):
     def complete(
         self, *, system: str, data: str, schema_name: str, schema: dict[str, Any]
     ) -> AiReply: ...
+
+
+_INVISIBLE: Final = frozenset({"Cc", "Cf", "Cs", "Co", "Cn"})
+_SELECTORS: Final = re.compile("[\ufe00-\ufe0f\U000e0100-\U000e01ef]")
+
+
+def visible_text(data: str) -> str:
+    """``data`` without characters a person can't see: controls (except newline and tab),
+    format characters (zero-width, bidi overrides, Unicode tags), surrogates, private use,
+    unassigned code points and every variation selector. Callers already sanitize, but this
+    is the one place all text passes on its way to the model, so a hidden instruction can't
+    reach it even from a caller that forgot (security plan step 6)."""
+    kept = (ch for ch in data if ch in "\n\t" or unicodedata.category(ch) not in _INVISIBLE)
+    return _SELECTORS.sub("", "".join(kept))
 
 
 def fence(data: str) -> str:
@@ -425,6 +441,7 @@ class Ai:
         """The checked answer, from the cache or one call; None when there is none to give.
         Only answers that pass ``check`` are cached (as ``stored`` renders them, or as the
         model sent them); every call's tokens count toward spend."""
+        data = visible_text(data)
         model = self.client.model if self.client else MODEL
         key = hashlib.sha256(
             json.dumps([PROMPT_VERSION, kind, model, schema, data], sort_keys=True).encode()

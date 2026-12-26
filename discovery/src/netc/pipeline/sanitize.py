@@ -54,6 +54,13 @@ _WHITESPACE = re.compile(r"\s+")
 # Unicode categories removed outright: control, format (zero-width, bidi overrides, BOM,
 # soft hyphen), surrogate, private use.
 _DROP_CATEGORIES: Final = frozenset({"Cc", "Cf", "Cs", "Co"})
+# Variation selectors are invisible combining marks (category Mn), so the line above keeps
+# them, and a string of them can carry hidden data that a person can't see but a model can
+# decode ("variation selector smuggling"). The supplementary ones (U+E0100-E01EF, 8 bits each)
+# only pick rare CJK glyph variants, so they go; of the basic ones (U+FE00-FE0F, which pick
+# emoji or text style), only the first of a run is kept.
+_SUPPLEMENTARY_SELECTORS = re.compile("[\U000e0100-\U000e01ef]")
+_SELECTOR_RUN = re.compile("([\ufe00-\ufe0f])[\ufe00-\ufe0f]+")
 
 _EMAIL = re.compile(
     r"(?:mailto:)?[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}",
@@ -101,6 +108,7 @@ def to_plain_text(value: str | None, max_len: int) -> str:
     text = unicodedata.normalize("NFC", text)
     text = _WHITESPACE.sub(" ", text)
     text = "".join(ch for ch in text if unicodedata.category(ch) not in _DROP_CATEGORIES)
+    text = _SELECTOR_RUN.sub(r"\1", _SUPPLEMENTARY_SELECTORS.sub("", text))
     text = _WHITESPACE.sub(" ", text).strip()
     return _truncate(text, max_len)
 

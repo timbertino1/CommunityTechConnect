@@ -68,6 +68,17 @@ Pass: no change weakens a control, or each one that does is a finding.
   comment. Dependabot proposes updates; check that none is waiting more than a month.
 - `web/package.json` and `workers/package.json`: exact versions, no package that nothing uses.
 
+### 3b. AI injection techniques
+
+Read about prompt-injection and text-smuggling techniques published since the last review
+(for example new ways to hide text from people, or to fake a model's own message format). Add
+each one that could arrive in a page, feed or email to
+`discovery/tests/security/ai_injection_corpus.py`, set `REVIEWED` to today, and run
+`uv run pytest tests/security/test_ai_era_injection.py`.
+
+Pass: every payload reaches the model only as fenced, visible data; no smuggled message can be
+decoded from what is sent; and publishing and trust still don't import the AI module.
+
 ### 4. The live site and Workers
 
 ```bash
