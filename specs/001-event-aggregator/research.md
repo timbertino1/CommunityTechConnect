@@ -535,6 +535,14 @@ $0.20 / $0.02 / $1.20, four times more for input. **Decision: `gpt-5-nano-2025-0
 Rough cost: 300 undecided items/month at ~1,500 input and ~200 output tokens is about $0.05/month,
 far under the ~$1 AI budget. T081-T083 are unblocked.
 
+**Update 2026-12-26:** OpenAI shut down `gpt-5-nano` and `gpt-5-nano-2025-08-07` on Dec 11, 2026
+(notice Jun 11), naming **`gpt-6-luna`** as the replacement ([deprecations][oa-deprecations],
+[gpt-6-luna][oa-gpt6luna]). It is the cheapest Standard-tier text model listed: **$0.10 input / $0.01
+cached input / $0.50 output per 1M tokens** (short context), Structured Outputs on Chat Completions,
+no dated snapshot. It is a reasoning model whose lowest effort is `none` (it does not accept
+`minimal`). Every AI call from Dec 15 to the switch failed with 404. **Decision: `gpt-6-luna`**; the
+same workload costs about twice as much, still far under the ~$1 budget.
+
 ### Gate V4 result: web search API (checked 2026-10-17)
 
 | | Brave Search API | Tavily |
@@ -648,6 +656,8 @@ use `selectolax.lexbor.LexborHTMLParser`.
 [meetup-tos]: https://help.meetup.com/hc/en-us/articles/360027447252-Terms-of-Service
 [oa-pricing-official]: https://developers.openai.com/api/docs/pricing
 [oa-gpt5nano]: https://developers.openai.com/api/docs/models/gpt-5-nano
+[oa-gpt6luna]: https://developers.openai.com/api/docs/models/gpt-6-luna
+[oa-deprecations]: https://developers.openai.com/api/docs/deprecations
 [brave-api]: https://brave.com/search/api/
 [brave-terms]: https://api-dashboard.search.brave.com/terms-of-service
 [tavily-credits]: https://docs.tavily.com/documentation/api-credits

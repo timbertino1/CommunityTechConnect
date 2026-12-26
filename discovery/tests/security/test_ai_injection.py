@@ -68,6 +68,7 @@ def test_no_tools_and_a_strict_schema() -> None:
     for key in ("tools", "functions", "tool_choice", "function_call"):
         assert key not in body
     assert body["model"] == MODEL
+    assert body["reasoning_effort"] == "none"  # gpt-6-luna refuses "minimal"
     fmt = body["response_format"]
     assert fmt["type"] == "json_schema"
     assert fmt["json_schema"]["strict"] is True
