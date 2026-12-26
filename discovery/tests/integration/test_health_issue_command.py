@@ -146,3 +146,27 @@ def test_an_unreadable_workflows_file_means_unchecked(tmp_path: Path) -> None:
     out = tmp_path / "out"
     assert run(store.root, out, "--workflows", str(states)) == 0
     assert "couldn't be checked" in (out / "body.md").read_text(encoding="utf-8")
+
+
+def test_the_settings_report_holds_names_and_booleans_only(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from netc.cli import EVENTS_SETTINGS, _write_settings
+
+    monkeypatch.setenv("OPENAI_API_KEY", "sk-secret-value")
+    monkeypatch.setenv("EVENTBRITE_TOKEN", "   ")
+    path = tmp_path / "settings.json"
+    _write_settings(path, EVENTS_SETTINGS)
+    text = path.read_text(encoding="utf-8")
+    assert json.loads(text) == {"OPENAI_API_KEY": True, "EVENTBRITE_TOKEN": False}
+    assert "sk-secret-value" not in text
+
+
+def test_a_missing_setting_reaches_the_health_issue(tmp_path: Path) -> None:
+    store = make_review_data(tmp_path / "data", [], [])
+    settings = tmp_path / "settings.json"
+    settings.write_text('{"OPENAI_API_KEY": true, "EVENTBRITE_TOKEN": false}')
+    out = tmp_path / "out"
+    assert run(store.root, out, "--settings", str(settings)) == 0
+    assert "Settings: **missing** `EVENTBRITE_TOKEN`." in (out / "body.md").read_text("utf-8")
+    assert "setting:eventbrite_token" in (out / "comment.md").read_text("utf-8")

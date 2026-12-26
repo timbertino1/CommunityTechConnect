@@ -18,6 +18,7 @@ from netc.pipeline.ai import (
     AiCache,
     AiReply,
     cost_usd,
+    recent_failures,
 )
 from netc.pipeline.classify import classify
 from netc.pipeline.extract import extract_mentions
@@ -140,3 +141,34 @@ def test_the_default_budget_is_about_a_dollar() -> None:
 def test_no_client_means_no_ai(tmp_path: Path) -> None:
     result = classify(unclear(), CATEGORIES, AREAS, ai=ai(tmp_path, None))
     assert result.decided_by == "none"
+
+
+def write_log(directory: Path, month: str, *results: bool, day: int = 1) -> None:
+    """One cache line per call, an hour apart: True for a usable answer, False for none."""
+    directory.mkdir(parents=True, exist_ok=True)
+    with (directory / f"{month}.jsonl").open("a", encoding="utf-8") as f:
+        for hour, ok in enumerate(results):
+            entry = {
+                "key": f"{len(month) + hour + day:064x}",
+                "kind": "classify",
+                "model": "gpt-6-luna",
+                "at": f"{month}-{day:02d}T{hour:02d}:00:00Z",
+                "result": {"relevant": True} if ok else None,
+            }
+            f.write(json.dumps(entry) + "\n")
+
+
+def test_failures_since_the_last_usable_answer_are_counted(tmp_path: Path) -> None:
+    cache = tmp_path / "ai"
+    write_log(cache, "2026-11", True, False)
+    write_log(cache, "2026-12", False, False, day=15)
+    failures = recent_failures(cache)
+    assert failures is not None and failures.count == 3
+    assert failures.since == datetime(2026, 11, 1, 1, tzinfo=UTC)
+
+
+def test_a_usable_last_answer_or_no_calls_means_no_failures(tmp_path: Path) -> None:
+    cache = tmp_path / "ai"
+    assert recent_failures(cache) is None
+    write_log(cache, "2026-12", False, False, True)
+    assert recent_failures(cache) is None

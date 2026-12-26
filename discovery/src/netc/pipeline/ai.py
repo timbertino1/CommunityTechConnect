@@ -269,6 +269,40 @@ MENTIONS_SCHEMA: Final[dict[str, Any]] = {
 # ---------------------------------------------------------------- cache
 
 
+@dataclass(frozen=True)
+class AiFailures:
+    """The unbroken run of calls at the end of the cache log that gave no usable answer."""
+
+    count: int
+    since: datetime
+    """When the first of them was made."""
+
+
+def recent_failures(directory: Path) -> AiFailures | None:
+    """The failed calls since the last usable answer (all months, oldest first), or None when
+    the last call worked or none was ever made. Cached answers aren't calls, so they don't
+    count either way. The health issue alerts on this (security plan step 5): from Dec 15 to
+    Dec 26, 2026 every call failed because OpenAI had retired the model, and nothing said so."""
+    entries: list[AiCacheEntry] = []
+    for path in sorted(directory.glob("*.jsonl")) if directory.is_dir() else []:
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                entries.append(AiCacheEntry.model_validate_json(line))
+            except ValidationError:
+                continue
+    entries.sort(key=lambda e: e.at)
+    failed: list[AiCacheEntry] = []
+    for entry in reversed(entries):
+        if entry.result is not None:
+            break
+        failed.append(entry)
+    if not failed:
+        return None
+    return AiFailures(len(failed), failed[-1].at)
+
+
 class AiCache:
     """Answers and token counts, one JSON object per line in data/cache/ai/<YYYY-MM>.jsonl."""
 

@@ -26,7 +26,7 @@ from zoneinfo import ZoneInfo
 from netc.github.markdown import code_span, plain_name
 from netc.github.review_pr import pending_items
 from netc.models import CandidateSource, Event, EventMention, ReviewItem, Source, SourceStatus
-from netc.pipeline.ai import MONTHLY_BUDGET_USD
+from netc.pipeline.ai import MONTHLY_BUDGET_USD, AiFailures
 from netc.pipeline.coverage import quiet_sources
 from netc.pipeline.timeutil import format_central
 
@@ -47,6 +47,21 @@ _SWITCHED_OFF: Final = {
     "disabled_inactivity": "GitHub switched it off after 60 days without repository activity",
     "disabled_manually": "it was switched off by hand",
 }
+AI_ALERT_AFTER: Final = 3
+"""Failed AI calls in a row before the owner is told. One or two can be a blip; three in a row
+has so far meant the AI is down (security plan step 5)."""
+SETTING_PURPOSES: Final = {
+    "OPENAI_API_KEY": "the AI second opinion",
+    "EVENTBRITE_TOKEN": "Eventbrite organizer sources",
+    "SEARCH_API_KEY": "web search for new groups",
+    "CLOUDFLARE_ACCOUNT_ID": "visitor suggestions and the newsletter inbox",
+    "CLOUDFLARE_KV_TOKEN": "visitor suggestions and the newsletter inbox",
+    "SUGGESTIONS_KV_ID": "visitor suggestions",
+    "NEWSLETTERS_KV_ID": "the newsletter inbox",
+}
+"""The settings the discover commands report on, and what stops working without each. A
+secret can exist and still not reach the step that needs it: from Nov 9 to Dec 18, 2026 the
+weekly hunt never had EVENTBRITE_TOKEN, and nothing said so."""
 METRICS_LOG: Final = "docs/operations/metrics.md"
 METRICS_DAYS: Final = 7
 """The monthly check (T143) is asked for in the first days of each month, Central Time."""
@@ -62,7 +77,8 @@ CENTRAL: Final = ZoneInfo("America/Chicago")
 _LOGIN: Final = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$")
 _MARKER: Final = re.compile(r"<!-- netc-health-alert: ([a-z0-9:_ -]*) -->")
 _KEY: Final = re.compile(
-    r"^(?:review|schedule|ai-budget|metrics|security-review|workflows|failing:src_[a-z0-9-]+)$"
+    r"^(?:review|schedule|ai-budget|ai-failing|metrics|security-review|workflows"
+    r"|setting:[a-z0-9_]+|failing:src_[a-z0-9-]+)$"
 )
 
 ORIGIN_LABELS: Final = {
@@ -117,11 +133,15 @@ def build_health(
     ai_spent_usd: float | None = None,
     candidates: Iterable[CandidateSource] = (),
     workflows: Mapping[str, str] | None = None,
+    ai_failures: AiFailures | None = None,
+    settings: Mapping[str, bool] | None = None,
 ) -> Health:
     """The issue description after a run. ``previous_status`` is main's source status from
     before the run, used to tell whether earlier runs' data reached main. ``ai_spent_usd`` is
     this month's AI spend, or None when the AI hasn't been used yet. ``workflows`` is each
-    watched workflow's state from the GitHub API, or None when it couldn't be read."""
+    watched workflow's state from the GitHub API, or None when it couldn't be read.
+    ``ai_failures`` is the run of failed AI calls since the last usable answer. ``settings``
+    says which of its settings the discover step actually had, or None when it didn't say."""
     ordered = sorted(sources, key=lambda s: (s.name.casefold(), s.id))
     events = list(events)
     attention: list[Attention] = []
@@ -159,6 +179,19 @@ def build_health(
     schedule_lines += ["", workflows_line]
     if switched_off is not None:
         attention.append(Attention("workflows", switched_off))
+    settings_line, missing = _settings(settings)
+    schedule_lines += ["", settings_line]
+    attention += missing
+    if ai_failures is not None and ai_failures.count >= AI_ALERT_AFTER:
+        attention.append(
+            Attention(
+                "ai-failing",
+                f"The last {ai_failures.count} AI calls, since {_when(ai_failures.since)}, gave "
+                "no usable answer, so the AI second opinion and the news finder are doing "
+                "nothing. Undecided events wait in review meanwhile. The run report's AI line "
+                "says why (a 404 means the model was retired).",
+            )
+        )
     if ai_spent_usd is not None and ai_spent_usd >= MONTHLY_BUDGET_USD:
         attention.append(
             Attention(
@@ -211,7 +244,7 @@ def build_health(
     lines += ["", "### Unresolved mentions", "", _mentions(mentions)]
     lines += ["", "### New sources this week", "", _new_sources(ordered, now)]
     lines += ["", "### Candidates needing a look", "", _needs_look(candidates)]
-    lines += ["", "### AI and search spend", "", *_spend(ai_spent_usd)]
+    lines += ["", "### AI and search spend", "", *_spend(ai_spent_usd, ai_failures)]
     lines += ["", "### Schedule", "", *schedule_lines]
     lines += ["", "### Monthly check", "", *_monthly(ordered)]
 
@@ -382,16 +415,41 @@ def _needs_look(candidates: Iterable[CandidateSource]) -> str:
     return f"{noun} discovery couldn't add automatically:\n\n{listed}"
 
 
-def _spend(ai_spent_usd: float | None) -> list[str]:
+def _spend(ai_spent_usd: float | None, failures: AiFailures | None = None) -> list[str]:
     search = "Web search: not in use yet (the weekly discovery run comes later in Phase 4)."
     if ai_spent_usd is None:
         return ["AI second opinion: not used yet.", "", search]
+    failing = ""
+    if failures is not None:
+        calls = "call" if failures.count == 1 else f"{failures.count} calls"
+        failing = f" The last {calls} gave no usable answer."
     return [
         f"AI second opinion: ${ai_spent_usd:.2f} of ${MONTHLY_BUDGET_USD:.2f} this month "
-        "(the OpenAI account also has its own $5 cap).",
+        f"(the OpenAI account also has its own $5 cap).{failing}",
         "",
         search,
     ]
+
+
+def _settings(settings: Mapping[str, bool] | None) -> tuple[str, list[Attention]]:
+    """The Schedule section's line about the discover step's settings, and one attention item
+    per missing one. Only names we know are shown; the values never reach this function."""
+    if settings is None:
+        return "Settings: not reported by this run.", []
+    known = {k: v for k, v in settings.items() if k in SETTING_PURPOSES}
+    missing = sorted(k for k, present in known.items() if not present)
+    if not missing:
+        return f"Settings: all {len(known)} that this run uses were set.", []
+    items = [
+        Attention(
+            f"setting:{name.lower()}",
+            f"`{name}` didn't reach the discover step, so {SETTING_PURPOSES[name]} won't "
+            "work. Check the secret or variable in the `discovery` environment and the "
+            "workflow's `env:` for that step.",
+        )
+        for name in missing
+    ]
+    return f"Settings: **missing** {', '.join(f'`{m}`' for m in missing)}.", items
 
 
 def _capped(items: list[str]) -> list[str]:

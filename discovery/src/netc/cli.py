@@ -9,6 +9,7 @@ import sys
 from collections.abc import Sequence
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Final
 
 from netc.connectors import default_connectors
 from netc.fetch import FixtureHttp, SafeHttp
@@ -19,7 +20,7 @@ from netc.github.markdown import code_span, plain_name
 from netc.github.review_pr import build_review_pr, has_ticks, read_decisions
 from netc.inbox.kv import InboxError, KvInbox
 from netc.models import SourceStatus
-from netc.pipeline.ai import Ai, AiCache, OpenAiClient
+from netc.pipeline.ai import Ai, AiCache, OpenAiClient, recent_failures
 from netc.pipeline.discover_events import discover_events
 from netc.pipeline.discover_sources import discover_sources
 from netc.pipeline.review import ApplyResult, apply_decisions, check_review_merge
@@ -65,6 +66,11 @@ def _parser() -> argparse.ArgumentParser:
     )
     sources.add_argument("--dry-run", action="store_true", help="report without writing data/")
     sources.add_argument("--report", type=Path, help="also write a Markdown report here")
+    sources.add_argument(
+        "--settings-report",
+        type=Path,
+        help="write which of its settings were set (names and true/false only) as JSON",
+    )
     sources.add_argument("--now", type=_utc_datetime, help="run as if it were this UTC time")
     discover = commands.add_parser(
         "discover-events",
@@ -80,6 +86,11 @@ def _parser() -> argparse.ArgumentParser:
     discover.add_argument("--force", action="store_true", help="read sources even if not due")
     discover.add_argument(
         "--report", type=Path, help="also write a Markdown run report to this file"
+    )
+    discover.add_argument(
+        "--settings-report",
+        type=Path,
+        help="write which of its settings were set (names and true/false only) as JSON",
     )
     discover.add_argument(
         "--now", type=_utc_datetime, help="run as if it were this UTC time (ISO 8601)"
@@ -155,6 +166,7 @@ def _parser() -> argparse.ArgumentParser:
         type=Path,
         help="JSON of the scheduled workflows' states from the GitHub API (T145)",
     )
+    health.add_argument("--settings", type=Path, help="the discover step's --settings-report JSON")
     health.add_argument("--now", type=_utc_datetime, help="run as if it were this UTC time")
     validate = commands.add_parser(
         "validate-data",
@@ -187,7 +199,29 @@ def main(argv: Sequence[str] | None = None) -> int:
     return 2
 
 
+EVENTS_SETTINGS: Final = ("OPENAI_API_KEY", "EVENTBRITE_TOKEN")
+SOURCES_SETTINGS: Final = (
+    "SEARCH_API_KEY",
+    "OPENAI_API_KEY",
+    "EVENTBRITE_TOKEN",
+    "CLOUDFLARE_ACCOUNT_ID",
+    "CLOUDFLARE_KV_TOKEN",
+    "SUGGESTIONS_KV_ID",
+    "NEWSLETTERS_KV_ID",
+)
+
+
+def _write_settings(path: Path | None, names: Sequence[str]) -> None:
+    """Which settings this step had, for the health issue (security plan step 5). Only each
+    name and whether it was non-empty: never a value."""
+    if path is None:
+        return
+    present = {name: bool(os.environ.get(name, "").strip()) for name in names}
+    path.write_bytes((json.dumps(present, indent=2) + "\n").encode("utf-8"))
+
+
 def _discover_sources(args: argparse.Namespace) -> int:
+    _write_settings(args.settings_report, SOURCES_SETTINGS)
     now: datetime = args.now or datetime.now(UTC)
     store = DataStore(args.data_dir)
     connectors = default_connectors(lambda: now)
@@ -251,6 +285,7 @@ def _utc_datetime(value: str) -> datetime:
 
 
 def _discover(args: argparse.Namespace) -> int:
+    _write_settings(args.settings_report, EVENTS_SETTINGS)
     now: datetime = args.now or datetime.now(UTC)
     store = DataStore(args.data_dir)
     connectors = default_connectors(lambda: now)
@@ -421,6 +456,8 @@ def _health_issue(args: argparse.Namespace) -> int:
             ai_spent_usd=_ai_spent(args.data_dir, now),
             candidates=store.read_candidates(),
             workflows=_workflow_states(args.workflows),
+            ai_failures=recent_failures(args.data_dir / "cache" / "ai"),
+            settings=_settings_report(args.settings),
         )
         comment = alert_comment(
             health, owner=args.owner, last=_last_alert(args.last_alert), now=now
@@ -459,6 +496,19 @@ def _previous_status(path: Path | None) -> dict[str, SourceStatus] | None:
     except (OSError, ValueError, AttributeError) as exc:
         print(f"netc health-issue: ignoring --previous-status: {exc}", file=sys.stderr)
         return None
+
+
+def _settings_report(path: Path | None) -> dict[str, bool] | None:
+    """The discover step's settings report; missing or unreadable means it didn't say."""
+    if path is None or not path.is_file():
+        return None
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    if not isinstance(raw, dict):
+        return None
+    return {str(k): v for k, v in raw.items() if isinstance(v, bool)}
 
 
 def _workflow_states(path: Path | None) -> dict[str, str] | None:
