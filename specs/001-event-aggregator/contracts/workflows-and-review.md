@@ -4,13 +4,16 @@
 
 | Workflow | Trigger | Permissions | Secrets (Environment `discovery`) | Does |
 |---|---|---|---|---|
-| `ci.yml` | `pull_request`, `push` to `main` | `contents: read` | none | Tests, lint, type check, schema validation of `data/`, `pip-audit`, `npm audit`, gitleaks, accessibility check on built site |
+| `ci.yml` | `pull_request`, `push` to `main` | `contents: read` | none | Tests, lint, type check, schema validation of `data/`, `pip-audit`, `npm audit`, gitleaks, zizmor (workflow security lint, `pedantic`), accessibility check on built site |
 | `discover-events.yml` | `schedule` twice daily (11:00 and 23:00 UTC) + manual | `contents: read` (writes via App token) | OpenAI, Cloudflare KV token, GitHub App key | Pull suggestions/newsletters from KV, run connectors, classify, de-dupe, update data; open/update the **daily data PR** (auto-merge) |
 | `discover-sources.yml` | `schedule` weekly + manual | same | + search API key | Run finders, evaluate candidates, resolve mentions, gap checks; update the health issue |
 | `review-pr.yml` | `push` to `main` changing `data/review/queue.json` + manual | `contents: read` (writes via App token) | GitHub App key | Open, update or close the **review PR** from main's queue, so items a run finds are listed once its data PR merges |
 | `apply-review.yml` | `push` to `main` | `contents: read` (writes via App token) | GitHub App key | Look up the merged PR for the pushed commit; if it is the `review/open` PR authored by the App and merged by an admin, apply its decisions; otherwise exit |
 | `deploy.yml` | `push` to `main` | `contents: read`, `deployments: write` | Cloudflare Pages token | Build static site and deploy |
 | `deploy-workers.yml` | `push` to `main` changing `workers/**` + manual | `contents: read` | Cloudflare Workers token (Environment `production`) | Test and deploy both Workers |
+| `codeql.yml` | `pull_request`, `push` to `main` (both skip `data/` and `docs/`-only changes), weekly + manual | `contents: read`; the job adds `security-events: write` to upload results | none | CodeQL `security-extended` analysis of Python, JavaScript/TypeScript and the workflows; results in the Security tab and on PRs |
+| `security.yml` | `schedule` daily (13:17 UTC) + manual | `contents: read` (writes via App token, `issues: write` only) | GitHub App key | Audit main's locked dependencies at every severity (pip-audit, `npm audit` for web and workers), check the live headers against `web/_headers`, the `www` redirect and the suggestion Worker's refusals; rewrite the pinned **Security status** issue and comment when the list of problems changes |
+| `scorecard.yml` | `schedule` weekly (Mondays) + manual | `contents: read`; the job adds `actions: read` and `security-events: write` | none | OpenSSF Scorecard of the project's supply-chain practices; results to the Security tab, not published elsewhere (`publish_results: false`) |
 
 Rules: all third-party actions pinned to full commit SHA; no `pull_request_target`; fork PR
 workflows require approval; scheduled jobs use `concurrency` groups so runs never overlap; each
@@ -76,7 +79,10 @@ Held: new source · sample events: 3
 - Needs action: an active source failing 2 runs in a row, items waiting for review, main's
   data more than 36 hours old before the run, a scheduled discovery workflow switched off
   (GitHub does this after 60 days without activity, research R1; read with the workflow's own
-  `actions: read` token, T145), or the first week of a month (the monthly check, T143). A problem already reported is repeated only after
+  `actions: read` token, T145), the last 3 or more AI calls giving no usable answer (read from
+  `data/cache/ai/`), a setting the discover step needs not reaching it (the step writes a
+  `--settings-report` of names and true/false only), or the first week of a month (the monthly
+  check, T143). A problem already reported is repeated only after
   7 days; a new one is reported at the next run (still at most one comment a day). Each comment
   ends with a hidden `<!-- netc-health-alert: … -->` marker listing what it reported. Only the
   App's own issue and comments are read.

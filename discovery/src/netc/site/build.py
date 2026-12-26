@@ -491,16 +491,22 @@ def _write(path: Path, html: str) -> None:
     atomic_write(path, html.encode("utf-8"))
 
 
-def _add_suggest_headers(headers: Path, endpoint: str) -> None:
-    """The /suggest/* block of contracts/site-urls.md, for the configured Worker. Pages adds a
-    path's headers to those of /*, so the site-wide CSP is removed first (two CSPs would both
-    apply and block Turnstile)."""
+def suggest_csp(endpoint: str) -> str:
+    """The /suggest/* Content-Security-Policy of contracts/site-urls.md for the Worker at
+    ``endpoint``. The daily security check compares the live header with this."""
     worker = f"https://{urlsplit(endpoint).hostname}"
-    csp = (
+    return (
         f"default-src 'self'; script-src 'self' {TURNSTILE_HOST}; frame-src {TURNSTILE_HOST}; "
         f"connect-src 'self' {worker}; img-src 'self' data:; style-src 'self'; "
         f"object-src 'none'; base-uri 'none'; form-action {worker}; frame-ancestors 'none'"
     )
+
+
+def _add_suggest_headers(headers: Path, endpoint: str) -> None:
+    """The /suggest/* block of contracts/site-urls.md, for the configured Worker. Pages adds a
+    path's headers to those of /*, so the site-wide CSP is removed first (two CSPs would both
+    apply and block Turnstile)."""
+    csp = suggest_csp(endpoint)
     text = headers.read_text(encoding="utf-8").rstrip("\n")
     block = f"/suggest/*\n  ! Content-Security-Policy\n  Content-Security-Policy: {csp}\n"
     atomic_write(headers, f"{text}\n\n{block}".encode())

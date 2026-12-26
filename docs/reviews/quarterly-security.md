@@ -5,6 +5,13 @@ constant internal review instead. Day to day, that's the automated checks on eve
 and the security pass Claude Code does on every code change. Every quarter, this review steps
 back and checks the whole system again.
 
+**Every day** (added 2026-12-26), the `security.yml` workflow audits main's locked dependencies
+at every severity, checks the live site's headers, the `www` redirect and the suggestion
+Worker's refusals, and rewrites the pinned **Security status** issue. It comments when the list
+of problems changes, mentioning the owner when something new appears. A new advisory against
+code already on main no longer waits for an unrelated pull request to fail. Each quarterly
+review starts by reading that issue and its comments since the last review.
+
 **When:** the first week of January, April, July and October. The Discovery health issue
 reminds the owner (the `security-review` item) and comments once.
 **Who:** Claude Code runs it ("run the quarterly security review"); the owner checks two
@@ -28,10 +35,11 @@ cd ../web && npm ci && npm audit --audit-level=high
 gh run list --workflow ci.yml --branch main -L1      # gitleaks and the rest, on the latest commit
 gh api repos/timbertino1/CommunityTechConnect/dependabot/alerts --jq '[.[]|select(.state=="open")]|length'
 gh api repos/timbertino1/CommunityTechConnect/secret-scanning/alerts --jq '[.[]|select(.state=="open")]|length'
+gh api repos/timbertino1/CommunityTechConnect/code-scanning/alerts --jq '[.[]|select(.state=="open")]|length'
 ```
 
 Pass: every test passes, no audit finds a high or critical advisory, CI on `main` is green, and
-both alert counts are 0.
+all three alert counts are 0 (an open CodeQL alert can also be dismissed with a written reason).
 
 ### 2. What changed since the last review
 

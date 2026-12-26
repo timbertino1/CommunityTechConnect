@@ -9,17 +9,30 @@ import sys
 from collections.abc import Sequence
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Final
+from urllib.parse import urlsplit
 
 from netc.connectors import default_connectors
 from netc.fetch import FixtureHttp, SafeHttp
 from netc.fetch.api import SafeApi
+from netc.fetch.probe import LiveProbe
 from netc.finders.config import load_config
 from netc.github.health import LastAlert, alert_comment, build_health
 from netc.github.markdown import code_span, plain_name
 from netc.github.review_pr import build_review_pr, has_ticks, read_decisions
+from netc.github.security import (
+    Section,
+    build_status,
+    change_comment,
+    live_section,
+    npm_audit_section,
+    pip_audit_section,
+    read_headers_file,
+    read_report,
+)
 from netc.inbox.kv import InboxError, KvInbox
 from netc.models import SourceStatus
-from netc.pipeline.ai import Ai, AiCache, OpenAiClient
+from netc.pipeline.ai import Ai, AiCache, OpenAiClient, recent_failures
 from netc.pipeline.discover_events import discover_events
 from netc.pipeline.discover_sources import discover_sources
 from netc.pipeline.review import ApplyResult, apply_decisions, check_review_merge
@@ -29,7 +42,7 @@ from netc.pipeline.validate import validate_data
 from netc.search.base import BudgetedSearch, SearchError
 from netc.search.offline import FixtureSearch
 from netc.search.tavily import TavilyProvider
-from netc.site.build import BuildError, build_site
+from netc.site.build import SUGGEST_ENDPOINT, BuildError, build_site, suggest_csp
 from netc.storage import DataStore, StorageError
 
 
@@ -65,6 +78,11 @@ def _parser() -> argparse.ArgumentParser:
     )
     sources.add_argument("--dry-run", action="store_true", help="report without writing data/")
     sources.add_argument("--report", type=Path, help="also write a Markdown report here")
+    sources.add_argument(
+        "--settings-report",
+        type=Path,
+        help="write which of its settings were set (names and true/false only) as JSON",
+    )
     sources.add_argument("--now", type=_utc_datetime, help="run as if it were this UTC time")
     discover = commands.add_parser(
         "discover-events",
@@ -80,6 +98,11 @@ def _parser() -> argparse.ArgumentParser:
     discover.add_argument("--force", action="store_true", help="read sources even if not due")
     discover.add_argument(
         "--report", type=Path, help="also write a Markdown run report to this file"
+    )
+    discover.add_argument(
+        "--settings-report",
+        type=Path,
+        help="write which of its settings were set (names and true/false only) as JSON",
     )
     discover.add_argument(
         "--now", type=_utc_datetime, help="run as if it were this UTC time (ISO 8601)"
@@ -155,7 +178,38 @@ def _parser() -> argparse.ArgumentParser:
         type=Path,
         help="JSON of the scheduled workflows' states from the GitHub API (T145)",
     )
+    health.add_argument("--settings", type=Path, help="the discover step's --settings-report JSON")
     health.add_argument("--now", type=_utc_datetime, help="run as if it were this UTC time")
+    security = commands.add_parser(
+        "security-status",
+        help="Write the Security status issue's description and any change comment.",
+        description=(
+            "Read main's dependency audit reports, check the live site and the suggestion "
+            "Worker, and write OUT/body.md (the Security status issue's description) and, when "
+            "the problems differ from the last ones reported, OUT/comment.md."
+        ),
+    )
+    security.add_argument("--out", type=Path, required=True, help="directory for the issue files")
+    security.add_argument("--owner", required=True, help="GitHub login to mention")
+    security.add_argument("--site", required=True, help="the live site's domain")
+    security.add_argument(
+        "--pip-audit", type=Path, required=True, help="pip-audit JSON report for discovery/"
+    )
+    security.add_argument(
+        "--npm-audit",
+        action="append",
+        default=[],
+        metavar="LABEL=PATH",
+        help="an npm audit JSON report, e.g. web=web.json (repeatable)",
+    )
+    security.add_argument(
+        "--headers", type=Path, default=Path("../web/_headers"), help="the site's _headers file"
+    )
+    security.add_argument(
+        "--last-comment", type=Path, help="the bot's last status comment body (a text file)"
+    )
+    security.add_argument("--no-live", action="store_true", help="skip the live site checks")
+    security.add_argument("--now", type=_utc_datetime, help="run as if it were this UTC time")
     validate = commands.add_parser(
         "validate-data",
         help="Check every file in data/ against its schema and the data rules.",
@@ -183,11 +237,35 @@ def main(argv: Sequence[str] | None = None) -> int:
         return _health_issue(args)
     if args.command == "discover-sources":
         return _discover_sources(args)
+    if args.command == "security-status":
+        return _security_status(args)
     print(f"netc {args.command}: not implemented yet", file=sys.stderr)
     return 2
 
 
+EVENTS_SETTINGS: Final = ("OPENAI_API_KEY", "EVENTBRITE_TOKEN")
+SOURCES_SETTINGS: Final = (
+    "SEARCH_API_KEY",
+    "OPENAI_API_KEY",
+    "EVENTBRITE_TOKEN",
+    "CLOUDFLARE_ACCOUNT_ID",
+    "CLOUDFLARE_KV_TOKEN",
+    "SUGGESTIONS_KV_ID",
+    "NEWSLETTERS_KV_ID",
+)
+
+
+def _write_settings(path: Path | None, names: Sequence[str]) -> None:
+    """Which settings this step had, for the health issue (security plan step 5). Only each
+    name and whether it was non-empty: never a value."""
+    if path is None:
+        return
+    present = {name: bool(os.environ.get(name, "").strip()) for name in names}
+    path.write_bytes((json.dumps(present, indent=2) + "\n").encode("utf-8"))
+
+
 def _discover_sources(args: argparse.Namespace) -> int:
+    _write_settings(args.settings_report, SOURCES_SETTINGS)
     now: datetime = args.now or datetime.now(UTC)
     store = DataStore(args.data_dir)
     connectors = default_connectors(lambda: now)
@@ -251,6 +329,7 @@ def _utc_datetime(value: str) -> datetime:
 
 
 def _discover(args: argparse.Namespace) -> int:
+    _write_settings(args.settings_report, EVENTS_SETTINGS)
     now: datetime = args.now or datetime.now(UTC)
     store = DataStore(args.data_dir)
     connectors = default_connectors(lambda: now)
@@ -421,6 +500,8 @@ def _health_issue(args: argparse.Namespace) -> int:
             ai_spent_usd=_ai_spent(args.data_dir, now),
             candidates=store.read_candidates(),
             workflows=_workflow_states(args.workflows),
+            ai_failures=recent_failures(args.data_dir / "cache" / "ai"),
+            settings=_settings_report(args.settings),
         )
         comment = alert_comment(
             health, owner=args.owner, last=_last_alert(args.last_alert), now=now
@@ -461,6 +542,19 @@ def _previous_status(path: Path | None) -> dict[str, SourceStatus] | None:
         return None
 
 
+def _settings_report(path: Path | None) -> dict[str, bool] | None:
+    """The discover step's settings report; missing or unreadable means it didn't say."""
+    if path is None or not path.is_file():
+        return None
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except ValueError:
+        return None
+    if not isinstance(raw, dict):
+        return None
+    return {str(k): v for k, v in raw.items() if isinstance(v, bool)}
+
+
 def _workflow_states(path: Path | None) -> dict[str, str] | None:
     """The scheduled workflows' states, as the script read them; unreadable means unchecked."""
     if path is None or not path.is_file():
@@ -487,6 +581,52 @@ def _last_alert(path: Path | None) -> LastAlert | None:
     except argparse.ArgumentTypeError as exc:
         raise ValueError(f"--last-alert created_at: {exc}") from exc
     return LastAlert(posted, raw["body"])
+
+
+def _security_status(args: argparse.Namespace) -> int:
+    now: datetime = args.now or datetime.now(UTC)
+    packages = [pip_audit_section("discovery", read_report(args.pip_audit))]
+    for item in args.npm_audit:
+        label, sep, path = str(item).partition("=")
+        if not sep or not label or not path:
+            print(
+                f"netc security-status: --npm-audit wants LABEL=PATH, not {item!r}", file=sys.stderr
+            )
+            return 2
+        packages.append(npm_audit_section(label, read_report(Path(path))))
+    live: Section | None = None
+    if not args.no_live:
+        try:
+            expected = read_headers_file(args.headers.read_text(encoding="utf-8"))
+        except OSError as exc:
+            print(f"netc security-status: can't read {args.headers}: {exc}", file=sys.stderr)
+            return 1
+        endpoint = SUGGEST_ENDPOINT
+        hosts = [args.site, f"www.{args.site}"]
+        if endpoint:
+            hosts.append(urlsplit(endpoint).hostname or "")
+        with LiveProbe(hosts, site_domain=args.site) as probe:
+            live = live_section(
+                probe.request,
+                site=args.site,
+                expected=expected,
+                suggest_endpoint=endpoint,
+                suggest_csp=suggest_csp(endpoint) if endpoint else None,
+            )
+    status = build_status(packages, live, now=now)
+    last = read_report(args.last_comment)
+    comment = change_comment(status, owner=args.owner, last_comment=last)
+    args.out.mkdir(parents=True, exist_ok=True)
+    (args.out / "body.md").write_bytes(status.body.encode("utf-8"))
+    note = args.out / "comment.md"
+    note.unlink(missing_ok=True)
+    if comment is not None:
+        note.write_bytes(comment.encode("utf-8"))
+    print(
+        f"{len(status.urgent)} need attention, {len(status.notices)} notices"
+        + ("; posting a comment." if comment else "; no change to report.")
+    )
+    return 0
 
 
 def _validate(data_dir: Path) -> int:
