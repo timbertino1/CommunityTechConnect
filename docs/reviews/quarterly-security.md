@@ -28,10 +28,11 @@ cd ../web && npm ci && npm audit --audit-level=high
 gh run list --workflow ci.yml --branch main -L1      # gitleaks and the rest, on the latest commit
 gh api repos/timbertino1/CommunityTechConnect/dependabot/alerts --jq '[.[]|select(.state=="open")]|length'
 gh api repos/timbertino1/CommunityTechConnect/secret-scanning/alerts --jq '[.[]|select(.state=="open")]|length'
+gh api repos/timbertino1/CommunityTechConnect/code-scanning/alerts --jq '[.[]|select(.state=="open")]|length'
 ```
 
 Pass: every test passes, no audit finds a high or critical advisory, CI on `main` is green, and
-both alert counts are 0.
+all three alert counts are 0 (an open CodeQL alert can also be dismissed with a written reason).
 
 ### 2. What changed since the last review
 
