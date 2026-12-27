@@ -20,7 +20,10 @@ scheduled run several minutes late, sometimes more.
 | **Discover sources** (`discover-sources.yml`) | Mondays 12:00 | The weekly hunt for new groups (web search, links, news, newsletters, gap checks, visitor suggestions). New sources start on probation. |
 | **Review PR** (`review-pr.yml`) | When the review queue on `main` changes, and by hand | Opens or refreshes the review PR (branch `review/open`). |
 | **Apply review** (`apply-review.yml`) | When the review PR is merged | Applies your approve and reject ticks through a bot PR. |
-| **CI** (`ci.yml`) | Every PR and push to `main` | The six required checks. |
+| **CI** (`ci.yml`) | Every PR and push to `main` | The six required checks, including zizmor's security lint of the workflows. |
+| **Security status** (`security.yml`) | 13:17 daily, and by hand | Audits `main`'s dependencies at every severity, checks the live headers, the `www` redirect and the suggest Worker, and rewrites the pinned Security status issue (#365); comments when the problems change. |
+| **CodeQL** (`codeql.yml`) | Every PR and push to `main` that changes code, Wednesdays 14:41, and by hand | Static analysis of Python, JavaScript/TypeScript and the workflows; results in Security → Code scanning. |
+| **Scorecard** (`scorecard.yml`) | Mondays 15:23, and by hand | OpenSSF Scorecard of supply-chain practices; results in Security → Code scanning. |
 
 To run one now: **Actions → the workflow → Run workflow** (for the ones that allow it).
 

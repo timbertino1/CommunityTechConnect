@@ -20,6 +20,34 @@ dashboards (step 6). It takes about an hour.
 at the end of this file. The first full review is [security-review.md](security-review.md)
 (T139, Oct 2026), and its list of good places to start still applies.
 
+## Between reviews: rules for every change
+
+These hold all the time, not just at the quarterly review (added 2026-12-26, security plan
+step 8).
+
+1. **A security pass on every change to code, workflows, Workers or headers.** Before the owner
+   is asked to merge, the diff is read for what it could weaken, and the PR says what was
+   checked. CI's checks are the floor, not the review.
+2. **Any dependency that moves backwards is checked against its advisories before merging.**
+   A Dependabot update can downgrade a package it didn't name (eslint took `minimatch` back to a
+   version with a known flaw on Dec 17). Dependabot batches are merged one PR at a time, with
+   `main`'s checks passing after each.
+3. **New advisories:** high or critical ones block every PR, so they are fixed before anything
+   else. Low and moderate ones show in the Security status issue; fix them within a week, or
+   write down why not.
+4. **Failing safely isn't enough.** Anything that can stop working while the site carries on
+   (an outside service, a secret, a model, a fallback) must also say so in the Discovery health
+   issue or the Security status issue. Two failures in December ran for weeks because they
+   failed safely and silently.
+5. **Every incident gets a short write-up** in [incidents.md](incidents.md) within a week:
+   anything that got past the checks, whether an outage, a silent failure or a security gap.
+   What happened, how it was noticed, how long it went unnoticed, the fix, and what now catches
+   it. If nothing new catches it, that's the next change to make.
+6. **Outside sites' protections are respected.** If a site blocks the bot, its source is
+   paused; the bot never poses as something else to get through (NETA, Dec 17).
+7. **Security work goes in the build log** (`docs/journey/build-log.html` and its artifact),
+   like any other work.
+
 ## The checklist
 
 Each step says what to run or look at, and what counts as a pass. A failure is a finding:
@@ -35,11 +63,18 @@ cd ../web && npm ci && npm audit --audit-level=high
 gh run list --workflow ci.yml --branch main -L1      # gitleaks and the rest, on the latest commit
 gh api repos/timbertino1/CommunityTechConnect/dependabot/alerts --jq '[.[]|select(.state=="open")]|length'
 gh api repos/timbertino1/CommunityTechConnect/secret-scanning/alerts --jq '[.[]|select(.state=="open")]|length'
-gh api repos/timbertino1/CommunityTechConnect/code-scanning/alerts --jq '[.[]|select(.state=="open")]|length'
+gh api repos/timbertino1/CommunityTechConnect/code-scanning/alerts --jq '[.[]|select(.state=="open")]|group_by(.tool.name)|map({tool: .[0].tool.name, open: length})'
+gh run list --workflow security.yml --branch main -L 7   # the daily Security status runs
+gh run list --workflow codeql.yml --branch main -L 3
+gh run list --workflow scorecard.yml --branch main -L 3
+gh issue view 365 --comments                             # Security status, and its changes since last time
 ```
 
-Pass: every test passes, no audit finds a high or critical advisory, CI on `main` is green, and
-all three alert counts are 0 (an open CodeQL alert can also be dismissed with a written reason).
+Pass: every test passes, no audit finds a high or critical advisory, CI on `main` is green, the
+last week of Security status runs all succeeded and the issue says nothing needs attention,
+dependabot and secret-scanning alerts are 0, and there are no open CodeQL alerts (one can also
+be dismissed with a written reason). Scorecard alerts are suggestions, not failures: read each
+one, fix it, or dismiss it with a reason; any that point at a real weakness is a finding.
 
 ### 2. What changed since the last review
 
@@ -67,6 +102,20 @@ Pass: no change weakens a control, or each one that does is a finding.
 - `.github/workflows/*.yml`: each action is pinned to a full commit SHA, with the version in a
   comment. Dependabot proposes updates; check that none is waiting more than a month.
 - `web/package.json` and `workers/package.json`: exact versions, no package that nothing uses.
+
+### 3a. Workflows and install scripts
+
+```bash
+cd discovery && uv run zizmor --persona=pedantic ../.github/workflows   # CI runs this on every PR
+grep -rn "zizmor: ignore" ../.github/workflows
+cd ../web && grep -x "ignore-scripts=true" .npmrc && npm query ':attr(scripts, [postinstall]), :attr(scripts, [install]), :attr(scripts, [preinstall])' | grep '"name"'
+cd ../workers && grep -x "ignore-scripts=true" .npmrc && npm query ':attr(scripts, [postinstall]), :attr(scripts, [install]), :attr(scripts, [preinstall])' | grep '"name"'
+```
+
+Pass: zizmor reports nothing; each `zizmor: ignore` still has a comment giving a reason that
+still holds; both `.npmrc` files still turn install scripts off; and the packages with install
+scripts are still only `esbuild` and `workerd`. A new one is a finding until someone checks that
+it works without its script.
 
 ### 3b. AI injection techniques
 
@@ -114,6 +163,21 @@ by default and unable to approve PRs; only GitHub's actions plus the named ones 
 `main` ruleset active with no bypass, requiring all six checks; and every secret listed in
 [operations.md](../operations.md#secrets-what-they-are-and-how-to-rotate-them), with nothing
 extra.
+
+### 5b. Secrets' age
+
+```bash
+R=repos/timbertino1/CommunityTechConnect
+for env in discovery production; do
+  gh api $R/environments/$env/secrets --jq ".secrets[] | \"$env \(.name) \(.updated_at)\""
+done
+cd workers && npx wrangler secret list --env suggest && npx wrangler secret list --env inbox
+```
+
+Pass: no GitHub secret was last updated more than 12 months ago, unless it isn't secret (ids)
+or [operations.md](../operations.md#secrets-what-they-are-and-how-to-rotate-them) says why.
+Worker secrets don't show a date: rotate `TURNSTILE_SECRET` and `IP_HASH_SALT` at the January
+review each year. Rotate following operations.md, and record which ones were rotated.
 
 ### 6. Two dashboards (the owner)
 
