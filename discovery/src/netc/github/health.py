@@ -77,7 +77,7 @@ CENTRAL: Final = ZoneInfo("America/Chicago")
 _LOGIN: Final = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$")
 _MARKER: Final = re.compile(r"<!-- netc-health-alert: ([a-z0-9:_ -]*) -->")
 _KEY: Final = re.compile(
-    r"^(?:review|schedule|ai-budget|ai-failing|metrics|security-review|workflows"
+    r"^(?:run-failed|review|schedule|ai-budget|ai-failing|metrics|security-review|workflows"
     r"|setting:[a-z0-9_]+|failing:src_[a-z0-9-]+)$"
 )
 
@@ -135,16 +135,28 @@ def build_health(
     workflows: Mapping[str, str] | None = None,
     ai_failures: AiFailures | None = None,
     settings: Mapping[str, bool] | None = None,
+    failed_step: str | None = None,
 ) -> Health:
     """The issue description after a run. ``previous_status`` is main's source status from
     before the run, used to tell whether earlier runs' data reached main. ``ai_spent_usd`` is
     this month's AI spend, or None when the AI hasn't been used yet. ``workflows`` is each
     watched workflow's state from the GitHub API, or None when it couldn't be read.
     ``ai_failures`` is the run of failed AI calls since the last usable answer. ``settings``
-    says which of its settings the discover step actually had, or None when it didn't say."""
+    says which of its settings the discover step actually had, or None when it didn't say.
+    ``failed_step`` names the workflow step this run stopped at, or None when it got through;
+    the caller then passes main's data, since none of this run's reached it."""
     ordered = sorted(sources, key=lambda s: (s.name.casefold(), s.id))
     events = list(events)
     attention: list[Attention] = []
+    if failed_step is not None:
+        attention.append(
+            Attention(
+                "run-failed",
+                f"This run stopped at **{plain_name(failed_step)}**, so none of its data reached "
+                "main. The run's log in the Actions tab says why. If the next run stops too, "
+                "it won't get better by itself.",
+            )
+        )
 
     failing_lines = []
     for source in ordered:

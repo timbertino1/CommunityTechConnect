@@ -40,9 +40,9 @@ comes next.
   alert ("main's data was 128 hours old", Dec 15) came from the weekly hunt, which happened to
   succeed.
 - **Fix:** the bot deletes a correction along with its event (PR #311).
-- **Caught now by:** the integration tests for overrides of deleted events. **Not yet** by the
-  health issue: a failed discover-events run still skips the health update. Next change: run
-  the issue-token and health steps even when an earlier step fails.
+- **Caught now by:** the integration tests for overrides of deleted events, and the health
+  issue's `run-failed` alert: a run that stops now puts main's data back, updates the issue
+  anyway and says which step it stopped at (PR #368).
 
 ## 2026-12-17: a dependency update undid a security fix
 

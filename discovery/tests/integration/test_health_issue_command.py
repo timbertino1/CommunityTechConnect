@@ -170,3 +170,62 @@ def test_a_missing_setting_reaches_the_health_issue(tmp_path: Path) -> None:
     assert run(store.root, out, "--settings", str(settings)) == 0
     assert "Settings: **missing** `EVENTBRITE_TOKEN`." in (out / "body.md").read_text("utf-8")
     assert "setting:eventbrite_token" in (out / "comment.md").read_text("utf-8")
+
+
+def test_a_failed_run_says_where_it_stopped(tmp_path: Path) -> None:
+    store = make_review_data(tmp_path / "data", [], [])
+    out = tmp_path / "out"
+    assert run(store.root, out, "--failed-step", "Validate data") == 0
+    body = (out / "body.md").read_text("utf-8")
+    assert "This run stopped at **Validate data**, so none of its data reached main." in body
+    assert "Nothing needs attention." not in body
+    comment = (out / "comment.md").read_text("utf-8")
+    assert comment.startswith("@timbertino1 the discovery bot needs your attention:")
+    assert "<!-- netc-health-alert: run-failed -->" in comment
+
+
+@pytest.mark.parametrize(
+    "step", ["", "Validate data <img src=x>", "@timbertino1", "x" * 61, "Create the bot's token\n"]
+)
+def test_a_failed_step_must_be_plain_words(tmp_path: Path, step: str) -> None:
+    store = make_review_data(tmp_path / "data", [], [])
+    with pytest.raises(SystemExit):
+        run(store.root, tmp_path / "out", "--failed-step", step)
+
+
+@pytest.mark.parametrize(
+    "step",
+    ["Discover events", "Discover sources", "Validate data", "Create the bot's token",
+     "Open or update the data PR"],
+)  # fmt: skip
+def test_every_step_the_workflows_name_is_accepted(tmp_path: Path, step: str) -> None:
+    store = make_review_data(tmp_path / "data", [], [])
+    assert run(store.root, tmp_path / "out", "--failed-step", step) == 0
+
+
+def test_the_workflows_name_only_steps_that_exist() -> None:
+    """FAILED_STEP's names must match the steps' own, or the issue names a step nobody can find;
+    and both workflows must run the issue steps even when an earlier one failed."""
+    import re
+
+    import yaml
+
+    for name in ("discover-events.yml", "discover-sources.yml"):
+        workflow = yaml.safe_load((REPO / ".github" / "workflows" / name).read_text("utf-8"))
+        steps = next(iter(workflow["jobs"].values()))["steps"]
+        by_id = {s["id"]: s["name"] for s in steps if "id" in s}
+        health = next(s for s in steps if s.get("name") == "Update the Discovery health issue")
+        named = re.findall(r"steps\.(\w+)\.outcome == 'failure' && '((?:[^']|'')+)'",
+                           health["env"]["FAILED_STEP"])  # fmt: skip
+        assert {i for i, _ in named} == {"discover", "validate", "bot", "pr"}, name
+        for step_id, label in named:
+            assert by_id[step_id] == label.replace("''", "'"), (name, step_id)
+        assert "!cancelled()" in health["if"]
+        token = next(s for s in steps if s.get("id") == "issues")
+        assert token["if"] == "${{ !cancelled() }}"
+        restore = next(s for s in steps if s.get("name") == "Put main's data back")
+        assert restore["if"] == "failure()"
+        assert steps.index(restore) < steps.index(token)
+
+
+REPO = Path(__file__).resolve().parents[3]
