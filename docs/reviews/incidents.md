@@ -22,8 +22,8 @@ comes next.
 ## 2026-12-11 to 12-26: the AI second opinion stopped answering
 
 - **What:** OpenAI shut down `gpt-5-nano` on Dec 11. Every AI call from Dec 15 (the first after
-  the shutdown) returned 404. Events went to review instead, so nothing wrong was published, but
-  the news finder found nothing for 11 days.
+  the shutdown) returned 404. Undecided events went to review instead, so nothing wrong was
+  published, and newsletters weren't read.
 - **Noticed:** Dec 25, while writing the build log.
 - **Unnoticed for:** 10 days of failed calls (47 in all).
 - **Fix:** switched to `gpt-6-luna` (PR #357).
