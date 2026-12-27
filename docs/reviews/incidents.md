@@ -25,7 +25,7 @@ comes next.
   the shutdown) returned 404. Events went to review instead, so nothing wrong was published, but
   the news finder found nothing for 11 days.
 - **Noticed:** Dec 25, while writing the build log.
-- **Unnoticed for:** 10 days of failures; the shutdown had been announced in June.
+- **Unnoticed for:** 10 days of failed calls (47 in all).
 - **Fix:** switched to `gpt-6-luna` (PR #357).
 - **Caught now by:** the `ai-failing` alert in the Discovery health issue after 3 failed calls
   in a row (PR #359).
