@@ -1,6 +1,62 @@
 [
   {
     "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_1986fffbf87a",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "609a97b4e681160d360d79ab9d12bbe63bccd7f6964cb6ea4eb9cb11831277a9",
+        "external_id": "https://events.govtech.com/Tennessee-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Tennessee-Digital-Government-Summit"
+      },
+      {
+        "content_hash": "95d341e1e4cdbce3c316ecf3709d4449ed9d9ce571f96f2e72b9a6ee23d26b22",
+        "external_id": "https://events.govtech.com/Montana-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Montana-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Nashville, TN",
+      "city": null,
+      "online": false,
+      "state": "TN",
+      "venue": "Nashville"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Tennessee-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "tennessee-digital-government-summit-2027-2027-06-02",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-02T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Tennessee Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
     "area": "lincoln",
     "categories": [
       "general-tech"
@@ -44,6 +100,349 @@
     "status": "scheduled",
     "summary": "June 7-10, 2027 Philadelphia, Pennsylvania Save the Date for Bio 2027 In a time of remarkable discovery and progress, the biotechnology industry stands at the forefront of a revolution changing how we live, heal, and care. Now is the time to harness our collective talents, push the boundaries of what’s possible, and work toward a future where every community benefits from the progress we create. As global citizens, we share the responsibility not just to imagine a better future but to build it…",
     "title": "2027 BIO International Convention",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_238a5f8e0487",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "4304130cdaaea4217a1a2ef438993457658df9a861fe214f217b8302cbf1e34f",
+        "external_id": "https://events.govtech.com/Maryland-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Maryland-Digital-Government-Summit"
+      },
+      {
+        "content_hash": "38443f7e005856d27433527506c85005f1bab883c95087c31bac5cc1a1a4a3f9",
+        "external_id": "https://events.govtech.com/New-Hampshire-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/New-Hampshire-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Hyattsville, MD",
+      "city": null,
+      "online": false,
+      "state": "MD",
+      "venue": "Hyattsville"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Maryland-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "maryland-digital-government-summit-2027-2027-06-08",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-08T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Maryland Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "online",
+    "categories": [
+      "career-networking"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_19d6ce30c631",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "25418ae916b23ef9a8bf0cd8556b383cb9101fb6da39716ab9e05c23715df1bf",
+        "external_id": "https://events.govtech.com/Maryland-Higher-Education-IT-Leadership-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Maryland-Higher-Education-IT-Leadership-Summit"
+      }
+    ],
+    "location": {
+      "address": null,
+      "city": null,
+      "online": true,
+      "state": null,
+      "venue": null
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Maryland-Higher-Education-IT-Leadership-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "maryland-higher-education-it-leadership-summit-2027-2027-06-09",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-09T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Maryland Higher Education IT Leadership Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_68e9ccf1b4f0",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "bee6be6bdaff62142ab20692a823303d47559c7dbef82df7c63f4706440bfdb0",
+        "external_id": "https://events.govtech.com/San-Diego-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/San-Diego-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "San Diego, CA",
+      "city": null,
+      "online": false,
+      "state": "CA",
+      "venue": "San Diego"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/San-Diego-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "san-diego-digital-government-summit-2027-2027-06-09",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-09T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "San Diego Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_1c58787d434e",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "88e3c931a81d0755e5d90f791d49ac75c4c13e2a9f2478699517e905d71cc9ce",
+        "external_id": "https://events.govtech.com/Missouri-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Missouri-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Jefferson City, MO",
+      "city": null,
+      "online": false,
+      "state": "MO",
+      "venue": "Jefferson City"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Missouri-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "missouri-digital-government-summit-2027-2027-06-10",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-10T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Missouri Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": "2027-06-18T05:00:00Z",
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_dd1fd8e93ccf",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "1024269e40b0532e2cf1909a4f99b5f80ab17e5be9d957ddf4e23d4a314f357a",
+        "external_id": "https://events.govtech.com/ISAC-Annual-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/ISAC-Annual-Summit"
+      }
+    ],
+    "location": {
+      "address": "San Diego, CA",
+      "city": null,
+      "online": false,
+      "state": "CA",
+      "venue": "San Diego"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/ISAC-Annual-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "isac-annual-summit-2027-2027-06-14",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-14T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "ISAC Annual Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "security"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_5a6c75b197d2",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "b4dafcbc94d6933afd2c29a2db1b72f6418cb5968be8788b209176eafd247504",
+        "external_id": "https://events.govtech.com/Indiana-Public-Sector-Cybersecurity-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Indiana-Public-Sector-Cybersecurity-Summit"
+      }
+    ],
+    "location": {
+      "address": "Noblesville, IN",
+      "city": null,
+      "online": false,
+      "state": "IN",
+      "venue": "Noblesville"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Indiana-Public-Sector-Cybersecurity-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "indiana-public-sector-cybersecurity-summit-2027-2027-06-16",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-16T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Indiana Public Sector Cybersecurity Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_620baa8e568b",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "31d4a5ae9c1323f283475ce613cb9bbac741664311603dba81c9a023b87cae6d",
+        "external_id": "https://events.govtech.com/Florida-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Florida-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Tallahassee, FL",
+      "city": null,
+      "online": false,
+      "state": "FL",
+      "venue": "Tallahassee"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Florida-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "florida-digital-government-summit-2027-2027-06-17",
+    "source_tz": "America/Chicago",
+    "start": "2027-06-17T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Florida Digital Government Summit 2027",
     "tz_assumed": true,
     "visibility": "shown"
   }

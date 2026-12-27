@@ -3,6 +3,54 @@
     "all_day": true,
     "area": "omaha",
     "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_4b47a81bcc21",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "0a9e57ad731d85233ce409b4eb0da078e806e8218da9aadc6b51696b0d163f05",
+        "external_id": "https://events.govtech.com/San-Antonio-Regional-Emerging-Technology-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/San-Antonio-Regional-Emerging-Technology-Summit"
+      }
+    ],
+    "location": {
+      "address": "San Antonio, TX",
+      "city": null,
+      "online": false,
+      "state": "TX",
+      "venue": "San Antonio"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/San-Antonio-Regional-Emerging-Technology-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "san-antonio-regional-emerging-technology-summit-2027-2027-05-04",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-04T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "San Antonio Regional Emerging Technology Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
       "security"
     ],
     "changed_at": null,
@@ -13,12 +61,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-27T02:02:03Z",
+    "last_verified": "2026-12-27T17:13:50Z",
     "listings": [
       {
         "content_hash": "6b3912e9986a723daaf49756440e69df858641143397e35e6b6c1e178b74076d",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-27T02:02:03Z",
+        "last_seen": "2026-12-27T17:13:50Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -43,6 +91,149 @@
     "status": "scheduled",
     "summary": "",
     "title": "ISACA Omaha May 2027 Membership Lunch",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "lincoln",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_08bb75fb6381",
+    "inferred": [
+      "categories",
+      "source_tz"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "f5eb9c49639e7a2fde0c5095a476bafcd490a4d6a903764b0ac1afd551c3b15f",
+        "external_id": "https://events.govtech.com/Nebraska-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Nebraska-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Lincoln, NE",
+      "city": "Lincoln",
+      "online": false,
+      "state": "NE",
+      "venue": "Lincoln"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Nebraska-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "nebraska-digital-government-summit-2027-2027-05-18",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-18T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Nebraska Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": "2027-05-20T05:00:00Z",
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_d43a4f518fbc",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "e1890c4ffe7177a221603e2406f2c84c4372851634a2d8d2dedbcc92cd687741",
+        "external_id": "https://events.govtech.com/California-Public-Sector-CIO-Academy",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/California-Public-Sector-CIO-Academy"
+      }
+    ],
+    "location": {
+      "address": "Sacramento, CA",
+      "city": null,
+      "online": false,
+      "state": "CA",
+      "venue": "Sacramento"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/California-Public-Sector-CIO-Academy",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "california-public-sector-cio-academy-2027-2027-05-18",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-18T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "California Public Sector CIO Academy 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "ai-ml"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_f08c5c62fcab",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "22f5e361a83d97545559878e7b78cde00789be9929e4b113d1a5dcb78a66fee0",
+        "external_id": "https://events.govtech.com/New-York-Data-AI-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/New-York-Data-AI-Summit"
+      }
+    ],
+    "location": {
+      "address": "Albany, NY",
+      "city": null,
+      "online": false,
+      "state": "NY",
+      "venue": "Albany"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/New-York-Data-AI-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "new-york-data-ai-summit-2027-2027-05-20",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-20T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "New York Data & AI Summit 2027",
     "tz_assumed": true,
     "visibility": "shown"
   },
@@ -90,6 +281,206 @@
     "status": "scheduled",
     "summary": "Monday, May 24, 2027 Iron Horse Golf Club Ashland, Nebraska Bio Nebraska’s annual Life Sciences on the Links Golf Scramble is an opportunity to connect with other professionals from across Nebraska’s bioscience industry. Life Sciences on the Links will take place on May 24, 2027, at Iron Horse Golf Club in Ashland, Nebraska. This unique golf course is built around an old rock quarry and features incredible views and exceptional course conditions. Whether you’re registered as a team or an…",
     "title": "2027 Life Sciences on the Links",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_f13edc338b3a",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "235a2d9ee8de2bb6da5f92b83c40e1342cffa7cb32d63e8d6ab08b52302c761c",
+        "external_id": "https://events.govtech.com/Chicago-Regional-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Chicago-Regional-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Chicago, IL",
+      "city": null,
+      "online": false,
+      "state": "IL",
+      "venue": "Chicago"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Chicago-Regional-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "chicago-regional-digital-government-summit-2027-2027-05-25",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-25T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Chicago Regional Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_0d4c993e0dfa",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "24c8aed36744b6b4fef0957cf52d34522102c937c204394cdc015e813db3d4bf",
+        "external_id": "https://events.govtech.com/Oregon-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Oregon-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Salem, OR",
+      "city": null,
+      "online": false,
+      "state": "OR",
+      "venue": "Salem"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Oregon-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "oregon-digital-government-summit-2027-2027-05-26",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-26T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Oregon Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "general-tech"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_1439da9ca846",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "2b810b3ad700e9425366c19bebc5ca3e93a48ca4ab6788fdee25f20914e01fc1",
+        "external_id": "https://events.govtech.com/Wyoming-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Wyoming-Digital-Government-Summit"
+      },
+      {
+        "content_hash": "b4a304a37e256a8f48ea99f659ba1698430583399b9912c0dbe2d93c61087c62",
+        "external_id": "https://events.govtech.com/Arizona-Digital-Government-Summit",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Arizona-Digital-Government-Summit"
+      }
+    ],
+    "location": {
+      "address": "Cheyenne, WY",
+      "city": null,
+      "online": false,
+      "state": "WY",
+      "venue": "Cheyenne"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Wyoming-Digital-Government-Summit",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "wyoming-digital-government-summit-2027-2027-05-27",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-27T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Wyoming Digital Government Summit 2027",
+    "tz_assumed": true,
+    "visibility": "shown"
+  },
+  {
+    "all_day": true,
+    "area": "omaha",
+    "categories": [
+      "career-networking"
+    ],
+    "changed_at": null,
+    "end": null,
+    "first_seen": "2026-12-27T17:13:50Z",
+    "id": "evt_e53482d2bfc0",
+    "inferred": [
+      "categories",
+      "source_tz",
+      "area"
+    ],
+    "last_verified": "2026-12-27T17:13:50Z",
+    "listings": [
+      {
+        "content_hash": "0d2c861edb5fd61bdb805634aa72b9fc155026290a21e3ab34bbb0127a785122",
+        "external_id": "https://events.govtech.com/Michigan-IT-Leadership-Forum",
+        "last_seen": "2026-12-27T17:13:50Z",
+        "missing_runs": 1,
+        "source_id": "src_events-govtech-com",
+        "url": "https://events.govtech.com/Michigan-IT-Leadership-Forum"
+      }
+    ],
+    "location": {
+      "address": "Lansing, MI",
+      "city": null,
+      "online": false,
+      "state": "MI",
+      "venue": "Lansing"
+    },
+    "organizer_id": null,
+    "original_unavailable": false,
+    "original_url": "https://events.govtech.com/Michigan-IT-Leadership-Forum",
+    "published_at": null,
+    "review_state": "pending_review",
+    "series_key": null,
+    "slug": "michigan-it-leadership-forum-2027-2027-05-27",
+    "source_tz": "America/Chicago",
+    "start": "2027-05-27T05:00:00Z",
+    "status": "scheduled",
+    "summary": "",
+    "title": "Michigan IT Leadership Forum 2027",
     "tz_assumed": true,
     "visibility": "shown"
   }
