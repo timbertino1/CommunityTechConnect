@@ -14,6 +14,9 @@
 # SETTINGS_FILE, if set and present, is the discover step's --settings-report: which of its
 # settings it had (names and true/false only), so a secret that never reached it is reported.
 #
+# FAILED_STEP, if set, names the step the run stopped at. The workflow puts main's data back
+# first, so the issue shows what main has, and says the run failed.
+#
 # WORKFLOW_TOKEN, if set, is the workflow's own read-only token (actions: read), used only to
 # read whether the scheduled workflows are still switched on (T145; research R1).
 set -euo pipefail
@@ -54,6 +57,9 @@ if [ -n "${WORKFLOW_TOKEN:-}" ]; then
 fi
 if [ -n "${SETTINGS_FILE:-}" ] && [ -f "$SETTINGS_FILE" ]; then
   args+=(--settings "$SETTINGS_FILE")
+fi
+if [ -n "${FAILED_STEP:-}" ]; then
+  args+=(--failed-step "$FAILED_STEP")
 fi
 if [ -n "${PREVIOUS_STATUS:-}" ]; then
   args+=(--previous-status "$PREVIOUS_STATUS")

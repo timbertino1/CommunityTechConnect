@@ -41,6 +41,7 @@ jobs:
       - name: Keep main's run status
         run: cp data/state/source_status.json "$RUNNER_TEMP/previous-status.json" || true
       - name: Discover events
+        id: discover
         working-directory: discovery
         env:
           NETC_SITE_DOMAIN: ${{ vars.SITE_DOMAIN || 'netechconnect.pages.dev' }}
@@ -58,6 +59,7 @@ jobs:
             cat "$RUNNER_TEMP/run-report.md" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Validate data
+        id: validate
         working-directory: discovery
         run: uv run netc validate-data --data-dir ../data
       - name: Create the bot's token
@@ -69,6 +71,7 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
       - name: Open or update the data PR
+        id: pr
         env:
           GH_TOKEN: ${{ steps.bot.outputs.token }}
           BOT_SLUG: ${{ steps.bot.outputs.app-slug }}
@@ -76,8 +79,14 @@ jobs:
         run: bash .github/scripts/data-pr.sh
       # After the data PR, so a problem here never holds up the data. Its own token, so the
       # data PR's token can't touch issues.
+      # Even when an earlier step failed: a failed run must say so in the issue. Main's data
+      # goes back first, since none of this run's reached main (and it may not be valid).
+      - name: Put main's data back
+        if: failure()
+        run: git checkout "$GITHUB_SHA" -- data && git clean -fdq -- data
       - name: Create the bot's issue token
         id: issues
+        if: ${{ !cancelled() }}
         continue-on-error: true
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
@@ -85,9 +94,15 @@ jobs:
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
           permission-issues: write
       - name: Update the Discovery health issue
-        if: steps.issues.outcome == 'success'
+        if: ${{ !cancelled() && steps.issues.outcome == 'success' }}
         continue-on-error: true
         env:
+          FAILED_STEP: >-
+            ${{ steps.discover.outcome == 'failure' && 'Discover events'
+            || steps.validate.outcome == 'failure' && 'Validate data'
+            || steps.bot.outcome == 'failure' && 'Create the bot''s token'
+            || steps.pr.outcome == 'failure' && 'Open or update the data PR'
+            || '' }}
           GH_TOKEN: ${{ steps.issues.outputs.token }}
           BOT_SLUG: ${{ steps.issues.outputs.app-slug }}
           OWNER: ${{ github.repository_owner }}

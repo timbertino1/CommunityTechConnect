@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 from collections.abc import Sequence
 from datetime import UTC, datetime
@@ -179,6 +180,11 @@ def _parser() -> argparse.ArgumentParser:
         help="JSON of the scheduled workflows' states from the GitHub API (T145)",
     )
     health.add_argument("--settings", type=Path, help="the discover step's --settings-report JSON")
+    health.add_argument(
+        "--failed-step",
+        type=_step_name,
+        help="the workflow step this run stopped at; data-dir should then hold main's data",
+    )
     health.add_argument("--now", type=_utc_datetime, help="run as if it were this UTC time")
     security = commands.add_parser(
         "security-status",
@@ -502,6 +508,7 @@ def _health_issue(args: argparse.Namespace) -> int:
             workflows=_workflow_states(args.workflows),
             ai_failures=recent_failures(args.data_dir / "cache" / "ai"),
             settings=_settings_report(args.settings),
+            failed_step=args.failed_step,
         )
         comment = alert_comment(
             health, owner=args.owner, last=_last_alert(args.last_alert), now=now
@@ -520,6 +527,16 @@ def _health_issue(args: argparse.Namespace) -> int:
     alert_note = "; posting an alert." if comment else "; no alert this time." if count else "."
     print(f"{needs} attention{alert_note}")
     return 0
+
+
+_STEP_NAME: Final = re.compile(r"[A-Za-z][A-Za-z' ]{0,59}")
+
+
+def _step_name(value: str) -> str:
+    """A workflow step's name, as the workflow passes it: plain words only."""
+    if not _STEP_NAME.fullmatch(value):
+        raise argparse.ArgumentTypeError(f"not a step name: {value!r}")
+    return value
 
 
 def _ai_spent(data_dir: Path, now: datetime) -> float | None:

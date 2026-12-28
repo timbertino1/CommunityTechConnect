@@ -67,7 +67,9 @@ Held: new source · sample events: 3
 ## Health issue
 
 - One pinned issue titled `Discovery health`, opened by the App and edited in place after every
-  discovery run (edits don't notify anyone, so this costs the owner nothing).
+  discovery run (edits don't notify anyone, so this costs the owner nothing), including a run
+  that stopped partway: that run first puts main's data back (none of its own reached main, and
+  it may not be valid), and the issue names the step it stopped at.
 - Sections: failing sources, quiet groups, unresolved mentions, new sources this week by
   channel, AI and search spend vs. budget, schedule status (including whether the scheduled
   workflows are still switched on), and the monthly check (where to log it, and the sources
@@ -76,7 +78,8 @@ Held: new source · sample events: 3
   last successful check, events found last run, consecutive failures (FR-042).
 - When something needs action, posts a **new comment** mentioning the owner (comments notify;
   issue edits do not), at most one per day (FR-044, SC-010).
-- Needs action: an active source failing 2 runs in a row, items waiting for review, main's
+- Needs action: the run stopping at a step (`run-failed`), an active source failing 2 runs in
+  a row, items waiting for review, main's
   data more than 36 hours old before the run, a scheduled discovery workflow switched off
   (GitHub does this after 60 days without activity, research R1; read with the workflow's own
   `actions: read` token, T145), the last 3 or more AI calls giving no usable answer (read from
