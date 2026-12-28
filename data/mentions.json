@@ -80,7 +80,7 @@
     "title": "Pitch competition by Big Idea Buffalo County"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -94,7 +94,7 @@
     "title": "Critical Infrastructure: InfraGard Help for Mid-Market Companies"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -122,7 +122,19 @@
     "title": "New website connects communities with data, tools to thrive"
   },
   {
-    "attempts": 3,
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "Saturday, Dec. 19",
+    "event_id": null,
+    "id": "men_0c23e6cf5f4b",
+    "links": [],
+    "organizer_hint": null,
+    "place_hint": "Omaha",
+    "resolution": "discarded",
+    "title": "Coffee with Developers one-year meetup celebration"
+  },
+  {
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -218,7 +230,7 @@
     "title": "Refugee and Immigrant Entrepreneur Summit (RIES)"
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -232,7 +244,7 @@
     "title": "Comments on: More than a hackathon: Open Range and Techstars bring Startup Weekend to Omaha June 5-7"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -258,7 +270,7 @@
     "title": "NUtech Ventures’ virtual office hours"
   },
   {
-    "attempts": 3,
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -286,7 +298,7 @@
     "title": "Hackathon aims to create kinder, braver online world"
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -342,7 +354,7 @@
     "title": "Omaha entrepreneurs network and share ideas at One Million Cups"
   },
   {
-    "attempts": 0,
+    "attempts": 1,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -422,7 +434,7 @@
     "title": "Startup Week Launch Party in Ashland"
   },
   {
-    "attempts": 1,
+    "attempts": 2,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -436,7 +448,7 @@
     "title": "The Ten Best Coffee Shops in Omaha (updated!) — BobThune.com"
   },
   {
-    "attempts": 3,
+    "attempts": 4,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -486,7 +498,7 @@
     ],
     "organizer_hint": null,
     "place_hint": null,
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "ITS hosting cybersecurity awareness month events - Nebraska Today"
   },
   {
@@ -556,6 +568,20 @@
     "place_hint": null,
     "resolution": "discarded",
     "title": "Happenings in Python Usergroups: Omaha Python Users Group, May 10 -- User Group Meeting Notes"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_208bc77ae7fc",
+    "links": [
+      "https://www.yahoo.com/news/articles/university-nebraska-launches-ai-focused-191411414.html"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "University of Nebraska launches AI-focused task force, seeks community input"
   },
   {
     "attempts": 1,
@@ -834,6 +860,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_3757410469d3",
+    "links": [
+      "https://www.hookphish.com/blog/ransomware-group-sinobi-hits-lincoln-it"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Ransomware Group sinobi Hits: Lincoln IT"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_3771aa7cb43f",
     "links": [
       "https://strictlybusinessomaha.com/news/business/omaha-public-power-district-continues-work-on-new-solar-and-natural-gas-projects"
@@ -1078,6 +1118,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_4778a22c055e",
+    "links": [
+      "https://cybersecurity.bellevue.edu/index.php/2025/09/23/2025-isaca-omaha-chapter-student-networking-event"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "2025 ISACA Omaha Chapter Student Networking Event | Center for Cybersecurity Education"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_48efe66541e6",
     "links": [
       "https://news.unl.edu/article/emerging-tech-conference-to-feature-ai-expert"
@@ -1100,6 +1154,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Celebrating Our HashiCorp User Group Community - 25,000 and Growing!"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_4b5a4ee045ba",
+    "links": [
+      "https://www.einpresswire.com/article/901766695/reminder-join-us-at-the-2026-nebraska-data-conference-april-28-29-in-kearney"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Reminder – Join Us at the 2026 Nebraska Data Conference April 28–29 in Kearney"
   },
   {
     "attempts": 0,
@@ -1168,6 +1236,20 @@
     "place_hint": "Virtual overview kickoff; dedicated workday and mentorship on Nov. 7 at DPL; Silicon Prairie Startup Week 2025 reference in Lincoln",
     "resolution": "discarded",
     "title": "JumpStart Challenge – Startup Week 2026"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_4da04c47f6cf",
+    "links": [
+      "https://epscor.nebraska.edu/news-and-events/news/2026/free-ai-learning-across-nebraska"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Nebraskans can learn AI at free local trainings by UNO, funded by EPSCoR"
   },
   {
     "attempts": 0,
@@ -1265,6 +1347,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_5780696821d0",
+    "links": [
+      "https://www.magiqsoftware.com/news/magiq-erp-team-connects-with-eyre-peninsula-council-customers"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "MAGIQ ERP Team Connects with Eyre Peninsula Council Customers - MAGIQ Software Public Sector Cloud Software"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Saturday, Nov. 7",
     "event_id": null,
@@ -1335,6 +1431,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_60c4a5baf3b0",
+    "links": [
+      "https://www.thedroptimes.com/events/2026/01/65660/drupal-nebraska-january-2026-meetup"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Drupal Nebraska January 2026 Meetup | TheDropTimes"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": "Wednesday evening during Innovation Week Oct. 12-16, 2026",
     "event_id": null,
@@ -1344,6 +1454,34 @@
     "place_hint": "Scott Conference Center on UNO’s campus",
     "resolution": "discarded",
     "title": "2026 Innovation Awards winners celebration"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_61e8a35f48a8",
+    "links": [
+      "https://siliconprairienews.com/2012/06/lincoln-ecommerce-entrepreneur-starts-app-developer-meetup-group"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Lincoln ecommerce entrepreneur starts app developer meetup group - Silicon Prairie News"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_621c79c6d9b5",
+    "links": [
+      "https://nebraskacounties.org/resources/blog.html/article/2023/01/06/county-cybersecurity-cooperative"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "County Cybersecurity Cooperative : Blog : Resources : Nebraska Association of County Officials"
   },
   {
     "attempts": 0,
@@ -1424,6 +1562,18 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "Learn to Code in Omaha: Beginner's Guide to Programming Languages"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "April 1",
+    "event_id": null,
+    "id": "men_6862391e2163",
+    "links": [],
+    "organizer_hint": "Nebraska Tech Collaborative, a talent and workforce initiative under the Aksarben Foundation",
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Nebraska Women in Tech Awards"
   },
   {
     "attempts": 3,
@@ -1790,6 +1940,20 @@
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
+    "id": "men_8180ee7b9ab1",
+    "links": [
+      "https://jobs.philpar.com/2024/05/lincoln-freedom-group-llc-principal.html"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Lincoln Freedom Group, LLC: Principal DevOps Engineer - 1099"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
     "id": "men_82494bb7ca84",
     "links": [
       "https://omaha.wordcamp.org/2019/speakers"
@@ -1968,6 +2132,18 @@
   {
     "attempts": 0,
     "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_88dc25bf2b30",
+    "links": [],
+    "organizer_hint": "Omaha Game Developer’s Association",
+    "place_hint": "Omaha",
+    "resolution": "unresolved",
+    "title": "Omaha Game Developer’s Association events"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
     "date_hint": "Tuesday, Nov. 17",
     "event_id": null,
     "id": "men_893470dcfa87",
@@ -1990,6 +2166,20 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "ITS continuing cloud storage move | Nebraska Today"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_8cac3a62081f",
+    "links": [
+      "https://iowasasuser.org/wp-content/uploads/2024/05/Iowa-SAS-User-Group-Paving-the-Way-with-SAS-Viya-Analytics-in-the-Cloud.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "SAS External PowerPoint"
   },
   {
     "attempts": 0,
@@ -2126,6 +2316,18 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "https://nitc.nebraska.gov/advisory-groups/technical-panel/meetings/docs/2017/2017-06-13-docs.pdf"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_98216e1cfd06",
+    "links": [],
+    "organizer_hint": "Maverick Meadow",
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "Nebraska Indie Games Expo and award ceremony"
   },
   {
     "attempts": 0,
@@ -2825,6 +3027,20 @@
   },
   {
     "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_d0382c608fc2",
+    "links": [
+      "https://www.umnews.org/en/news/2024-great-plains-annual-conference"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "2024 Great Plains Annual Conference | UMNews.org"
+  },
+  {
+    "attempts": 0,
     "channel": "news",
     "date_hint": null,
     "event_id": null,
@@ -2834,6 +3050,18 @@
     "place_hint": null,
     "resolution": "unresolved",
     "title": "NO UPCOMING TECH EVENTS FOUND"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
+    "date_hint": "April 1-2; the summit itself will take place on April 2",
+    "event_id": null,
+    "id": "men_d56b227a06a5",
+    "links": [],
+    "organizer_hint": "Nebraska Tech Collaborative, a talent and workforce initiative under the Aksarben Foundation",
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "2027 Nebraska Women in Tech Summit"
   },
   {
     "attempts": 0,
@@ -2960,6 +3188,18 @@
   {
     "attempts": 0,
     "channel": "news",
+    "date_hint": "Thursday, Dec. 17",
+    "event_id": null,
+    "id": "men_dc7246a95e9c",
+    "links": [],
+    "organizer_hint": "The Omaha Inland Port Authority",
+    "place_hint": null,
+    "resolution": "discarded",
+    "title": "Omaha Inland Port Authority breakfast for entrepreneurs and small business owners"
+  },
+  {
+    "attempts": 0,
+    "channel": "news",
     "date_hint": "Nov. 19",
     "event_id": null,
     "id": "men_dce9b189f905",
@@ -3008,7 +3248,7 @@
     ],
     "organizer_hint": "Nebraska Department of Economic Development, Invest Nebraska and other economic development organizations; Nebraska Chamber of Commerce & Industry (partners)",
     "place_hint": "Nebraska (statewide), semi-finals in January (virtual) and final pitch on Jan. 28 during the Nebraska Chamber’s annual meeting",
-    "resolution": "unresolved",
+    "resolution": "discarded",
     "title": "Nebraska Governor’s New Venture Competition – application period"
   },
   {
@@ -3183,6 +3423,18 @@
   },
   {
     "attempts": 0,
+    "channel": "news",
+    "date_hint": "Thursday, Dec. 17",
+    "event_id": null,
+    "id": "men_f2d4012a7c84",
+    "links": [],
+    "organizer_hint": "The CCC Entrepreneurship Center",
+    "place_hint": "Grand Island",
+    "resolution": "discarded",
+    "title": "Values to Visition: Workshop Series — business storytelling"
+  },
+  {
+    "attempts": 0,
     "channel": "web_search",
     "date_hint": null,
     "event_id": null,
@@ -3302,6 +3554,20 @@
     "place_hint": "Lincoln",
     "resolution": "discarded",
     "title": "The Startup Week Tailgate"
+  },
+  {
+    "attempts": 0,
+    "channel": "web_search",
+    "date_hint": null,
+    "event_id": null,
+    "id": "men_f7ff30c9de95",
+    "links": [
+      "https://www.lincolnmyanmar.com/wp-content/uploads/2025/01/Cybersecurity-Law.pdf"
+    ],
+    "organizer_hint": null,
+    "place_hint": null,
+    "resolution": "unresolved",
+    "title": "LINCOLN LEGAL SERVICES (MYANMAR) LIMITED"
   },
   {
     "attempts": 3,

@@ -33,7 +33,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links:
   - https://lincoln-omaha.aitinkerers.org/
   name: AI Tinkerers Lincoln/Omaha
@@ -45,7 +45,7 @@
   - Infotec
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links:
   - https://www.aiminstitute.org/
   name: AIM Institute
@@ -65,7 +65,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: Bellevue University Cybersecurity
   source_ids: []
@@ -73,7 +73,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: BSides Omaha
   source_ids: []
@@ -81,7 +81,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: Creighton University
   source_ids: []
@@ -112,7 +112,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links:
   - https://www.meetup.com/digitallincoln/events/
   name: Digital Lincoln Events
@@ -142,7 +142,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links:
   - https://madenewomaha.com/events
   name: Events from October 26 – November 17 – Made New Makerspace
@@ -152,7 +152,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: null
+  last_searched: '2026-12-28T22:11:10Z'
   links:
   - https://www.bionebraska.org/from-idea-to-startup-workshop
   name: From Idea to Startup Workshop - Bio Nebraska
@@ -162,7 +162,7 @@
 - aliases: []
   area: lincoln
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: FUSE Coworking
   source_ids: []
@@ -171,7 +171,7 @@
   - Google Cloud Omaha
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: GCP Meetup - Omaha
   source_ids: []
@@ -191,7 +191,7 @@
 - aliases: []
   area: null
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: Great Plains Cybersecurity Conference
   source_ids: []
@@ -199,7 +199,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: Greater Omaha Chamber
   source_ids: []
@@ -217,7 +217,7 @@
 - aliases: []
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links: []
   name: InfraGard Nebraska
   source_ids: []
@@ -246,7 +246,7 @@
   - ISACA Omaha Chapter
   area: omaha
   cadence_days: null
-  last_searched: '2026-11-23T23:38:40Z'
+  last_searched: '2026-12-28T22:11:10Z'
   links:
   - https://engage.isaca.org/omahachapter/
   name: ISACA Omaha
