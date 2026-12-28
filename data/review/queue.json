@@ -1240,5 +1240,14 @@
     "kind": "event",
     "reason": "new event from a probationary source",
     "ref": "evt_d43a4f518fbc"
+  },
+  {
+    "created": "2026-12-28T22:11:10Z",
+    "decided_in_pr": null,
+    "decision": "pending",
+    "id": "rev_ffe5460d610f",
+    "kind": "suggestion",
+    "reason": "visitor suggestion: already looked at: no upcoming events to judge it by",
+    "ref": "https://aksarben.org/ntc"
   }
 ]
