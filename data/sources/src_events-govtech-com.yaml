@@ -9,12 +9,12 @@ found_via: gap
 html_rules: null
 id: src_events-govtech-com
 name: Nebraska Public Sector Cybersecurity & AI Summit 2026
-notes: 'Discovered via gap: the page has schema.org Event data.'
+notes: 'Discovered via gap: the page has schema.org Event data. Resumed 2026-12-28: the 33 rejections from review #370 were out-of-state forums from the organizer''s national calendar, which discovery now drops before review (#374), so they no longer count against the source.'
 organizer_id: null
 origin: discovered
 rate_limit_seconds: 5
-rejected_count: 33
-status: paused
+rejected_count: 0
+status: active
 trust: probationary
 updated_at: '2026-12-28'
 url: https://events.govtech.com/Nebraska-Public-Sector-Cybersecurity-Summit
