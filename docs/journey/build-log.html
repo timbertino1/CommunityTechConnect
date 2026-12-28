@@ -2212,6 +2212,59 @@ netechconnect.com/feeds/
 
   <section>
     <div class="section-head">
+      <p class="eyebrow">After launch &middot; Running it &middot; Dec 26 &ndash; 28, 2026</p>
+      <h2>Security as a habit, not a checkup</h2>
+    </div>
+    <p class="lede">The AI second opinion is back, on a new model. Then I asked a bigger question: with attackers now using AI too, is everything this site depends on being checked, tested and improved all the time, or only when a pull request happens to run? The honest answer was "mostly the second". So these three days went into a plan with eight steps: a daily check of what's live, code scanning, a linter for the workflows, supply-chain protections, alerts for things that fail silently, tests for the newest ways to slip instructions to an AI, and written rules for the rest. All of it is merged. Along the way it found three real problems, which is the point.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">10</span><p>Changes merged Dec 26 to 28: the new AI model and nine for security.</p></div>
+      <div class="stat"><span class="n">7 of 7</span><p>AI calls since the switch to <code>gpt-6-luna</code> that got a usable answer.</p></div>
+      <div class="stat"><span class="n">3</span><p>Real problems the new checks and write-ups found: hidden text the cleaner let through, a moderate advisory CI let pass, and failed runs that never alerted.</p></div>
+      <div class="stat"><span class="n">5</span><p>December incidents written up, each with what would catch it now.</p></div>
+    </div>
+    <ul class="checklist">
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>The AI answers again</b><small>Switched to <code>gpt-6-luna</code>, OpenAI's named replacement. Its cheapest setting turns reasoning off entirely, which suits a yes-or-no question. All 7 calls since have answered. PR #357.</small></div><span class="ids">ai</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>A daily Security status issue</b><small>Every morning a workflow audits the packages <code>main</code> actually uses, at every severity, and checks the live site: its security headers, the <code>www</code> redirect, and that the suggestion form refuses other sites and forms without Turnstile. It rewrites a pinned issue, and comments only when the list of problems changes. Its first run, issue #365, was clean. PR #358.</small></div><span class="ids">security</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Alerts for things that fail quietly</b><small>The health issue now says when 3 AI calls in a row fail, when a secret never reaches the step that needs it, and when a run stops partway. That last one needed the run to keep going far enough to say so. PRs #359, #368.</small></div><span class="ids">health</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Code scanning and a workflow linter</b><small>CodeQL reads the Python, JavaScript and workflows on every code change and weekly; the first scan found nothing. zizmor, a security linter for GitHub workflows, now runs in CI. It tightened one deploy permission. PRs #360, #361.</small></div><span class="ids">ci</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Supply chain</b><small>npm packages can't run install scripts any more, which is how most npm worms spread; everything still builds and tests without them. A weekly OpenSSF Scorecard grades the project's supply-chain habits. PR #362.</small></div><span class="ids">deps</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Tests for AI-era tricks</b><small>A dated list of 14 ways to sneak instructions to an AI, from invisible Unicode to fake answers and fake tool calls. Each one must reach the model only as fenced, visible data. Another test proves that publishing and trust don't even import the AI code. The list gets refreshed every quarter. PR #363.</small></div><span class="ids">ai</span></li>
+      <li class="done"><span class="mark" aria-hidden="true">&#10003;</span><div><b>Rules between reviews</b><small>The quarterly review gained steps for the new tools and for secrets' age. Seven standing rules now cover every change, including checking any dependency that moves backwards, and writing up every incident within a week. PR #367.</small></div><span class="ids">process</span></li>
+      <li class="wait"><span class="mark" aria-hidden="true">&middot;</span><div><b>34 events waiting for review</b><small>One source suddenly listed a whole national conference calendar, every event filed under Omaha, though each said which state it was in. Only one belongs here. Nothing was published; see below. PR #370.</small></div><span class="ids">review</span></li>
+      <li class="wait"><span class="mark" aria-hidden="true">&middot;</span><div><b>The first quarterly security review</b><small>Due the first week of January, using the new checklist.</small></div><span class="ids">security</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <p class="eyebrow">Along the way</p>
+      <h2>What happened</h2>
+    </div>
+    <div class="notes">
+      <div class="note hi"><div><h3>Text you can't see</h3><p>Unicode has characters that change how the one before them looks, mostly used for emoji. They're invisible, and a string of them can spell out a whole message that a person never sees but a model can decode. The site's text cleaner already removed the better-known invisible characters, but Unicode files these ones under accents rather than formatting, so they got through. A hidden instruction could have reached both the AI and an event's stored text. The cleaner now keeps at most one, which is all an emoji needs. The AI side drops every invisible character before anything is sent.</p></div></div>
+      <div class="note hi"><div><h3>The write-up found one more</h3><p>One new rule is that every incident gets a short write-up: what happened, how long it went unnoticed, and what would catch it now. Writing up the week-long outage from mid-December showed that nothing would. When a run failed its data check, every step after that was skipped, including the health issue update. So 15 failed runs in a row never raised an alert. A failed run now puts main's data back, updates the issue anyway, and says which step it stopped at. Before the fix, I rehearsed it in a throwaway copy of the repository with a deliberately broken file.</p></div></div>
+      <div class="note"><div><h3>The daily check earned its keep on day one</h3><p>Pull requests block only high and critical advisories. The new daily check lists every advisory, and its first local run found a moderate one in a test tool for the Workers, three dependencies deep. It was fixed with a three-line change before the check even merged. PR #364.</p></div></div>
+      <div class="note"><div><h3>A tidy-up that hides things</h3><p>The new tests need invisible characters as test data, so they're written as escapes like <code>\u200b</code>, which anyone reading can see. The code formatter's auto-fix "helpfully" turned them back into the real invisible characters. That's how a "Trojan Source" attack works: code that reads one way and runs another. I caught it, and added a test that fails if any code file in the repository contains one.</p></div></div>
+      <div class="note"><div><h3>A warning I didn't take</h3><p>The workflow linter suggested letting only one review-applying run go at a time. That sounds safer, but GitHub drops a waiting run when another arrives. If a data update merged right after a review, the decisions in that review could be silently lost. So the warning is turned off for that one workflow, with the reason written next to it.</p></div></div>
+      <div class="note"><div><h3>One summit, the whole country</h3><p>In October the bot added the Nebraska Public Sector Cybersecurity Summit's page as a source. On Dec 27 the page's event data suddenly listed the organizer's whole calendar: forums in Los Angeles, Atlanta, Raleigh and 30 more places, each with its city and state. The bot keeps an out-of-state event when it comes from a Nebraska group, so that a local group's meetup across the river in Council Bluffs still shows up. It treated this page as a Nebraska group, so all 33 out-of-state events stayed, filed under the source's area, Omaha. Because the source is still on probation, all 34 went to review and none reached the site. One of them, the Nebraska Digital Government Summit in Lincoln on May 18, is worth approving. The rule needs a closer look: a group can be from Nebraska without everything on its page being in Nebraska.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="share">
+      <div class="share-head"><h3>Share this update</h3><button class="btn" type="button" data-copy="post-running-dec28">Copy post</button></div>
+      <label class="eyebrow" for="post-running-dec28">Suggested post (edit freely)</label>
+      <textarea id="post-running-dec28">Attackers use AI now, so I asked whether NETechConnect's security gets checked all the time, or only when something happens to change.
+Mostly the second. So the site now gets a daily check of what's actually live, code scanning, a workflow linter, npm install scripts switched off, and tests for 14 ways to hide instructions from people but not from an AI.
+In three days it found three real problems, including invisible text that got past the cleaner. Good checks find things; that's how you know they're working.
+netechconnect.com
+#BuildInPublic #Nebraska #OmahaTech #LincolnTech #Security</textarea>
+      <span class="count" data-count-for="post-running-dec28"></span>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head">
       <p class="eyebrow">After launch &middot; Running it &middot; Dec 19 &ndash; 25, 2026</p>
       <h2>A quiet week, and a helper that went missing</h2>
     </div>
@@ -2366,7 +2419,7 @@ netechconnect.com
 </main>
 
 <footer class="foot">
-  <span>NETechConnect build log &middot; updated Dec 25, 2026</span>
+  <span>NETechConnect build log &middot; updated Dec 28, 2026</span>
   <span>Built in public with Claude Code</span>
 </footer>
 </div>
