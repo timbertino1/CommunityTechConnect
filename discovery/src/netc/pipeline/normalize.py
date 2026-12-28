@@ -96,7 +96,10 @@ def normalize(
     nebraska_host = source.default_area is not None
     area: Area | None = place.area
     if place.out_of_state:
-        if not nebraska_host:
+        # A Nebraska group's event counts only at a place just across the border, listed in
+        # areas.yaml (spec edge case; FR-003). Anywhere else is out, whoever lists it: a
+        # Nebraska conference's page can also carry its organizer's national calendar.
+        if not nebraska_host or place.how != "out_of_state":
             return Dropped(f"outside Nebraska ({location_text or place.state})")
         area = source.default_area
         inferred.append("area")
