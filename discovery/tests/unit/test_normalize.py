@@ -186,6 +186,18 @@ def test_council_bluffs_is_excluded_unless_the_host_is_nebraska_based() -> None:
     assert "area" in n.inferred
 
 
+@pytest.mark.parametrize(
+    "location",
+    ["Los Angeles, CA", "Raleigh, NC", "Convention Center, 100 Main St, Des Moines, IA 50309",
+     "Kansas City, Missouri"],
+)  # fmt: skip
+def test_other_states_are_excluded_even_from_a_nebraska_based_host(location: str) -> None:
+    """Only the places areas.yaml lists as just across the border count for a Nebraska group.
+    On Dec 27, 2026 a Nebraska summit's page listed 33 forums elsewhere in the country."""
+    reason = dropped(raw(location_text=location), make_source(default_area="omaha")).reason
+    assert reason == f"outside Nebraska ({location})"
+
+
 def test_state_alone_places_an_event_in_other_nebraska() -> None:
     assert norm(raw(location_text="Event Hall, Ogallala, Nebraska")).area == "other_ne"
 
