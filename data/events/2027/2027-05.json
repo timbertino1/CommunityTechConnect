@@ -20,7 +20,7 @@
         "content_hash": "0a9e57ad731d85233ce409b4eb0da078e806e8218da9aadc6b51696b0d163f05",
         "external_id": "https://events.govtech.com/San-Antonio-Regional-Emerging-Technology-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/San-Antonio-Regional-Emerging-Technology-Summit"
       }
@@ -61,12 +61,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-29T04:28:33Z",
+    "last_verified": "2026-12-29T18:26:53Z",
     "listings": [
       {
         "content_hash": "6b3912e9986a723daaf49756440e69df858641143397e35e6b6c1e178b74076d",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-29T04:28:33Z",
+        "last_seen": "2026-12-29T18:26:53Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=08c1adf8-1ce0-4ce7-9ec8-01a0c576fa20&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -108,12 +108,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-29T04:28:33Z",
+    "last_verified": "2026-12-29T18:26:53Z",
     "listings": [
       {
         "content_hash": "f5eb9c49639e7a2fde0c5095a476bafcd490a4d6a903764b0ac1afd551c3b15f",
         "external_id": "https://events.govtech.com/Nebraska-Digital-Government-Summit",
-        "last_seen": "2026-12-29T04:28:33Z",
+        "last_seen": "2026-12-29T18:26:53Z",
         "missing_runs": 1,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Nebraska-Digital-Government-Summit"
@@ -162,7 +162,7 @@
         "content_hash": "e1890c4ffe7177a221603e2406f2c84c4372851634a2d8d2dedbcc92cd687741",
         "external_id": "https://events.govtech.com/California-Public-Sector-CIO-Academy",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/California-Public-Sector-CIO-Academy"
       }
@@ -210,7 +210,7 @@
         "content_hash": "22f5e361a83d97545559878e7b78cde00789be9929e4b113d1a5dcb78a66fee0",
         "external_id": "https://events.govtech.com/New-York-Data-AI-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/New-York-Data-AI-Summit"
       }
@@ -305,7 +305,7 @@
         "content_hash": "235a2d9ee8de2bb6da5f92b83c40e1342cffa7cb32d63e8d6ab08b52302c761c",
         "external_id": "https://events.govtech.com/Chicago-Regional-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Chicago-Regional-Digital-Government-Summit"
       }
@@ -353,7 +353,7 @@
         "content_hash": "24c8aed36744b6b4fef0957cf52d34522102c937c204394cdc015e813db3d4bf",
         "external_id": "https://events.govtech.com/Oregon-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Oregon-Digital-Government-Summit"
       }
@@ -401,7 +401,7 @@
         "content_hash": "2b810b3ad700e9425366c19bebc5ca3e93a48ca4ab6788fdee25f20914e01fc1",
         "external_id": "https://events.govtech.com/Wyoming-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Wyoming-Digital-Government-Summit"
       },
@@ -409,7 +409,7 @@
         "content_hash": "b4a304a37e256a8f48ea99f659ba1698430583399b9912c0dbe2d93c61087c62",
         "external_id": "https://events.govtech.com/Arizona-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Arizona-Digital-Government-Summit"
       }
@@ -457,7 +457,7 @@
         "content_hash": "0d2c861edb5fd61bdb805634aa72b9fc155026290a21e3ab34bbb0127a785122",
         "external_id": "https://events.govtech.com/Michigan-IT-Leadership-Forum",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 2,
+        "missing_runs": 3,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Michigan-IT-Leadership-Forum"
       }
