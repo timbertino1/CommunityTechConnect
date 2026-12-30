@@ -114,7 +114,7 @@
         "content_hash": "f7b21c0c2ea67aa74e89b966709fe254b9419cf2227a2bc5115b4b9f23d02f12",
         "external_id": "https://events.govtech.com/Los-Angeles-IT-Leadership-Forum",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 4,
+        "missing_runs": 5,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Los-Angeles-IT-Leadership-Forum"
       }
@@ -154,12 +154,12 @@
     "inferred": [
       "source_tz"
     ],
-    "last_verified": "2026-12-30T03:06:16Z",
+    "last_verified": "2026-12-30T18:12:27Z",
     "listings": [
       {
         "content_hash": "57d33008e6fdb8349d7b26882ff8356bf6bce21b65834063d3cc7a167932c83b",
         "external_id": "https://kernelcon.org/",
-        "last_seen": "2026-12-30T03:06:16Z",
+        "last_seen": "2026-12-30T18:12:27Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://kernelcon.org/"
@@ -248,12 +248,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-30T03:06:16Z",
+    "last_verified": "2026-12-30T18:12:27Z",
     "listings": [
       {
         "content_hash": "3b0283db882c7fd60b41381dc40c729cc2efe8636707f54bd3da662dd6f714e3",
         "external_id": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a",
-        "last_seen": "2026-12-30T03:06:16Z",
+        "last_seen": "2026-12-30T18:12:27Z",
         "missing_runs": 1,
         "source_id": "src_securitycalendar-com",
         "url": "https://engage.isaca.org/omahachapter/events/eventdescription?CalendarEventKey=ced5b779-cbcd-4087-bd50-01a0c5854160&CommunityKey=0765f2ba-6414-4c10-8bb1-a7d8cf18218a"
@@ -295,12 +295,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2026-12-30T03:06:16Z",
+    "last_verified": "2026-12-30T18:12:27Z",
     "listings": [
       {
         "content_hash": "d94cd1a56517435f0f554362945fbb17b68e82cc57f702d591d1edee706682ad",
         "external_id": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/",
-        "last_seen": "2026-12-30T03:06:16Z",
+        "last_seen": "2026-12-30T18:12:27Z",
         "missing_runs": 1,
         "source_id": "src_ngda-omaha",
         "url": "https://www.meetup.com/ngda-omaha/events/nvvxftykcfbpb/"
@@ -349,7 +349,7 @@
         "content_hash": "99b11a8381e9af6f7d88e4b9b1c889ce7817474ee7ac75fb1148fd9bda7ee488",
         "external_id": "https://events.govtech.com/CALIE-Spring-Forward-K-12-Leadership-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 4,
+        "missing_runs": 5,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/CALIE-Spring-Forward-K-12-Leadership-Summit"
       }
@@ -397,7 +397,7 @@
         "content_hash": "01de1ef9f79071cf841d8004e89396b77c000ba525eb37cc6ca96371ad78b6d8",
         "external_id": "https://events.govtech.com/North-Carolina-IT-Leadership",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 4,
+        "missing_runs": 5,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/North-Carolina-IT-Leadership"
       }
@@ -445,7 +445,7 @@
         "content_hash": "e8006412bd7a973e80d7f1996a9581aedc3da256dc2be5e160dc6b4fe8a45b5a",
         "external_id": "https://events.govtech.com/Georgia-Public-Sector-Cybersecurity-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 4,
+        "missing_runs": 5,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Georgia-Public-Sector-Cybersecurity-Summit"
       }
@@ -493,7 +493,7 @@
         "content_hash": "73fc01cb900f458caf50112dda800713ab57c1e5451f00b8d1aea41d2776f989",
         "external_id": "https://events.govtech.com/Wisconsin-Governors-Cybersecurity-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 4,
+        "missing_runs": 5,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Wisconsin-Governors-Cybersecurity-Summit"
       }
@@ -541,7 +541,7 @@
         "content_hash": "af2b1d88e4dc7a202f1de923432dba66e845c936d6f46fcfa7a2e863c18b0c49",
         "external_id": "https://events.govtech.com/Washington-IT-Leadership-Forum",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 4,
+        "missing_runs": 5,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Washington-IT-Leadership-Forum"
       }
