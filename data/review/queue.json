@@ -1243,8 +1243,8 @@
   },
   {
     "created": "2026-12-28T22:11:10Z",
-    "decided_in_pr": null,
-    "decision": "pending",
+    "decided_in_pr": 378,
+    "decision": "approved",
     "id": "rev_ffe5460d610f",
     "kind": "suggestion",
     "reason": "visitor suggestion: already looked at: no upcoming events to judge it by",
