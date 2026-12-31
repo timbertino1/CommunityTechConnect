@@ -19,6 +19,7 @@
     "three": "0.187.0"
   },
   "overrides": {
-    "minimatch": "11.0.10"
+    "minimatch": "11.0.25",
+    "@isaacs/nonrecursive-glob-match": "1.1.13"
   }
 }
