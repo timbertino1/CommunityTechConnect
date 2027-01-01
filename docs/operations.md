@@ -57,8 +57,8 @@ scanning alert), when someone who had access no longer should, and otherwise abo
 | `IP_HASH_SALT` | Suggest Worker | Salting the hourly rate-limit counters | Any new long random value: `npx wrangler secret put IP_HASH_SALT --env suggest` (the counters simply start over) | Rate limits rely on a predictable hash; set it |
 | `OWNER_FORWARD_ADDRESS` | Inbox Worker | Where subscription-confirmation emails go | `npx wrangler secret put OWNER_FORWARD_ADDRESS --env inbox` | Confirmation emails are dropped |
 
-`KV_SUGGESTIONS_ID` in `discovery` is unused (the workflow passes the public id) and can be
-deleted.
+`KV_SUGGESTIONS_ID` used to be in `discovery`; it was never used (the workflow passes the
+public id) and has been deleted.
 
 Worker secrets are set from `workers/`, in your own terminal (`npx wrangler secret put`). Worker
 deploys run in GitHub (**Deploy Workers**), so the laptop's `wrangler` login is needed only for

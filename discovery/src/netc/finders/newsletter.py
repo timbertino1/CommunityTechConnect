@@ -120,7 +120,6 @@ def clean_link(
         or any(host == d or host.endswith(f".{d}") for d in TRACKING_DOMAINS)
         or segments & BLOCKED_SEGMENTS
         or any(v.lower().startswith(("http:", "https:")) for _, v in parse_qsl(parts.query))
-        or (host.endswith("substack.com") and "redirect" in segments)
     ):
         return None
     return clean

@@ -28,7 +28,8 @@ TAG: Final = "tag:netechconnect.com,2026:"
 SUBTITLE: Final = "New community tech events in Nebraska. Each links to the organizer's own page."
 ATOM_NS: Final = "http://www.w3.org/2005/Atom"
 
-_NOT_XML = re.compile("[^\t\n\r -퟿-�\U00010000-\U0010ffff]")
+# XML 1.0 Char: #x9 | #xA | #xD | [#x20-#xD7FF] | [#xE000-#xFFFD] | [#x10000-#x10FFFF].
+_NOT_XML = re.compile(r"[^\t\n\r\x20-\uD7FF\uE000-\uFFFD\U00010000-\U0010FFFF]")
 
 
 @dataclass(frozen=True)

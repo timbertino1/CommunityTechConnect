@@ -70,6 +70,21 @@ def test_management_tracking_and_unsafe_links_are_dropped(url: str, label: str) 
     assert clean_link(url, label=label, unsubscribe=unsubscribe) is None
 
 
+@pytest.mark.parametrize(
+    "url",
+    [
+        "https://substack.com/redirect/2/abc",
+        "https://news.substack.com/redirect/2/abc",
+        "https://notsubstack.com/redirect/spring-meetup",
+        "https://mail.example.org/redirect?to=spring-meetup",
+    ],
+)
+def test_a_redirect_link_is_dropped_on_any_host(url: str) -> None:
+    """The 'redirect' path segment is blocked everywhere, so no host-specific rule is needed
+    (a Substack-only one matched look-alike hosts too: CodeQL, 2027 Q1 review)."""
+    assert clean_link(url) is None
+
+
 def test_query_strings_and_fragments_are_removed() -> None:
     url = "https://omahadata.example.org/events/streaming-night?utm_source=x&id=7#rsvp"
     assert clean_link(url) == "https://omahadata.example.org/events/streaming-night"

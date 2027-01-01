@@ -6,6 +6,18 @@ Each gets a short entry within a week (rule 5 in
 first. The last line of each says what catches it now; if the answer is "nothing", fixing that
 comes next.
 
+## 2026-12-26 to 2027-01-01: two new security checks whose results nobody saw
+
+- **What:** Scorecard (#362) never started: the repository's allowed-actions list doesn't
+  include its action, so GitHub refused the run. CodeQL (#360) ran fine, but its first
+  analyses on `main` opened 10 alerts that nobody looked at, and #360 had said there were none.
+- **Noticed:** at the 2027 Q1 security review, step 1.
+- **Unnoticed for:** 6 days (CodeQL) and 3 days since Scorecard's first scheduled run.
+- **Fix:** CodeQL's alerts were read: 8 false positives dismissed with a reason, 2 fixed. The
+  owner allows Scorecard's action. See [security-2027-Q1.md](security-2027-Q1.md), F1 and F2.
+- **Caught now by:** rule 8 (a new or changed workflow is run once and its output read), and
+  the quarterly step 1, which reads the code-scanning alerts and the last Scorecard runs.
+
 ## 2026-12-26: hidden text could get past the sanitizer
 
 - **What:** variation selectors (U+FE00-FE0F, U+E0100-E01EF) are invisible, and Unicode classes
