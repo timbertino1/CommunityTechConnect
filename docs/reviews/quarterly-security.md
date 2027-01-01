@@ -23,7 +23,7 @@ at the end of this file. The first full review is [security-review.md](security-
 ## Between reviews: rules for every change
 
 These hold all the time, not just at the quarterly review (added 2026-12-26, security plan
-step 8).
+step 8; rule 8 added at the 2027 Q1 review).
 
 1. **A security pass on every change to code, workflows, Workers or headers.** Before the owner
    is asked to merge, the diff is read for what it could weaken, and the PR says what was
@@ -47,6 +47,10 @@ step 8).
    paused; the bot never poses as something else to get through (NETA, Dec 17).
 7. **Security work goes in the build log** (`docs/journey/build-log.html` and its artifact),
    like any other work.
+8. **A new or changed workflow is run once, and its output read.** A green tick isn't enough:
+   at the 2027 Q1 review, Scorecard had never started (an allowed-actions setting) and CodeQL's
+   first alerts had sat unread for a week. Look at what it produced: the issue, the alerts, the
+   uploaded results.
 
 ## The checklist
 
@@ -198,3 +202,4 @@ Record each step's result, the findings and what was done about them in
 | Quarter | Record | Result |
 |---|---|---|
 | 2026 Q4 | [security-review.md](security-review.md) (T139) and [final checkpoint](../checkpoints/final.md) (T149) | No critical or high findings; one medium fixed |
+| 2027 Q1 | [security-2027-Q1.md](security-2027-Q1.md) | No critical, high or medium findings; 3 low (2 fixed, 1 needs an owner setting), 4 info |

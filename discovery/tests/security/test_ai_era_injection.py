@@ -188,7 +188,8 @@ SKIP = ("node_modules", ".venv", "dist", "vendor", "test-results", "__pycache__"
 
 def test_no_code_file_contains_an_invisible_format_character() -> None:
     """Bidi overrides, zero-width characters and Unicode tags can make code read differently
-    from how it runs ("Trojan Source", CVE-2021-42574). Tests that need them use escapes."""
+    from how it runs ("Trojan Source", CVE-2021-42574), and private-use characters show as
+    nothing or as a box. Code that needs any of them uses escapes."""
     found = []
     for path in REPO.rglob("*"):
         if path.suffix not in CODE or any(part in SKIP for part in path.parts):
@@ -196,7 +197,7 @@ def test_no_code_file_contains_an_invisible_format_character() -> None:
         if REPO / "data" in path.parents:
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
-        bad = sorted({f"U+{ord(c):04X}" for c in text if unicodedata.category(c) == "Cf"})
+        bad = sorted({f"U+{ord(c):04X}" for c in text if unicodedata.category(c) in ("Cf", "Co")})
         if bad:
             found.append(f"{path.relative_to(REPO)}: {', '.join(bad)}")
     assert found == []
