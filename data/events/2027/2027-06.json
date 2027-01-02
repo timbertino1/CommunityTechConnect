@@ -20,7 +20,7 @@
         "content_hash": "609a97b4e681160d360d79ab9d12bbe63bccd7f6964cb6ea4eb9cb11831277a9",
         "external_id": "https://events.govtech.com/Tennessee-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Tennessee-Digital-Government-Summit"
       },
@@ -28,7 +28,7 @@
         "content_hash": "95d341e1e4cdbce3c316ecf3709d4449ed9d9ce571f96f2e72b9a6ee23d26b22",
         "external_id": "https://events.govtech.com/Montana-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Montana-Digital-Government-Summit"
       }
@@ -124,7 +124,7 @@
         "content_hash": "4304130cdaaea4217a1a2ef438993457658df9a861fe214f217b8302cbf1e34f",
         "external_id": "https://events.govtech.com/Maryland-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Maryland-Digital-Government-Summit"
       },
@@ -132,7 +132,7 @@
         "content_hash": "38443f7e005856d27433527506c85005f1bab883c95087c31bac5cc1a1a4a3f9",
         "external_id": "https://events.govtech.com/New-Hampshire-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/New-Hampshire-Digital-Government-Summit"
       }
@@ -173,12 +173,12 @@
       "categories",
       "source_tz"
     ],
-    "last_verified": "2027-01-02T02:58:27Z",
+    "last_verified": "2027-01-02T17:13:55Z",
     "listings": [
       {
         "content_hash": "25418ae916b23ef9a8bf0cd8556b383cb9101fb6da39716ab9e05c23715df1bf",
         "external_id": "https://events.govtech.com/Maryland-Higher-Education-IT-Leadership-Summit",
-        "last_seen": "2027-01-02T02:58:27Z",
+        "last_seen": "2027-01-02T17:13:55Z",
         "missing_runs": 1,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Maryland-Higher-Education-IT-Leadership-Summit"
@@ -227,7 +227,7 @@
         "content_hash": "bee6be6bdaff62142ab20692a823303d47559c7dbef82df7c63f4706440bfdb0",
         "external_id": "https://events.govtech.com/San-Diego-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/San-Diego-Digital-Government-Summit"
       }
@@ -275,7 +275,7 @@
         "content_hash": "88e3c931a81d0755e5d90f791d49ac75c4c13e2a9f2478699517e905d71cc9ce",
         "external_id": "https://events.govtech.com/Missouri-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Missouri-Digital-Government-Summit"
       }
@@ -323,7 +323,7 @@
         "content_hash": "1024269e40b0532e2cf1909a4f99b5f80ab17e5be9d957ddf4e23d4a314f357a",
         "external_id": "https://events.govtech.com/ISAC-Annual-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/ISAC-Annual-Summit"
       }
@@ -371,7 +371,7 @@
         "content_hash": "b4dafcbc94d6933afd2c29a2db1b72f6418cb5968be8788b209176eafd247504",
         "external_id": "https://events.govtech.com/Indiana-Public-Sector-Cybersecurity-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Indiana-Public-Sector-Cybersecurity-Summit"
       }
@@ -419,7 +419,7 @@
         "content_hash": "31d4a5ae9c1323f283475ce613cb9bbac741664311603dba81c9a023b87cae6d",
         "external_id": "https://events.govtech.com/Florida-Digital-Government-Summit",
         "last_seen": "2026-12-28T02:28:28Z",
-        "missing_runs": 8,
+        "missing_runs": 9,
         "source_id": "src_events-govtech-com",
         "url": "https://events.govtech.com/Florida-Digital-Government-Summit"
       }
