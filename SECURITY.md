@@ -7,8 +7,9 @@ visitors safe.
 
 Please **do not** open a public issue for security problems.
 
-Report privately through GitHub: open the repository's **Security** tab and choose
-**Report a vulnerability**. Include what you found, how to reproduce it, and the impact you
+Report privately through GitHub:
+<https://github.com/timbertino1/CommunityTechConnect/security/advisories/new> (or open the
+repository's **Security** tab and choose **Report a vulnerability**). Include what you found, how to reproduce it, and the impact you
 expect.
 
 We aim to acknowledge reports within **7 days** and will keep you informed while we work on a

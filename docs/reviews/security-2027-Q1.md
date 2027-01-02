@@ -15,11 +15,11 @@ in this PR; one needs a setting the owner changes. Four info items.
 
 | # | Rating | Finding | What was done |
 |---|---|---|---|
-| F1 | low | **Scorecard has never run.** The repository allows only GitHub's own actions and three named ones, and `ossf/scorecard-action` isn't one, so GitHub refused to start its only scheduled run (Dec 29, `startup_failure`). It was added in #362 without being run once after the merge. | **Owner:** Settings → Actions → General → allow `ossf/scorecard-action@*`, then run Actions → Scorecard once. New rule 8 below. |
+| F1 | low | **Scorecard has never run.** The repository allows only GitHub's own actions and three named ones, and `ossf/scorecard-action` isn't one, so GitHub refused to start its only scheduled run (Dec 29, `startup_failure`). It was added in #362 without being run once after the merge. | **Owner:** Settings → Actions → General → allow `ossf/scorecard-action@*`, then run Actions → Scorecard once. New rule 8 below. **Done 2027-01-01:** the owner allowed the action, and its first run succeeded; results under "Follow-up" below. |
 | F2 | low | **10 CodeQL alerts had been open, unread, since Dec 26.** #360's description said the first analysis found nothing; the alerts came from the first analyses on `main`, which nobody checked. Eight are in tests and are false positives (`assert "c.example.org" in text` is not URL sanitization). Two are in code: see F3 and F4. | The eight test alerts were dismissed as "used in tests", with the reason. The two in code are fixed here and close at the next analysis. Rule 8 also covers this. |
 | F3 | low | **`feeds.py` wrote a regex with literal invisible and private-use characters** (U+D7FF, U+E000, U+FFFD) where escapes belong. CodeQL flagged the range as "overly large", which is a false positive: it's the XML 1.0 `Char` production exactly. But the Trojan Source guard from #363 only looked for format characters (`Cf`), so a private-use character (`Co`) in code went unnoticed. | Rewritten with escapes and a comment quoting the XML spec. The new pattern matches exactly the same characters as the old one across all 1,114,112 code points. The guard now rejects `Cf` and `Co`, and the repository passes it. |
 | F4 | info | **`newsletter.py` had a Substack-only redirect rule** written as `host.endswith("substack.com")`, which also matches look-alike hosts (CodeQL `py/incomplete-url-substring-sanitization`). It couldn't let anything through, since it only ever drops a link, and a new test showed it did nothing at all: a `redirect` path segment is already dropped on every host. | The dead condition is removed. A test checks that redirect links are dropped on Substack, its subdomains, a look-alike and an ordinary host. |
-| F5 | info | **Two optional secret-scanning features are off:** validity checks (tells you whether a leaked secret still works) and non-provider patterns (generic passwords and keys). | **Owner:** Settings → Advanced Security → turn both on. |
+| F5 | info | **Two optional secret-scanning features are off:** validity checks (tells you whether a leaked secret still works) and non-provider patterns (generic passwords and keys). | **Closed 2027-01-01: not available.** A personal account's settings page has no switch for either, and turning them on through the API is accepted but changes nothing. Secret scanning and push protection, which cover every provider key the project uses, stay on. |
 | F6 | info | **`docs/operations.md` still said `KV_SUGGESTIONS_ID` was unused and could be deleted.** It has been deleted. | The line now says so. |
 | F7 | info | **The Worker secrets weren't listed,** because `wrangler` isn't logged in on this machine. The live Worker refuses a form without Turnstile (400), so `TURNSTILE_SECRET` is set. | **Owner, this month:** rotate `TURNSTILE_SECRET` and `IP_HASH_SALT` (operations.md). |
 
@@ -95,10 +95,24 @@ The oldest GitHub secret is from 2026-10-18 and the newest from 2026-11-07, all 
 Cloudflare API tokens, and GitHub security settings and tokens. See the owner's list below.
 
 ## For the owner
-1. Allow `ossf/scorecard-action@*` under Settings → Actions → General, then run Scorecard once (F1).
-2. Turn on secret-scanning validity checks and non-provider patterns (F5).
+1. ~~Allow `ossf/scorecard-action@*` under Settings → Actions → General, then run Scorecard once (F1).~~ Done.
+2. ~~Turn on secret-scanning validity checks and non-provider patterns (F5).~~ Not available on a personal account.
 3. Rotate `TURNSTILE_SECRET` and `IP_HASH_SALT` from your terminal (F7, operations.md).
 4. Check the two dashboards in step 6, then tell Claude Code what you found.
+
+## Follow-up: Scorecard's first run (2027-01-01)
+The run succeeded and opened 7 code-scanning findings. One is fixed; six are dismissed, each with
+the reason below.
+
+| Check | Score | What it found | Outcome |
+|---|---|---|---|
+| Security-Policy | 4 | `SECURITY.md` has no link | **Fixed:** `SECURITY.md` now links straight to the private "Report a vulnerability" form (private reporting is on). |
+| Code-Review | 0 | 0 of 24 changes approved by a second person | Dismissed (won't fix): one maintainer, and GitHub doesn't let an author approve their own PR. Every code PR gets a security pass instead. |
+| Branch-Protection | 3 | No required approvers, no code-owner review, no stale-review dismissal or last-push approval, branches needn't be up to date | Dismissed (won't fix): the approval settings can't be met by one maintainer. Requiring up-to-date branches would stop the bot's data PRs from merging themselves. The ruleset's 6 required checks, no bypass, and the bans on force pushes and deletion stay. |
+| SAST | 7 | 11 of the last 30 commits checked | Dismissed (won't fix): CodeQL started on 2026-12-26 and now runs on every PR and push to `main`; the score rises as older commits drop out. |
+| Maintained | 0 | Created under 90 days ago | Dismissed (won't fix): clears by itself. |
+| Fuzzing | 0 | No fuzzing | Dismissed (won't fix): parsing of untrusted input is covered by the `-m security` tests; fuzzing is left for a later review. |
+| CII-Best-Practices | 0 | No OpenSSF badge | Dismissed (won't fix): optional; not pursued. |
 
 ## What changes in the process
 A new rule 8 in [quarterly-security.md](quarterly-security.md#between-reviews-rules-for-every-change):
